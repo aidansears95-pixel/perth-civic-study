@@ -1,0 +1,11 @@
+## HANDOFF
+- **From:** PERTH-0X [role]
+- **To:** [next bot / coordinator]
+- **Version:** v1.2-draft-0X-YYYY-MM-DD
+- **Status:** [draft / ready for fact-check / approved]
+- **Delivered:** [sections and files]
+- **Key Questions covered:** [KQ tags]
+- **Sources used:** [S-IDs, with any new ones flagged for PERTH-07]
+- **Confidence:** [High / Medium / Low, with reason]
+- **Open questions:** [list]
+- **Legitimate-use test:** [passed / issue noted]
