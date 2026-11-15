@@ -2,7 +2,7 @@
 ## Appendix H: Compiler methodology and notes
 **Version 1.2-draft-PERTH-01-2026-11-16** · PERTH-01 Editor-in-Chief · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
-The Master Brief (Notes for Compilers, 24 October 2026) asked compilers to "place the one-page visual style reference and a brief compiler methodology summary in the appendices", without assigning those notes a letter. In the Edition 3 build that implemented the brief, and in Edition 4 as published, **Appendix H** is that compiler methodology summary (with Appendix G the visual style reference). The v1.2 running order keeps that lettering. This appendix is modelled on Edition 4 Appendix H and updated for Version 1.2. Detailed method definitions adopted in fact-check (including E-D1 and E-D2) live in Appendix E, which PERTH-07 owns. The source log is Appendix I.
+The Master Brief (Notes for Compilers, 24 October 2026) asked compilers to "place the one-page visual style reference and a brief compiler methodology summary in the appendices", without assigning those notes a letter. In the Edition 3 build that implemented the brief, and in Edition 4 as published, **Appendix H** is that compiler methodology summary (with Appendix G the visual style reference). The v1.2 running order keeps that lettering. This appendix is modelled on Edition 4 Appendix H and updated for Version 1.2. Detailed method definitions adopted in fact-check (including E-D1 and E-D2) live in Appendix E, which PERTH-07 owns. The master source log remains `sources/source-log.csv`. Appendix I is reserved for PERTH-07's open-questions register (in progress at assembly; a placeholder is included in the assembled document).
 
 ---
 
@@ -16,11 +16,11 @@ The reader is unchanged in perspective from Edition 4: a right-wing community or
 
 **Analytical standard applied to every section.** Public sources only. Fact is separated from assessment. People are named only in public roles. Findings are tagged to Key Questions. Sources are graded A–F (reliability) and 1–6 (credibility); readers see High, Medium or Low confidence. Competing explanations are not collapsed into one story. Recommended actions must be lawful public civic activity. No action may target left-side groups.
 
-**Status as at 16 November 2026 (AWST).** The following packages have been cleared for the Editor by PERTH-07: Section 3 (CR-001); Section 4 and Appendix B (CR-004); Section 5 (CR-005); Section 6 and Appendices C and D (CR-002, second re-check). Section 6.14 depends on Section 7 and must follow any remaining CR-003 changes. Section 7 (CR-003) and subsections 8.7–8.8 (CR-006) were not treated as cleared evidence when this appendix was drafted. The engagement plan was in draft. Section 1, Appendix A and final assembly had not begun.
+**Status as at 16 November 2026 (AWST).** The following packages have been cleared for the Editor by PERTH-07: Section 3 (CR-001); Section 4 and Appendix B (CR-004); Section 5 (CR-005); Section 6 and Appendices C and D (CR-002, second re-check); Section 7 (CR-003 re-check); subsections 8.7–8.8 (CR-006 re-check, d7c600e); and the engagement plan — 8.1–8.6, 8.9, 8.10 and the drafts of Appendices A and J (CR-007 re-check, 8925629). Section 6.14 follows the cleared Section 7. Section 1 and Appendix A were written last, after those clearances, and the document was assembled the same day.
 
 **This appendix and Section 2** draw facts only from the cleared packages and the master source log. New manuals and the Figure 2.1 boundary file are cited under provisional IDs (P01-01–P01-05) for PERTH-07 to number. The Editor does not edit the source log.
 
-A pre-mortem and key-assumptions check of the engagement plan belong in 8.9, once that subsection is written, and will be summarised here after fact-check. Structured analytic techniques used for that step are [P01-03] and [P01-04].
+The pre-mortem and red-team challenge to Option A are in Section 8.6 (cleared in CR-007). The single ranked start-here list, including the Impact ×3 weighting and the SH-06 sensitivity disclosure, is in Section 8.9 (also cleared in CR-007). Structured analytic techniques used for those steps are [P01-03] and [P01-04]; the manuals were not re-read this edition.
 
 ---
 
@@ -55,10 +55,13 @@ Version 1.2 is dated from the 15 November 2026 restart. Material changes already
 - **Gaps.** The catalogue remains 19 gaps, restated to the six sub-regions. The top three, as scored in the cleared Section 5, are uncontested council seats (G1, 20), the local government reform bill (G16, 20), and a housing and renters' forum (G19, 19). G11 (thin charity boards) is no longer in the top three, because the 39-LGA board counts were withdrawn.
 - **Right-side corrections already cleared in Section 6.** One Nation WA's name was registered on 10 November 2026 (*Government Gazette* No. 145, not 144) [S185]. The Liberal lower-house caucus is six MLAs, not seven; Jonathan Huston (Nedlands) sits as an Independent [S189][S190]. Aiden Depiazzi is confirmed as Liberal State President [S186]. Liberal (WA) "individuals, aggregated" under E-D1 is $591,985, not $616,985.
 - **Source numbering.** A single S-series replaces Edition 4 footnotes. Only PERTH-07 assigns IDs.
+- **Engagement plan, now cleared (CR-007).** Option A (base-first, corridor-led) is the recommended strategy (Section 8.3). The top-five start-here actions are SH-01 to SH-05 (Section 8.9). SH-06, the Local Government Amendment and Repeal Bill 2026 briefing, is kept as a December 2026 time-critical companion outside the top five; under equal weights it would rank first, and under an Impact ×2 weighting it would tie for first with SH-01 and SH-02. Bill No. 79 was introduced and had its first and second readings in the Legislative Assembly on 14 October 2026; its status is LA Second Reading (not agreed), with no Council or assent dates, as at 16 November 2026 [S237]. Appendix J is titled "Action plan and RACI tracker". Right-side nodes in Section 8 are cited by name and subsection, with no ID codes.
 
 **Standing errata from Edition 4, not to be reintroduced** (confirmed in CR-000 and still in force): the Kalamunda margin is 82 votes, not 78; Woodside and Chevron gifts to Liberal (WA) were $14,290 and $10,000 in the Edition 4 working (v1.2 uses the re-derived FY2024–25 AEC figures in Section 6.10, not those edition-4 cells, unless re-derived); the One Nation/Nationals first-preference comparison held in 7 of 15 listed seats on the old map and has not been re-stated for the new seat list; the North Coast Post was launched by POST Newspapers, not Seven West.
 
-A full "changes since last edition" page will sit in the front matter when the document is assembled.
+A short "changes since last edition" leaf sits in the front matter of the assembled document and points to this subsection for the locked list.
+
+---
 
 ---
 
@@ -66,10 +69,10 @@ A full "changes since last edition" page will sit in the front matter when the d
 - **From:** PERTH-01 Editor-in-Chief
 - **To:** PERTH-07 Fact-Checker
 - **Version:** Version 1.2-draft-PERTH-01-2026-11-16
-- **Status:** ready for fact-check
-- **Delivered:** `01-editor/appendix-H.md`
+- **Status:** updated after CR-007 clearance; accompanying Section 1, Appendix A and final assembly
+- **Delivered:** `01-editor/appendix-H.md` (H.1 status and 8.6/8.9 summary updated; H.3 engagement-plan bullet added)
 - **Key Questions covered:** compiler rules supporting all of KQ1–KQ9; H.2 restates the KQ6 descriptive-only rule
-- **Sources used:** S001, S002, S009, S021, S167, S169, S185, S186, S189, S190; provisional **P01-03** and **P01-04** (structured analytic techniques, not re-read this edition). Section 5 gap ranks and Section 6 corrections are taken from the cleared drafts, not re-derived here.
+- **Sources used:** S001, S002, S009, S021, S167, S169, S185, S186, S189, S190, S237; provisional **P01-03** and **P01-04** (structured analytic techniques, not re-read this edition). Section 5 gap ranks, Section 6 corrections, and the Section 8 recommendation and start-here list are taken from the cleared drafts, not re-derived here.
 - **Confidence:** High for the compilation history, the clearance status as recorded by PERTH-07, and restated statutory figures; Medium for the statement that the structured-technique manuals were not re-read.
-- **Open questions:** (1) Definition source: Appendix H follows Edition 4 Appendix H / the Edition 3 implementation of the Master Brief's "compiler methodology summary" request — please confirm the letter. (2) Update H.1 and H.3 when Section 7, 8.7–8.8 and the engagement plan are cleared, and again when the 8.9 pre-mortem is written. (3) Whether a published "changes since last edition" page should be a front-matter leaf, a subsection of H.3, or both, is a later assembly decision.
+- **Open questions:** (1) Definition source: Appendix H follows Edition 4 Appendix H / the Edition 3 implementation of the Master Brief's "compiler methodology summary" request — please confirm the letter. (2) Confirm P01-01–P01-05. (3) Appendix I remains with PERTH-07; the assembled document leaves a placeholder and points readers to `sources/source-log.csv`. Section 2.4–2.5 and an earlier draft of this appendix had called the source log Appendix I; that lettering is recorded in `final/assembly-notes.md`.
 - **Legitimate-use test:** passed. The notes restate the people rule, the descriptive-only rule for Section 7, and the lawful-civic-activity test. No action targets left-side groups.

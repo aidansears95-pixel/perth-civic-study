@@ -32,7 +32,7 @@
 - Describe the right-wing civic landscape and, descriptively only, the left, so organisers can build lawful, issue-by-issue coalitions where stated positions overlap (KQ5, KQ6).
 - Set out a lawful, practical plan to build an independent local base, with measures and a review cycle (KQ9).
 
-The executive summary (Section 1) and the one-page summary (Appendix A) are written last, once the evidence sections have been fact-checked.
+The executive summary (Section 1) and the one-page summary (Appendix A) are written last, once the evidence sections have been fact-checked. In this edition they were written on 16 November 2026 (AWST), after PERTH-07 had cleared Sections 3–8.
 
 ### What this means for organisers
 Read this section for the questions, the audience and the rules. Use the Key Question tags in later sections to jump to the evidence for the problem you are working on. Do not treat later recommendations as a party programme, or Section 7 as a target list.
@@ -100,7 +100,7 @@ Work by the six sub-regions in Table 2.1, not by WALGA zones and not by the old 
 ## 2.4 Methodology, limits and update cadence
 **Tags: KQ4, KQ7, KQ9**
 
-- **Public sources only.** Statutory registers (ABS, AEC, WAEC, ACNC, ASX, Landgate), official party and organisation pages, mainstream media, and partisan outlets where nothing better exists. No private data, no infiltration, and no use of non-public material. Every citation uses a master source ID ([S001]…). Only the Fact-Checker (PERTH-07) assigns master S-numbers; authors flag provisional IDs (for example P01-nn) for numbering. Reliability is graded A–F and claim credibility 1–6 in the source log (Appendix I).
+- **Public sources only.** Statutory registers (ABS, AEC, WAEC, ACNC, ASX, Landgate), official party and organisation pages, mainstream media, and partisan outlets where nothing better exists. No private data, no infiltration, and no use of non-public material. Every citation uses a master source ID ([S001]…). Only the Fact-Checker (PERTH-07) assigns master S-numbers; authors flag provisional IDs (for example P01-nn) for numbering. Reliability is graded A–F and claim credibility 1–6 in the master source log (`sources/source-log.csv`).
 - **Assessment versus fact.** Text marked *assessment* (or *inference*) is the compiler's judgement from the cited material. Facts are labelled as such, or are plainly empirical claims with a source.
 - **Confidence.** Key judgements carry a reader label: High (statutory or multiple independent sources), Medium (single good source or derived), or Low (self-reported, partisan, inherited and not re-checked, or a thin evidence base). Source-by-source Admiralty grades sit in the source log, not in the body text.
 - **People rule.** People are named only in public roles (MPs, office-bearers, official spokespeople). No private individuals, home addresses, family details or personal contacts. Individual donors are aggregated and not named; family trusts are treated as individuals (Appendix E, E-D1). Private investment companies that appear as disclosed donors on a public AEC return may be named by entity, amount and source only, with no link to the people behind them (Appendix E, E-D2).
@@ -120,7 +120,7 @@ Competing explanations are not collapsed into one story. In the gap analysis (Se
 
 **Callout boxes:** ◆ Key finding · ➜ So what for organisers ("What this means for organisers") · ⚠ Limitation · ✱ Red team.
 
-**Figures and tables** are numbered by section (for example Figure 2.1, Table 3.1) and give their source underneath. Citation IDs link to the source log (Appendix I), which also carries each source's grade. Cross-references use section numbers (3.10, 6.10, Appendix B).
+**Figures and tables** are numbered by section (for example Figure 2.1, Table 3.1) and give their source underneath. Citation IDs link to the master source log (`sources/source-log.csv`), which also carries each source's grade. Cross-references use section numbers (3.10, 6.10, Appendix B).
 
 **Party colours** on charts, when used: Labor red, Liberal blue, Nationals green, One Nation orange, Greens light green, independents grey. Labels always name the party, so the chart remains readable in greyscale.
 
@@ -134,12 +134,12 @@ Competing explanations are not collapsed into one story. In the gap analysis (Se
 | Ranked gaps and start-here roles | Section 5 (top five in 5.5 and 5.7) |
 | The right-side landscape and funding | Section 6; contacts in Appendix D; indicators in Appendix C |
 | A descriptive picture of the left, and issue overlap | Section 7 (descriptive only) |
-| The organising plan, measures and red team | Section 8; Appendix J when issued |
+| The organising plan, measures and red team | Section 8; Appendix J |
 | Methods definitions | Appendix E |
 | Data-handling notes | Appendix F |
 | Visual style | Appendix G |
 | How this edition was compiled | Appendix H |
-| Source grades and open questions | Appendices I (source log) and, where issued, the open-questions register |
+| Source grades and open questions | Master source log (`sources/source-log.csv`); Appendix I (open-questions register, PERTH-07, placeholder at assembly) |
 
 ---
 
@@ -152,5 +152,5 @@ Competing explanations are not collapsed into one story. In the gap analysis (Se
 - **Key Questions covered:** KQ1–KQ9 (framed); 2.3 also KQ1, KQ2, KQ8, KQ9
 - **Sources used:** S001, S002, S003, S004, S009, S019, S021, S167. Provisional, flagged for numbering: **P01-01** US Army ATP 2-01.3 (PMESII-PT / civil considerations), **P01-02** US Army ATP 3-57.30 (civil network development and engagement), **P01-03** CIA, *A Tradecraft Primer: Structured Analytic Techniques* (2009), **P01-04** Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis*, 3rd ed., CQ Press, 2020, **P01-05** ABS, ASGS Edition 3 Local Government Areas 2024 digital boundaries (used for Figure 2.1; PERTH-08 cited geo.abs.gov.au, accessed 15 Nov 2026). S001's URL is blank in the master log; the public Directory 2026 file is at https://walga.asn.au/getmedia/85eb5241-c2ae-4e79-a305-089ecb89e5d7/The-Western-Australian-Local-Government-Directory.pdf (Metropolitan Zones, p. 6). Please fill the URL; this draft does not edit the log.
 - **Confidence:** High for scope, the 29-LGA list, WALGA zone memberships, ERP in Table 2.1, and the Forrestfield/Riverton scope note (cleared Sections 3 and 4 / Appendix B). Medium for the framework rationale (manuals not re-read this edition).
-- **Open questions:** (1) Confirm P01-01–P01-05 and the S001 URL. (2) Confirm that inserting Key Questions as the lead of 2.1, and therefore numbering frameworks as 2.2 rather than leaving purpose as the whole of 2.1, is acceptable. (3) Figure 2.1 is the PERTH-08 base map; a final caption should be locked once P01-05 has a master ID. (4) Section 7 and Section 8 were not treated as cleared evidence in this draft.
+- **Open questions:** (1) Confirm P01-01–P01-05 and the S001 URL. (2) Confirm that inserting Key Questions as the lead of 2.1, and therefore numbering frameworks as 2.2 rather than leaving purpose as the whole of 2.1, is acceptable. (3) Figure 2.1 is the PERTH-08 base map; a final caption should be locked once P01-05 has a master ID. (4) Section 2.5 now points Appendix I to the open-questions register and the source grades to `sources/source-log.csv`, matching the assembled running order; please confirm.
 - **Legitimate-use test:** passed. Public sources only; public roles only; Section 7 described as descriptive only; no action targets left-side groups.
