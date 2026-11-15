@@ -56,7 +56,7 @@ The most responsive seat in WA. Hills issues (bushfire mitigation, brigades, Gre
 |---|---|---|---|---|---|
 | Simone McGurk (ALP) | McGurk 12,734 (50.85%) v Kate Hulett IND 12,310 (49.15%) [S004] | 424 | 26.4 from ALP (ABC) | ALP 27.3 (ABC) | 84.71% [S004] |
 
-**Geography:** Fremantle port and CBD south along the coast to Coogee, including parts of East Fremantle and Cockburn, plus Rottnest Island [S019].
+**Geography:** Fremantle port and CBD south along the coast to Coogee, including parts of East Fremantle and Cockburn, plus Rottnest Island; North Fremantle (City of Fremantle) is in Cottesloe district, not Fremantle [S019][S173].
 **What the numbers say:** a Labor v independent contest. WAEC's margin table prints 0.84% against a 50.85% 2CP [S004]. KQ2.
 **Leverage note:** brief the member, the independent, and the Liberal and Greens candidates on the same evidence.
 ### What this means for organisers
@@ -91,7 +91,7 @@ A mix of renters and owner-occupiers; precinct planning is the hook. KQ1.
 |---|---|---|---|---|---|
 | Jonathan Huston (LIB) | Huston 14,845 (52.72%) v Mary Monkhouse ALP 13,314 (47.28%) [S004] | 1,531 | 5.8 to LIB (ABC) | ALP 3.1 (ABC) | 88.48% [S004] |
 
-**Geography:** inner-west between Kings Park and Brockway Street, south of Cambridge Street: West Perth, Subiaco, Shenton Park, Nedlands, Crawley, Dalkeith [S019].
+**Geography:** inner-west between Kings Park and Brockway Street, south of Cambridge Street: West Perth, Subiaco, Shenton Park, Nedlands, Crawley, Dalkeith, plus Town of Cambridge (part: parts of Floreat, Jolimont, West Leederville and Wembley) [S019][S173].
 **Leverage note:** brief the member and the Labor, Greens and independent challengers. KQ2.
 ### What this means for organisers
 Infill rezoning and council governance are the live issues; POST is the key paper. KQ1, KQ3.
@@ -126,12 +126,12 @@ Owner-occupier families and high turnout; school and sports communities are the 
 |---|---|---|---|---|---|
 | Stephen Price (ALP) | Price 14,707 (54.10%) v George Tilbury LIB 12,479 (45.90%) [S004] | 2,228 | — | — | 86.54% [S004] |
 
-**Geography (assessment from WAEC polling places):** City of Kalamunda foothills suburbs (Forrestfield, High Wycombe, Gooseberry Hill) [S004]. **Open:** confirm against the WAEC district map.
+**Geography:** City of Kalamunda (Forrestfield, High Wycombe, Maida Vale, Gooseberry Hill, Wattle Grove), Shire of Mundaring (Helena Valley) and City of Swan (Bushmead, part of Hazelmere) [S173][S004]. **Open:** confirm elector shares against a WAEC district map or enrolment-by-locality file.
 **What the numbers say:** outside the 3.5-point band (margin 4.10%) [S004]. KQ2.
-**Leverage note:** brief the member and the Liberal challenger. Pair the evidence with neighbouring Kalamunda (B.1), since the two seats share the same council.
+**Leverage note:** brief the member and the Liberal challenger. Pair the evidence with neighbouring Kalamunda (B.1) where the issue is shared; the district also reaches Mundaring and Swan, so council-level issues may involve more than one local government.
 ### What this means for organisers
-Shares the City of Kalamunda with the closest seat in WA. A council-level issue raised here reaches two state members at once. KQ1, KQ2.
-**Start-here candidates:** Forrestfield electorate office; City of Kalamunda Your Say; High Wycombe and Forrestfield library and community-centre bookings (via council).
+Shares foothills and eastern-corridor issues with Kalamunda (B.1), and also overlaps Mundaring and Swan. A council-level issue here may reach more than one state member and more than one council. KQ1, KQ2.
+**Start-here candidates:** Forrestfield electorate office; City of Kalamunda Your Say; Shire of Mundaring and City of Swan consultation pages; High Wycombe and Forrestfield library and community-centre bookings (via council).
 
 ## B.9 Riverton (state) · Sub-regions 5, 6 · replaces Murray-Wellington
 **Why it is here:** Murray-Wellington has no in-scope LGA, and Riverton is simply one of the next-closest metropolitan seats by 2CP margin.
@@ -139,7 +139,7 @@ Shares the City of Kalamunda with the closest seat in WA. A council-level issue 
 |---|---|---|---|---|---|
 | Jags Krishnan (ALP) | Krishnan 15,064 (54.23%) v Amanda Spencer-Teo LIB 12,714 (45.77%) [S004] | 2,350 | — | — | 91.80% [S004] |
 
-**Geography (assessment from WAEC polling places):** City of Canning suburbs (Riverton, Willetton area) and the City of Melville edge (Bull Creek) [S004]. **Open:** confirm against the WAEC district map.
+**Geography (assessment from WAEC polling places):** City of Canning suburbs (Riverton, Willetton area) and the City of Melville edge (Bull Creek, part of Brentwood) [S004][S173]. **Open:** confirm against the WAEC district map.
 **What the numbers say:** margin 4.23%, outside the 3.5-point band. This is the only listed state seat touching Sub-region 5 [S004]. An Australian Christians candidate also stood in 2025 [S004]. KQ2.
 **Leverage note:** brief the member and the Liberal and minor-party challengers on the same evidence.
 ### What this means for organisers
@@ -150,7 +150,7 @@ A high-turnout (91.8%), multicultural, owner-occupier seat. Community and faith 
 **In-scope part only:** City of Rockingham suburbs (Port Kennedy, Secret Harbour, Golden Bay, Karnup, Singleton). The Mandurah suburbs of Madora Bay and Lakelands are **outside scope** [S019].
 | Member | 2CP | Gap | Change | 2025 result | Turnout |
 |---|---|---|---|---|---|
-| Luke Herdegen (ON) | Herdegen 15,851 (57.19%) v Georgia Tree ALP 11,864 (42.81%) [S005] | 3,987 | ALP 2CP down 18.73 points on 2025 (derived: 61.54 → 42.81) | Paul Papalia ALP 17,011 (61.54%) v Mark Jones LIB 10,630 (38.46%) [S004] | 78.98% (2025: 83.84%) [S005][S004] |
+| Luke Herdegen (ON) | Herdegen 15,851 (57.19%) v Georgia Tree ALP 11,864 (42.81%) [S005]; counts from the WAEC by-election results page, not yet re-accessed; unverified (percentages verified) | 3,987 (unverified) | ALP 2CP down 18.73 points on 2025 (derived: 61.54 → 42.81) | Paul Papalia ALP 17,011 (61.54%) v Mark Jones LIB 10,630 (38.46%) [S004] | 78.98% (2025: 83.84%) [S005][S004] |
 
 **What the numbers say:** One Nation's first Legislative Assembly seat [S006]. By-election turnout fell about five points on 2025 [S004][S005]. Ed4's "6,381 votes / 19.8% / 84.5%" row is not the by-election result (already corrected in the 7 Nov draft). KQ2, KQ5.
 **Leverage note:** every party is watching. Local groups with practical proposals (commuting, family services, youth) will get attention from the member and from Labor and Liberal challengers alike.
@@ -228,7 +228,7 @@ Relevant here only through southern Rockingham, where it overlaps Secret Harbour
 ### Open questions (Appendix B)
 1. Re-check Secret Harbour by-election figures against the WAEC results page or count feed (not on disk) (KQ2).
 2. Obtain ABC (or WAEC) previous margins and swings for Forrestfield and Riverton (KQ2).
-3. Confirm Forrestfield and Riverton geography against WAEC district maps (KQ2).
+3. Confirm Forrestfield and Riverton elector shares by locality against WAEC district maps; LGA overlaps now per S173 (KQ2).
 4. Confirm the Bateman Liberal candidate's name order (KQ2).
 5. Replace ABC federal turnout figures with AEC turnout by division (KQ2).
 
@@ -245,3 +245,14 @@ Relevant here only through southern Rockingham, where it overlaps Secret Harbour
 - **Confidence:** High for state and federal 2CP figures (re-checked against WAEC/AEC files on disk). Medium for the Secret Harbour by-election (single release, not on disk), for geography (ABC guides and polling-place assessment) and for ABC swings and turnout (secondary).
 - **Open questions:** five, listed above. Priorities: Secret Harbour re-check and Forrestfield/Riverton previous margins.
 - **Legitimate-use test:** Passed. People named only in public roles; seats framed as responsiveness, not targets; leverage notes call for briefing every party's candidates equally; no action targets any group.
+
+---
+## HANDOFF (CR-004 fixes)
+- **From:** PERTH-02 Area Profile Analyst
+- **To:** PERTH-07 Fact-Checker (re-check of changed lines); copy PERTH-01 Editor-in-Chief
+- **Version:** Version 1.2-draft-PERTH-02-2026-11-16
+- **Status:** CR-004 R01 (F01) and F02–F05 applied. F06 (S169 URL) is log housekeeping for PERTH-07.
+- **Changed:** App. B B.8 geography, leverage note, implications and start-here (R01 verbatim); B.5 adds Cambridge (part); B.2 notes North Fremantle is in Cottesloe district; B.9 adds part of Brentwood; B.10 counts flagged unverified; §4.1 OSM caveat replaced with R05.
+- **Provisional source (for PERTH-07 to number):** S-PROV-PERTH02-01 = City of Wanneroo public library list (https://wanneroo.spydus.com/ and City of Wanneroo libraries page), accessed 15 Nov 2026 by PERTH-07.
+- **Key Questions:** KQ2, KQ8.
+- **Legitimate-use test:** passed.
