@@ -259,3 +259,24 @@ All scores are **assessments**. Ties are ordered by Depth, then by confidence, t
 Use the ranking to choose a first role, not to ignore everything below the line. A Low-confidence gap (G11, G18, G9, G10) can still be the right local starting point if it is the one your neighbours already feel. Revisit G11 when 29-council ACNC counts exist.
 
 ---
+
+## 5.5 Ranked top 10
+**Tags: KQ1, KQ3, KQ9**
+
+1. **G1 Uncontested council seats (20).** The deepest failure in the catalogue: where no-one stands, residents lose the vote entirely. In the 29 councils, 11 of 102 elections were uncontested in 2025 and 15 of 149 positions were filled unopposed, with the densest cluster in the Western suburbs and further vacancies in Subiaco, Canning, Armadale, Wanneroo, Mundaring and Fremantle [S009]. The reform bill's backfill rule eases the symptom but not the cause. With the 16 October 2027 elections eleven months away, candidate-information work now has a clear deadline. Assessment, high confidence on the election facts.
+2. **G16 Local government reform bill (20).** The bill is live in Parliament and will reshape elections, vacancies and boundaries; the public debate is currently between the Minister and WALGA, with little documented resident voice [S010][S011][S175][S176]. A briefing and letters to every local MP, of every party, are cheap and well-timed. High confidence on the facts; the "low understanding" judgement is an assessment.
+3. **G19 Housing and renters' forum (19).** The most widely felt problem: rents at record highs ($750 / $700 a week) and vacancy at 1.7% [S012][S013]. Feasibility is low for outsiders on supply itself, but a local forum can carry renters' and young families' experience into council planning, alongside the statewide Make Renting Fair WA coalition rather than instead of it. Medium confidence; local tenant-advocacy coverage is not yet mapped.
+4. **G12 Volunteers aged 25–34 (19).** The age group most absent from volunteering, on the inherited Edition 4 rate, is also the one most needed by brigades, clubs and boards. Peer invitation is cheap and testable. Medium confidence, because the 12.4% / 16.2% rate has not been re-derived for the 29 councils.
+5. **G18 Local community-safety voice (19).** Official data extracted on 7 November show recorded offence rates in the Perth and Cannington districts about 2.5 times Joondalup's [S180]. Safety is a core values-fit issue, and residents can work alongside police and council plans in Inner Perth / CBD, the South-eastern suburbs and the Fremantle district. Low confidence on coverage until Neighbourhood Watch and council committees are mapped. Mandurah is not an in-scope starting place.
+6. **G11 Thin charity boards (19).** Taking a treasurer or secretary seat is one person's decision and builds trust quickly, and it remains the main Direct route into resource skills (§5.6). It falls from a tie at 20 because the 39-LGA counts are withdrawn; the function is retained, the scale in the 29 councils is unmeasured. Low confidence until a 29-council extract exists.
+7. **G2 Low-turnout council races (18).** Turnout between 24.2% and 39.8% gives small, organised blocs disproportionate weight, especially in Cambridge and the Northern suburbs [S009]. Structural reform (WAEC-run elections) is years away, so local turnout work matters for 2027. High confidence.
+8. **G14 Bushfire mitigation on State land (18).** A documented safety need in the Eastern suburbs and Hills and the Armadale hills, with the season starting in December 2026. Narrow geography but strong values fit; council motions and MP letters are proven routes. Medium confidence. Peel is not in scope.
+9. **G15 Local news coverage (18).** Without council reporting, G1–G3 and G16 remain invisible. A council-meeting newsletter is within reach of one writer, and independent locals (POST, Herald, Echo, Yanchep News) are the first places to offer copy. Medium confidence.
+10. **G3 Electors' meetings and question time (18).** The cheapest lever in the study: a statutory right open to electors [S184]. Low depth alone, but it multiplies G1, G16 and G19. Medium confidence.
+
+*Just outside:* G13 Fishing-community voice (17) — still deeply felt on the in-scope coasts of Sub-regions 3 and 6, but now has formal channels; it should be revisited when the inquiry reports. G6 brigades (17) remain a high-depth Direct role in the Hills, scored just outside the top 10 because coverage is already stronger than for mitigation advocacy.
+
+### What this means for organisers
+If you can do only one thing before Christmas 2026 (AWST), prepare a non-partisan "how to stand in 2027" session in a council that had an uncontested election (G1), or write a one-page briefing on the reform bill for every local MP (G16). If your neighbours' first concern is rent or safety, start there (G19, G18) and use electors' meetings (G3) as the lever.
+
+---
