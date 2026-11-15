@@ -317,3 +317,23 @@ Compared with the right side's profile in Section 6.9 v1.2 (strong resources and
 Do not look to party or peak-body infrastructure to supply local presence in the growth corridors; it is thin there by Section 6's own account. A residents' association, a safety or housing forum, a shed or a brigade support role will do more to put down roots than another metro briefing. Build or join an incorporated association if you will need to hold funds, because almost no gap role comes with a resource base attached.
 
 ---
+
+## 5.7 Start-here candidates for the top five
+**Tags: KQ3, KQ4, KQ7, KQ9**
+
+All actions are legal, public-process and achievable in November–December 2026 (AWST). None requires party membership. None targets left-side groups.
+
+| Rank | Gap | First action this month | Effort | Geography | Route |
+|---|---|---|---|---|---|
+| 1 | G1 Uncontested seats | Using the WAEC 2025 Local Government Elections report [S009], list the elections in your sub-region that were uncontested or had one more candidate than vacancies. Book a council or library room and hold a one-hour, non-partisan "How to stand for council in 2027" session using WAEC and DLGSC public candidate guidance; invite all residents. Priority councils: Peppermint Grove, Nedlands, Cambridge, Mosman Park, Subiaco, Canning, Armadale, Wanneroo, Mundaring and Fremantle. | Medium (one-off ~8 hrs, then 2 hrs/wk) | Western suburbs first, then the other named councils | Both |
+| 2 | G16 LG reform bill | Download the bill and explanatory memorandum from the Parliament of WA bill page [S010]; write a one-page plain-English summary (election cycle, backfill, amalgamation provisions, and the 2031 start for all-up cycles [S175]); send a short letter to your MLA and region MLCs of every party, and to any Independent, and invite them to a 45-minute residents' briefing. | Low (≈4 hrs one-off) | All | Pressure |
+| 3 | G19 Housing forum | Check your council's current local planning strategy or scheme-amendment consultations; attend the next council meeting and lodge a public question on rental supply in the LGA; convene a first renters-and-residents meeting at a community hall to collect experience for planning submissions. Work alongside Make Renting Fair WA [S037][S121] on tenancy process, and state plainly any disagreement on rent caps. Use current REIWA figures ($750 / $700; vacancy 1.7%; 2,144 listings) [S012][S013], not the superseded 7 November percentages. | Medium (2–4 hrs/wk) | Growth corridors (Wanneroo, Swan, Armadale, Kwinana, Rockingham) and infill precincts (Nedlands, Melville, Inner Perth / CBD) first | Both |
+| 4 | G12 Volunteers 25–34 | Partner with one existing club, brigade or shed and run a short "bring a mate" session (single two-hour task, family-friendly, weekend). Each organiser personally invites three people aged 25–34; record how many return. Bushfire-season preparation (Dec 2026–Mar 2027) is a natural hook in the Eastern suburbs and Hills and the Armadale hills. | Low (≈4 hrs one-off) | Northern, South-eastern, and Fremantle and southern coast corridors; Hills and fringe for the brigade variant | Direct |
+| 5 | G18 Local community-safety voice | Ask the council for its current community-safety plan and any Neighbourhood Watch or safety-committee contacts. Walk one park or path with neighbours, note lighting and sight-lines, and lodge a short, sourced note with the council and the local police district office, using the police caveat that precinct rates are not neighbourhood rates [S179][S180]. Do not treat Mandurah as in-scope. | Medium (2–3 hrs to start) | Inner Perth / CBD, South-eastern suburbs (Cannington and Armadale districts), Fremantle district | Both |
+
+**Just outside the top five, still a strong first action:** G11 — search the ACNC register for member-based charities in your postcode (P&Cs, sheds, sporting and community associations) and, through each body's published contact point, offer to serve as treasurer, secretary or minute-taker, or register skills with Volunteering WA. Low effort, Direct, any suburb. Do not cite the withdrawn 39-LGA board counts as if they described the 29 councils.
+
+### What this means for organisers
+Pick one row and finish it. A completed candidate session, a one-page bill briefing, a first housing meeting, a recorded "bring a mate" test, or a short safety walk with a written note to council will do more than a plan to do all five. Keep party work off the premises of any body marked †.
+
+---
