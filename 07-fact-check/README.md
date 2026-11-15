@@ -20,10 +20,11 @@ Done and pushed:
 - CR-005 re-check (07df181): **CLEARED FOR EDITOR** (`CR-005-recheck.md`).
 - CR-005: Section 5 (PERTH-03, a2eac68), light check, **PASS WITH FIXES**, 0 Critical / 0 Major / 4 Minor (`CR-005-section-5.md`, this session). Priorities (a)–(f) all hold. S176–S184 re-accessed 15 Nov 2026, all HTTP 200, logged grades confirmed. Minors: F01 S183 does not carry the 29 Sep DA close date; F02 G13 committee chair/composition not on S177/S178; F03 G11 heading and G13 Recfishwest lack †; F04 s 5.24 is public question time, not electors only.
 - Appendix E: E-D1 (individuals, aggregated, $591,985) and E-D2 (naming corporate donors), both adopted by the Editor.
+- Appendix I: Open Questions Register (`07-fact-check/appendix-I-open-questions.md`), as at 16 Nov 2026 AWST. 59 open, 4 monitoring, 16 resolved. High-impact open: OQ-01 Secret Harbour counts, OQ-13 G12 25–34 rate, OQ-16 deferred 29-council ACNC counts, OQ-28 7.12 October extracts. High monitoring: OQ-20 Bill No. 79 stage [S237].
 - CR-006: Sections 8.7 and 8.8 (PERTH-09, 807b7ab), **PASS WITH FIXES**, 0 Critical / 0 Major / 5 Minor (`62eada7`). Priorities (a)–(f) all hold. Adopt S219 and S221–S229 as master IDs; do not adopt S220 (duplicate of the corrected S169). Minors: F01 cite S169 only; F02 point S223 at the ATO Apply-for-DGR page; F03 label ADF shares Census 2021; F04 update S227/S228 canonical URLs; F05 Joondalup “new initiative” constraint.
 
 Queued:
 - Re-check CR-006 Minors once PERTH-09 pushes F01–F05. Do not start that re-check until the fixes are on main. CR-001, CR-002 (re-check 2), CR-003, CR-004 and CR-005 re-checks are already cleared.
 - Log housekeeping (PERTH-07): adopt S219 and S221–S229; annotate S220 as a duplicate of S169 (URL already corrected in `2159ccd`); point S223 at the Apply-for-DGR URL; update S227/S228 canonical URLs; update S169 title and `date_accessed` to 2026-11-16. S176–S184 `date_accessed` already set. Continue new IDs after S231. Authors must not edit the log.
-- Appendix I register.
+- Appendix I register: done (see Done and pushed).
 - Top-5 challenge review, waiting on 8.9.
