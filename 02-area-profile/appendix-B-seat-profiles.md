@@ -253,6 +253,6 @@ Relevant here only through southern Rockingham, where it overlaps Secret Harbour
 - **Version:** Version 1.2-draft-PERTH-02-2026-11-16
 - **Status:** CR-004 R01 (F01) and F02–F05 applied. F06 (S169 URL) is log housekeeping for PERTH-07.
 - **Changed:** App. B B.8 geography, leverage note, implications and start-here (R01 verbatim); B.5 adds Cambridge (part); B.2 notes North Fremantle is in Cottesloe district; B.9 adds part of Brentwood; B.10 counts flagged unverified; §4.1 OSM caveat replaced with R05.
-- **Provisional source (for PERTH-07 to number):** S-PROV-PERTH02-01 = City of Wanneroo public library list (https://wanneroo.spydus.com/ and City of Wanneroo libraries page), accessed 15 Nov 2026 by PERTH-07.
+- **Source numbered by PERTH-07:** S230 = City of Wanneroo public library list (https://wanneroo.spydus.com/ and City of Wanneroo libraries page), accessed 15 Nov 2026 by PERTH-07.
 - **Key Questions:** KQ2, KQ8.
 - **Legitimate-use test:** passed.
