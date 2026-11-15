@@ -57,3 +57,7 @@ Private GitHub repo `aidansears95-pixel/perth-civic-study` (local copy `/workspa
 3. Splitting an LGA across sub-regions, or treating suburbs as local governments.
 4. Letting Section 7 slip into recommendations, tactics or inferred motives, or designing Section 8 actions against left-side groups.
 5. Running separate source numbering, skipping KQ tags, or writing the executive summary before the evidence sections are in and checked.
+
+## Repo rules (added 15 Nov, after wave 1)
+- The shared computer has one working tree. Commit only your own paths: `git add <your-folder>` then `git commit -m "..." -- <your-folder>` (plus `sources/source-log.csv` when you add sources). Never use `git add -A` or `git commit -a`.
+- Before adding a source row, read the last S-number in `sources/source-log.csv` and continue from it. Never pre-reserve ranges or use provisional IDs without flagging them for PERTH-07.
