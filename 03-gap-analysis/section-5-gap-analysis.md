@@ -337,3 +337,71 @@ All actions are legal, public-process and achievable in November–December 2026
 Pick one row and finish it. A completed candidate session, a one-page bill briefing, a first housing meeting, a recorded "bring a mate" test, or a short safety walk with a written note to council will do more than a plan to do all five. Keep party work off the premises of any body marked †.
 
 ---
+
+## 5.8 Respect the character of non-partisan bodies
+**Tags: KQ3, KQ4, KQ5, KQ7**
+
+RSL sub-branches, volunteer bushfire brigades, SES units, school boards and P&Cs, Rotary, Lions, men's sheds, surf life saving clubs, sporting clubs and churches are non-partisan by charter, by law or by charity rules. Registered charities may advocate on policy but must not promote or oppose a party or candidate [S169]. WA council elections are non-party contests. The Safety on Swan coalition and Recfishwest (Section 6.3) are issue bodies that work with governments and MPs of every side. Local chambers of commerce, CCIWA, REIWA, UDIA WA and the Property Council (WA) (Section 6.2) are likewise issue or industry peaks, not party auxiliaries, unless a formal associated-entity link is documented (The 500 Club is, and is not a general civic partner of the same kind — Section 6.2).
+
+Join these bodies to serve them. Keep party work separate: no recruitment for parties at their events, no use of their member lists, no claim of their endorsement, no wearing party material while serving. Standing earned through service is what later makes civic leadership credible, and it is lost quickly if a body is seen to be captured.
+
+Where a left-side body is already active on an issue (for example Make Renting Fair WA on tenancy, or environmental groups on Cockburn Sound), the lawful response is to do the organiser's own work, to brief every decision-maker on the same evidence, and to record overlap or disagreement plainly (Section 6.14). It is not to organise against those bodies.
+
+**Legitimate-use note.** This section identifies underserved community problems and vacant civic roles for an independent organiser working outside formal power. It is not a target list, contains no private individuals' details, and names people only in public roles. Parties, MPs and councils of every persuasion are treated as stakeholders and potential allies on issues. Scores are judgements; a different organiser could reasonably weight them differently.
+
+### What this means for organisers
+Service first, politics elsewhere. If a role would require you to hide a party interest, or to use a brigade, RSL, P&C, church, shed or club as a recruiting ground, it is the wrong role.
+
+---
+
+### Figures changed for the new scope (summary for PERTH-07)
+
+| Item | 7 Nov draft / Ed4 | Now (15 Nov 2026) | Source |
+|---|---|---|---|
+| Study area | 39 LGAs, 5 sub-regions (incl. Peel) | 29 LGAs, 6 approved sub-regions | [S001]; kick-off brief |
+| Uncontested 2025 contests | 16 of 120 | 11 of 102 elections; 15 of 149 positions unopposed | [S009] |
+| Council turnout | Statewide 29.7%; study-area median 28.9%; 28% of races won with under 1,000 votes | Statewide 29.6% (postal 29.7%); range 24.2% (Cambridge) to 39.8% (Fremantle); last-winner medians 415–3,093; lowest winning vote 233 (East Fremantle) | [S009] |
+| Housing / rents | $750/wk, +7.3% y/y; vacancy 1.7%; under 2,000 listings | $750 houses / $700 units (Oct 2026, unchanged on the month); vacancy 1.7% (end Sep); 2,144 listings (end Oct). The +7.3% and "under 2,000" figures are superseded | [S012][S013] |
+| Venues (isolation / G5, G10) | Northern 2.7 per 10k (old definitions, 39 LGAs) | Northern 2.8 non-pitch venues per 10,000 (new OSM definitions, 29 LGAs; not comparable with Ed4) | [S167][S002] |
+| ACNC counts (G9, G10, G11) | 4,004 charities; 1,290 with ≤3 responsible persons; 234 P&Cs; 39 sheds | Withdrawn; not reused. Sub-region breakdown deferred | Section 4; [S168] |
+| Isolation / 65+ | Peel 25.2% aged 65+ | Figure dropped (out of scope). 65+ not re-derived for the 29 councils | — |
+| Fishing Where | Peel, Southern; MPs in Dawesville and Murray-Wellington | Northern coast and Fremantle and southern coast; those MPs out of scope | §3.7; [S021][S177][S178] |
+| Brigades / mitigation Where | Eastern, Peel | Eastern suburbs and Hills; Armadale hills; Wanneroo fringe | §3.2, §3.7; [S167] |
+| Community-safety Where | Incl. Mandurah / Peel | Mandurah district rate retained only as context; in-scope Where is Perth, Cannington, Armadale, Fremantle (and Midland secondary) | [S180] |
+| Nedlands member (G17) | "Liberal MLA for Nedlands" as rally supporter | Sitting member is an Independent since 25 June 2026; party label withdrawn | Section 6.1 |
+| Media ownership (G15) | SCMG / Community Newspaper Group notes | Seven Media Group from 10 Nov 2026 [S014][S015]; Tapt Media owns 6PR [S018] | §3.5 |
+| G11 score | 20 (tied 2nd) | 19 (6th); Coverage 4→3 | §5.4 |
+| Top 5 | G1, G11, G16, G19, G12 | G1, G16, G19, G12, G18 | §5.5, §5.7 |
+
+---
+
+### Open questions (Section 5)
+
+1. **ACNC charity, P&C, shed and thin-board counts by sub-region.** Deferred by the Editor on 15 November 2026 (usage); this pass did not download the register. Method if reopened: [S168] plus an ABS postcode-to-LGA correspondence, then a cut by charity type (member association versus trust) (G9, G10, G11). KQ3, KQ5.
+2. Re-derive volunteering (including ages 25–34), age 65+ and mortgaged shares for the 29 LGAs from Census 2021 GCP tables (G12, G10, cost-of-living row). KQ1, KQ3.
+3. Sample council minutes for electors' meeting and question-time attendance across the 29 councils (G3). KQ3, KQ7.
+4. Confirm the demersal inquiry's reporting date and terms of reference, and re-access [S177][S178] before publication (G13). KQ1, KQ3.
+5. Obtain DBCA prescribed-burn achievement versus target for the Swan region, 2025–26 (G14). KQ1, KQ3.
+6. Is there a committee referral or public submission window for the Local Government Amendment and Repeal Bill 2026? Re-access [S176] before publication (G16). KQ7.
+7. Map existing Neighbourhood Watch groups and council safety committees by sub-region (G18). KQ3.
+8. FY2025–26 versus 2024–25 crime trend not computed; re-download [S179][S180] before publication (G18). KQ1.
+9. Map tenant-advocacy bodies' local presence by sub-region (G19). Make Renting Fair WA is documented statewide [S037][S121]. KQ3.
+10. Should v1.2 adopt police-district crime rates as a standing indicator in Appendix C? Police districts do not match the six sub-regions. KQ9.
+11. Re-verify Edition 4-only items used here: WALGA 2026 bushfire roundtable, ABC 29 January 2026 service-club membership, RSL WA renewal messaging, the March 2026 Peppermint Grove and Nedlands Coastal extraordinary elections, and DFES volunteer numbers [S021]. KQ3.
+12. Confirm whether the 12 November 2026 Matilda Bay Parliament House rally proceeded, and on what terms (G17). KQ1.
+
+**Resolved this pass (not carried forward as open questions):** sub-regions are the six approved groupings; the kick-off brief exists and does not change scoring weights; uncontested 2025 elections are now tabulated for the 29 councils [S009]; Section 6.9 v1.2 functions differ in vocabulary and are noted in §5.6.
+
+---
+
+## HANDOFF
+- **From:** PERTH-03 Gap Analyst
+- **To:** PERTH-07 Fact-Checker; PERTH-01 Editor-in-Chief
+- **Version:** Version 1.2-draft-PERTH-03-2026-11-15
+- **Status:** draft, ready for fact-check (Section 5 only)
+- **Delivered:** `03-gap-analysis/section-5-gap-analysis.md` (5.1–5.8, open questions, this HANDOFF); `03-gap-analysis/README.md`; 9 new rows in `sources/source-log.csv` (**S176–S184**, flagged for PERTH-07)
+- **Key Questions covered:** KQ1 and KQ3 (main); also KQ2, KQ4, KQ5, KQ7, KQ8, KQ9 where tagged. KQ6 appears only as context (do not organise against left-side groups).
+- **Sources used:** S001, S002, S003, S004, S009, S010, S011, S012, S013, S014, S015, S018, S021, S027, S037, S121, S160, S166, S167, S168, S169, S175, plus **new S176–S184**. S176–S183 are carried from the 7 November draft and were **not re-accessed** on 15 November 2026 (usage). S184 is the Local Government Act 1995 (WA) legal basis for G3, likewise not re-accessed. Please confirm numbering, grades (reliability A–F, credibility 1–6) and the "not re-accessed" limitation. Do not treat the withdrawn 39-LGA ACNC counts as live study-area figures.
+- **Confidence:** High for 29-council election facts [S009], housing figures from Section 3 [S012][S013], venue comparisons [S167], and the reform-bill facts [S010][S011][S175]. Medium for fishing, Matilda Bay and Minister–WALGA claims carried from the 7 November draft and not re-accessed, and for most coverage scores. Low for G11, G9 and G10 (withdrawn counts), for the inherited 25–34 volunteering rate, and for G18 coverage (unmapped). Scores are assessments.
+- **Open questions:** 12, listed above. Priorities for PERTH-07: (a) do not restore withdrawn ACNC counts; (b) re-access S176–S184 before publication; (c) check that no Peel, Mandurah, Dawesville, Murray-Wellington or Serpentine-Jarrahdale "Where" remains in force; (d) check the Nedlands Independent correction in G17; (e) check superseded housing percentages were not left in the top 10 or start-here table.
+- **Legitimate-use test:** Passed. Public roles only; non-partisan bodies are marked † and protected in §5.8; parties and MPs of every persuasion are stakeholders; no action targets left-side groups; no private individuals, home addresses or personal contacts.
