@@ -1,9 +1,11 @@
 # Section 7. Left civic landscape (descriptive only)
 
 **Greater Perth Civic Area Study and Engagement Plan**
-**Version 1.2-draft-PERTH-05-2026-11-15**
-Prepared by PERTH-05 Left-Side Landscape Analyst. Compiled 15 November 2026 (AWST, Perth). All dates are AWST. Position stated **as at 15 November 2026**.
+**Version 1.2-draft-PERTH-05-2026-11-16**
+Prepared by PERTH-05 Left-Side Landscape Analyst. Compiled 15 November 2026 (AWST, Perth). CR-003 fixes applied 16 November 2026 (AWST). All dates are AWST. Position stated **as at 15 November 2026**.
 Main Key Question: **KQ6**. Secondary tags (KQ2, KQ8 and others) are shown only where they genuinely apply.
+
+**Changes in this draft (CR-003).** F01 applied (Nick Brown / Stirling Balga removed; Northern-suburbs cell rewritten; 7.11 coverage now four of six, no N). F02 applied (ward percentages cited as FACT to [S009]; "low-turnout wards" dropped). F03 applied (7.11 Assessment label; Reader band is not source confidence; FOPWA and Invasion Day reach-4 caveat). F04 applied (7.14 retitled). F05 partly applied (Wikipedia no longer treated as the primary cite for the Secret Harbour Greens primary; the figure was not re-derived from [S005] / CR-004 this pass). F06 applied (LC seats and AJP totals cited to [S022]; [S024] kept only as a finding aid for the contested left-of-Labor placement). F07 applied (Wainwright "national co-convenor" marked CLAIM). F08 applied (Everett's FOPWA descriptions dated; current role unverified). F09 partly applied (Rikki Hendon cited to the UnionsWA "Our team" page by URL; no new S-ID assigned, because only PERTH-07 assigns S-numbers). F10 applied (Vashti Fox marked unverified). F11 applied (unconfirmed 7.9 roles marked unverified). F12 applied (Curtin not placed wholly in Inner Perth). F13 applied (Appendix D wording). F14 applied (7.12 statutory rows labelled as recorded on the October extracts). F15 applied (no further text change beyond the F03 reach-4 caveat). F16 applied (Fremantle 0.95% dropped; 970 votes retained). Section 7 remains descriptive only: no recommendations, tactics or inferred motives.
 
 > **Scope and method.** This section describes the public picture of organisations to the left of, or working alongside the left of, WA Labor in the 29-LGA Greater Perth study area. Serpentine-Jarrahdale and the Peel region are out of scope, and Peel-only items are dropped. It is descriptive only. It contains no recommendations, tactics, targeting, vulnerability analysis or inferred motives.
 >
@@ -20,8 +22,8 @@ Main Key Question: **KQ6**. Secondary tags (KQ2, KQ8 and others) are shown only 
 ## 7.1 Overview and overall density
 
 **Finding 7.1.1. The landscape has two tiers.** [KQ6] *Confidence: High.*
-- **FACT.** The Greens (WA) are the only left-of-Labor party with parliamentary weight. They hold 4 of the 37 Legislative Council seats from the 2025 election (10.94% of the upper-house vote) and share the balance of power with other crossbenchers [S022, S023, S024]. They polled 12.84% for the WA Senate in May 2025 [S025].
-- **FACT.** The Animal Justice Party holds one Legislative Council seat [S024].
+- **FACT.** The Greens (WA) are the only left-of-Labor party with parliamentary weight. They hold 4 of the 37 Legislative Council seats from the 2025 election (10.94% of the upper-house vote) and share the balance of power with other crossbenchers [S022, S023]. They polled 12.84% for the WA Senate in May 2025 [S025].
+- **FACT.** The Animal Justice Party holds one Legislative Council seat [S022].
 - **FACT.** Socialist Alliance WA has been a WAEC-registered party since 7 Jul 2026. On 15 Nov 2026 it is still the only explicitly socialist party on the WA register [S007, S026].
 - **Assessment.** Everything else is small or specialised: socialist groups, volunteer campaign coalitions, and a professional legal and advocacy sector that is funded mainly by government [S027].
 
@@ -39,12 +41,16 @@ From late October 2026 a seventh issue appears: opposition to the proposed UWA�
 
 | Sub-region | Visible left-side activity (documented) | Relative density (assessment) |
 |---|---|---|
-| **Inner Perth / CBD** | Forrest Place, Yagan Square, Russell Square and Wesley Corner rallies (City of Perth) [S031, S042, S043]. Boorloo Activist Centre, 15/5 Aberdeen St, Perth [S044]. Parliament House and the Land Forces security area [S030, S033]. UWA (Crawley, City of Perth) and Curtin campus clubs [S045, S046]. Greens state office, Stirling St [S047]. Trades Hall and the UnionsWA office [S048]. Luna Leederville film night (Vincent) [S049]. Crown Perth protest and Victoria Park community-space events (Victoria Park) [S035, S050]. | **Highest.** Most co-hosted events, the main shared venue, and the union and legal-sector offices. |
-| **Fremantle and southern coast** | WA Socialists launch and a 19.7% Fremantle East ward result (Oct 2025, CLAIM) [S051, S052]. Socialism Perth 2026, Fremantle [S053]. WA Anti-War Collective launch at Walyalup Koort [S054]. MUA WA base, North Fremantle [S055]. Stop AUKUS WA National Day of Action, Rockingham [S034]. Greens AUKUS forum, Rockingham [S056]. SCALES (Rockingham) [S030]. Greens Cockburn Sound forum [S057]. Right to Protest WA training, Fremantle [S058]. Murdoch University club (Melville) [S059]. | **Second.** A strong Fremantle base. Rockingham and Cockburn Sound are the focus of anti-AUKUS activity. |
-| **Eastern suburbs and Hills** | WA Socialists campaigning in Maylands and a 15.8% Bayswater South result (CLAIM) [S051, S060]. Midland protest, 10 Jun 2026 (police estimate about 400, via ABC) [S061]. ETU WA office, Bayswater [S062]. | **Moderate–low.** Mainly WA Socialists electoral work. |
-| **South-eastern suburbs** | WA Socialists campaigning in Cannington, with 24% in Canning Mason ward and 17.7% in Armadale River ward (CLAIM, unverified against WAEC returns) [S051, S060]. | **Moderate–low.** Electoral work only. No standing venue was found. |
-| **Northern suburbs** | One 2025 WA Socialists council candidacy (Stirling, Balga ward) [S051]. No other dated left-side activity was found. | **Low** on the evidence found. |
+| **Inner Perth / CBD** | Forrest Place, Yagan Square, Russell Square and Wesley Corner rallies (City of Perth) [S031, S042, S043]. Boorloo Activist Centre, 15/5 Aberdeen St, Perth [S044]. Parliament House and the Land Forces security area [S030, S033]. UWA (Crawley, City of Perth) campus clubs [S045, S046]. Curtin campus clubs are documented [S045, S088] but are not placed wholly in this sub-region: Curtin Bentley's LGA is unconfirmed (commonly treated as City of Canning, possibly split with Victoria Park). Greens state office, Stirling St [S047]. Trades Hall and the UnionsWA office [S048]. Luna Leederville film night (Vincent) [S049]. Crown Perth protest and Victoria Park community-space events (Victoria Park) [S035, S050]. | **Highest.** Most co-hosted events, the main shared venue, and the union and legal-sector offices. |
+| **Fremantle and southern coast** | WA Socialists launch and a 19.67% Fremantle East ward first-preference result (Nick Everett, 473 of 2,405, third, not elected; FACT) [S009, App. 9; party attribution S051, S052]. Socialism Perth 2026, Fremantle [S053]. WA Anti-War Collective launch at Walyalup Koort [S054]. MUA WA base, North Fremantle [S055]. Stop AUKUS WA National Day of Action, Rockingham [S034]. Greens AUKUS forum, Rockingham [S056]. SCALES (Rockingham) [S030]. Greens Cockburn Sound forum [S057]. Right to Protest WA training, Fremantle [S058]. Murdoch University club (Melville) [S059]. | **Second.** A strong Fremantle base. Rockingham and Cockburn Sound are the focus of anti-AUKUS activity. |
+| **Eastern suburbs and Hills** | WA Socialists campaigning in Maylands and a 15.84% Bayswater South first-preference result (Lewis Todman, 518 of 3,271, second, not elected; FACT) [S009, App. 9; party attribution S051, S060]. Midland protest, 10 Jun 2026 (police estimate about 400, via ABC) [S061]. ETU WA office, Bayswater [S062]. | **Moderate–low.** Mainly WA Socialists electoral work. |
+| **South-eastern suburbs** | WA Socialists campaigning in Cannington, with 24.02% in Canning Mason (Rachel Goldsbrough, 829 of 3,452, second) and 17.66% in Armadale River (Zoe Stevens, 378 of 2,140, third), neither elected (FACT) [S009, App. 9; party attribution S051, S060]. | **Moderate–low.** Electoral work only. No standing venue was found. |
+| **Northern suburbs** | No WA Socialists candidate appears in the WAEC 2025 results for Stirling. Balga ward was contested by three candidates, none of them the person named as a prospective candidate in August 2025 [S009, App. 9; S152]. No other dated left-side activity in this sub-region was found. | **Low** on the evidence found. |
 | **Western suburbs** | Social Reinvestment WA's registered office (West Leederville, Cambridge) [S063]. No rallies or campaigns were found. | **Lowest** on the evidence found. |
+
+**FACT.** In the 18 Oct 2025 ordinary council elections, WA Socialists-aligned candidates recorded these first-preference shares of formal votes: Canning Mason 24.02% (Rachel Goldsbrough, 829 of 3,452, second); Fremantle East 19.67% (Nick Everett, 473 of 2,405, third); Armadale River 17.66% (Zoe Stevens, 378 of 2,140, third); Bayswater South 15.84% (Lewis Todman, 518 of 3,271, second). None was elected [S009, App. 9]. Party attribution is from contemporaneous reports and candidate profiles [S051, S152]. A Red Flag claim of "10 candidates in 8 councils, none elected" [S051] was not independently re-derived, because WA local-government ballots do not show party.
+
+*Confidence on the four percentages: High. Confidence on the "10 candidates in 8 councils" total, and on membership figures: Low. Relative density remains an assessment at Medium. Where a size qualifier is needed: these wards had formal votes of 2,140 to 3,452.*
 
 *Limits.* Facebook and Instagram were not read systematically, so activity may be under-counted, especially in the outer sub-regions [S064]. Organisations with a statewide remit (Greens MLCs, Make Renting Fair, legal centres) are not tied to any one sub-region. One out-of-scope item was dropped: a 15 Nov 2026 forest tour in Mundijong (Serpentine-Jarrahdale) [S065].
 
@@ -54,11 +60,11 @@ From late October 2026 a seventh issue appears: opposition to the proposed UWA�
 
 | Party | Registration (FACT) | Electoral standing | Recent public activity (dated) | Tags / confidence |
 |---|---|---|---|---|
-| **The Greens (WA) Inc** | WAEC registered 9 Mar 2023. AEC registered. Party secretary on the WAEC register: Brady Rickert-O'Shea [S007, S026] | 2025 LC: 170,052 first preferences (10.94%), 4 MLCs. 2025 WA Senate: 12.84%. WA House: 11.97% [S022, S025, S066]. Secret Harbour by-election (29 Aug 2026): 7.76% primary (Wikipedia citing WAEC; Green Left gives 7.64%) [S067, S068] | 15 Feb 2026: MLC Sophie McNeill said the party was "deeply concerned" about the proposed protest laws [S028]. Sep 2026: opposed the Land Forces Event (Special Powers) Bill in the Council [S029, S069]. 21 Jul: co-hosted the Crown Perth protest against Pauline Hanson [S035]. 25 Aug: Rockingham AUKUS forum ("100+", CLAIM) [S056]. 2 Oct: MLC media conference against exclusion orders [S070]. Oct 2026: opposes the university merger [S040, S071] | KQ6; KQ2. High |
+| **The Greens (WA) Inc** | WAEC registered 9 Mar 2023. AEC registered. Party secretary on the WAEC register: Brady Rickert-O'Shea [S007, S026] | 2025 LC: 170,052 first preferences (10.94%), 4 MLCs. 2025 WA Senate: 12.84%. WA House: 11.97% [S022, S025, S066]. Secret Harbour by-election (29 Aug 2026): Greens primary reported as 7.76% (Wikipedia citing WAEC [S067]) and as 7.64% (Green Left [S068]); not re-derived from the WAEC release [S005] in this pass | 15 Feb 2026: MLC Sophie McNeill said the party was "deeply concerned" about the proposed protest laws [S028]. Sep 2026: opposed the Land Forces Event (Special Powers) Bill in the Council [S029, S069]. 21 Jul: co-hosted the Crown Perth protest against Pauline Hanson [S035]. 25 Aug: Rockingham AUKUS forum ("100+", CLAIM) [S056]. 2 Oct: MLC media conference against exclusion orders [S070]. Oct 2026: opposes the university merger [S040, S071] | KQ6; KQ2. High |
 | **Greens MLCs** (FACT) [S072] | — | Brad Pettitt MLC (Parliamentary Leader); Sophie McNeill MLC; Tim Clifford MLC; Jess Beckerling MLC | See 7.9 | KQ6. High |
-| **Animal Justice Party** | WAEC registered 20 Apr 2023. Secretary on the register: Amanda McGovern [S007, S026] | 2025 LC: 18,803 votes (1.21%), 1 MLC (Amanda Dorn). 2025 WA Senate: 1.11% [S025, S024] | No 2026 participation in the coalitions described here was found. Placing it to the left of Labor is contested [S024] | KQ6. Medium |
-| **Socialist Alliance WA** | **WAEC registered 7 Jul 2026** as "Socialist Alliance WA" (abbreviation "Socialist Alliance"). Party secretary on the WAEC register: Samuel Wainwright (re-checked 15 Nov 2026) [S007, S026]. National party AEC-registered [S073] | 2025 federal: Fremantle 970 votes (0.95%). WA Senate 3,974 (0.25%) [S025, S074] | 21 Jul: co-host, Crown protest [S035]. 6 Aug: co-host, Hiroshima–Nagasaki vigil [S042]. 29 Aug: anti-racism forum with CPA-WA [S075]. 3 Sep: Secret Harbour analysis [S068]. 17 Oct: forum on Labor's climate plan advertised (whether it went ahead was not verified) [S076]. Nov 2025: declined to merge with the Socialist Party project but offered cooperation [S077] | KQ6. High (registration); Medium (activity) |
-| **WA Socialists** (WA arm of the Australian Socialist Party) | **Not WAEC-registered.** On 15 Nov 2026 the WAEC register does not list it and the applications page shows "no advertised applications" (FACT) [S007, S026]. Federal name registration unresolved. The AEC preliminarily rejected "Socialist Party" in Nov 2025, and no final decision on "Australian Socialist Party" was found [S078]. CLAIM (Partisan, Feb 2026): 438 of the 500 registration forms needed were complete [S079]. Its join form asks members to confirm eligibility for "state and federal electoral registrations" [S080] | Oct 2025 councils: 10 candidates in 8 councils, none elected. Best results 15.8–24% in low-turnout wards (CLAIM, Red Flag) [S051] | 21 Jul: co-organised the Crown protest (about 80 per ABC; about 50 per 6PR) [S081, S082]. Oct 2026: anti-One Nation yard-sign and door-knocking campaign. 31 Oct "Protest far right monsters" (Burswood) advertised; outcome not verified [S036]. Upcoming: 28 Nov end-of-year event, Perth [S036]. Australian Socialist Party founded 18–19 Jul 2026 (more than 5,000 members nationally, CLAIM) [S083] | KQ6; KQ2. High (registration status); Low (membership figures) |
+| **Animal Justice Party** | WAEC registered 20 Apr 2023. Secretary on the register: Amanda McGovern [S007, S026] | 2025 LC: 18,803 votes (1.21%), 1 MLC (Amanda Dorn) [S022]. 2025 WA Senate: 1.11% [S025] | No 2026 participation in the coalitions described here was found. Placing it to the left of Labor is contested [S024] | KQ6. Medium |
+| **Socialist Alliance WA** | **WAEC registered 7 Jul 2026** as "Socialist Alliance WA" (abbreviation "Socialist Alliance"). Party secretary on the WAEC register: Samuel Wainwright (re-checked 15 Nov 2026) [S007, S026]. National party AEC-registered [S073] | 2025 federal: Fremantle 970 votes. WA Senate 3,974 (0.25%) [S025, S074] | 21 Jul: co-host, Crown protest [S035]. 6 Aug: co-host, Hiroshima–Nagasaki vigil [S042]. 29 Aug: anti-racism forum with CPA-WA [S075]. 3 Sep: Secret Harbour analysis [S068]. 17 Oct: forum on Labor's climate plan advertised (whether it went ahead was not verified) [S076]. Nov 2025: declined to merge with the Socialist Party project but offered cooperation [S077] | KQ6. High (registration); Medium (activity) |
+| **WA Socialists** (WA arm of the Australian Socialist Party) | **Not WAEC-registered.** On 15 Nov 2026 the WAEC register does not list it and the applications page shows "no advertised applications" (FACT) [S007, S026]. Federal name registration unresolved. The AEC preliminarily rejected "Socialist Party" in Nov 2025, and no final decision on "Australian Socialist Party" was found [S078]. CLAIM (Partisan, Feb 2026): 438 of the 500 registration forms needed were complete [S079]. Its join form asks members to confirm eligibility for "state and federal electoral registrations" [S080] | **FACT.** In the 18 Oct 2025 ordinary council elections, WA Socialists-aligned candidates recorded these first-preference shares of formal votes: Canning Mason 24.02% (Rachel Goldsbrough, 829 of 3,452, second); Fremantle East 19.67% (Nick Everett, 473 of 2,405, third); Armadale River 17.66% (Zoe Stevens, 378 of 2,140, third); Bayswater South 15.84% (Lewis Todman, 518 of 3,271, second). None was elected [S009, App. 9]. Party attribution is from contemporaneous reports and candidate profiles [S051, S152]. A Red Flag claim of "10 candidates in 8 councils, none elected" [S051] was not independently re-derived, because WA local-government ballots do not show party | 21 Jul: co-organised the Crown protest (about 80 per ABC; about 50 per 6PR) [S081, S082]. Oct 2026: anti-One Nation yard-sign and door-knocking campaign. 31 Oct "Protest far right monsters" (Burswood) advertised; outcome not verified [S036]. Upcoming: 28 Nov end-of-year event, Perth [S036]. Australian Socialist Party founded 18–19 Jul 2026 (more than 5,000 members nationally, CLAIM) [S083] | KQ6; KQ2. High (registration status); High (four ward percentages, [S009]); Low (10-in-8 total and membership figures) |
 
 **WA Labor and Labor Left (context only, not profiled).** [KQ6] *Confidence: Medium.*
 - **FACT.** WA Labor governs after its 2025 landslide [S022].
@@ -175,25 +181,27 @@ The table lists public roles as stated in the sources. It has no biographies or 
 | Tim Clifford | MLC | The Greens (WA) | [S072] |
 | Jess Beckerling | MLC | The Greens (WA) | [S072] |
 | Brady Rickert-O'Shea | Party secretary (WAEC register) | The Greens (WA) | [S026] |
-| Amanda Dorn | MLC | Animal Justice Party | [S024] |
+| Amanda Dorn | MLC | Animal Justice Party | [S022] |
 | Amanda McGovern | Party secretary (WAEC register) | Animal Justice Party | [S026] |
-| Samuel (Sam) Wainwright | Party secretary (WAEC register); national co-convenor | Socialist Alliance WA / Socialist Alliance | [S026, S068] |
+| Samuel (Sam) Wainwright | Party secretary (WAEC register); national co-convenor (CLAIM, Green Left) | Socialist Alliance WA / Socialist Alliance | [S026, S068] |
 | Josh Last; Jade "Nova" Sobieralski; Riley Breen | 2025 federal candidates (Fremantle; WA Senate) | Socialist Alliance | [S151] |
-| Vashti Fox | Secretary | WA Socialists | [S083] |
-| Lewis Todman; Rachel Goldsbrough; Nick Everett; Nick Brown | 2025 council candidates (Bayswater South; Canning Mason; Fremantle East; Stirling Balga) | WA Socialists | [S051, S152] |
-| Nick Everett | Described as chairperson (AAP, Jun 2024) and secretary (Red Flag, Oct 2025) | Friends of Palestine WA | [S153, S051] |
-| Rebecca Barrigos; Omar Hassan | National convenors (not WA-based) | Australian Socialist Party | [S083] |
-| Rikki Hendon | Secretary | UnionsWA | [S154] |
-| Mick Buchan; Brad Upton | State secretary; assistant secretary | CFMEU WA | [S048] |
+| Vashti Fox | Secretary (**unverified**; not listed on the organisation's current About page; rests on a July 2026 Red Flag report) | WA Socialists | [S083] |
+| Lewis Todman; Rachel Goldsbrough; Nick Everett | 2025 council candidates (Bayswater South; Canning Mason; Fremantle East) | WA Socialists | [S051, S009] |
+| Nick Everett | Described as chairperson (AAP, Jun 2024) and as secretary (Red Flag, Oct 2025). Current role **unverified** as at 15 Nov 2026 | Friends of Palestine WA | [S153, S051] |
+| Rebecca Barrigos; Omar Hassan | National convenors (not WA-based) (**unverified** on a current official page this pass) | Australian Socialist Party | [S083] |
+| Rikki Hendon | Secretary | UnionsWA | UnionsWA "Our team" page, https://www.unionswa.com.au/about-us/our-team/ (S-ID pending PERTH-07 assignment; not [S154]) |
+| Mick Buchan; Brad Upton | State secretary; assistant secretary (**unverified** on a current official CFMEU page this pass; Mick Buchan is listed as a UnionsWA Vice-President for the CFMEU) | CFMEU WA | [S048] |
 | Adam Woodage | State Secretary | ETU WA | [S041] |
 | Matt Roberts | Executive Director | Conservation Council of WA | [S038] |
-| Sarah Schwartz | Legal Director | Human Rights Law Centre | [S134] |
-| Anna Copeland | Supervising Solicitor | SCALES | [S030] |
-| Chelsea McKinney | CEO | Community Legal WA | [S139] |
-| Wayne Nannup | CEO | ALSWA | [S142] |
-| Kath Snell | CEO, Shelter WA (spokesperson for the rent-cap report) | Shelter WA / Make Renting Fair | [S122] |
-| Megan Krakouer | Co-organiser and spokesperson | Boorloo Aboriginal Alliance | [S127, S128] |
-| Uncle Hedley Hayward | Noongar Elder; co-convenor and rally organiser | Noongar Justice Network / Invasion Day Boorloo | [S125, S155] |
+| Sarah Schwartz | Legal Director (**unverified** on a current official page this pass) | Human Rights Law Centre | [S134] |
+| Anna Copeland | Supervising Solicitor (**unverified** on a current official page this pass) | SCALES | [S030] |
+| Chelsea McKinney | CEO (**unverified** on a current official page this pass) | Community Legal WA | [S139] |
+| Wayne Nannup | CEO (**unverified** on a current official page this pass) | ALSWA | [S142] |
+| Kath Snell | CEO, Shelter WA (spokesperson for the rent-cap report) (**unverified** on a current official page this pass) | Shelter WA / Make Renting Fair | [S122] |
+| Megan Krakouer | Co-organiser and spokesperson (**unverified** on a current official page this pass) | Boorloo Aboriginal Alliance | [S127, S128] |
+| Uncle Hedley Hayward | Noongar Elder; co-convenor and rally organiser (**unverified** on a current official page this pass) | Noongar Justice Network / Invasion Day Boorloo | [S125, S155] |
+
+*Note.* Nick Brown was named as a prospective Balga candidate in August 2025 [S152] but does not appear in the WAEC Balga result [S009].
 
 *Not listed:* rank-and-file members, campus club officers (shown on Guild pages), people named only as defendants, political staffers, and anyone whose role would rest on a name match. Officer lists change often, so PERTH-07 should re-check them before publication.
 
@@ -284,17 +292,17 @@ The table lists public roles as stated in the sources. It has no biographies or 
 
 ## 7.11 Node evaluation: reach and coverage
 
-[KQ6; KQ8 for sub-region coverage] *Confidence: Medium.* This table is descriptive. It records public reach, issue coverage and sub-region coverage. It does not assess weaknesses or vulnerabilities.
+**Assessment** (not a fact table). [KQ6; KQ8 for sub-region coverage] *Confidence in the index: Medium.* The **public reach index (0–5)** is an editorial judgement carried from *Left of Labor* Ed. 2 [S157] and reviewed against 15 Nov 2026 sources. The method is the 0–5 scale set out below. The "Reader band" column is only a grouping of those editorial scores. It is not a source-reliability rating, and it does not make a score of 4–5 a High-confidence fact. Issue and sub-region columns are drawn from documented 2025–26 activity in 7.1–7.8 and 7.13. This table does not assess weaknesses or vulnerabilities, and it is not a basis for targeting.
 
 **Criteria.**
-- **Public reach index (0–5)** is an editorial judgement carried from *Left of Labor* Ed. 2 [S157] and checked against 15 Nov sources:
+- **Public reach index (0–5)** is an editorial judgement carried from *Left of Labor* Ed. 2 [S157] and reviewed against 15 Nov 2026 sources:
   - 5 = statewide parliamentary or institutional presence;
   - 4 = large organisation, or a reliable mobiliser of thousands;
   - 3 = established organisation with a regular public footprint;
   - 2 = small active group;
   - 1 = minimal or unverified Perth presence;
   - 0 = none found.
-- Readers see **High** for 4–5, **Medium** for 3 and **Low** for 0–2. "n.r." means not rated in Ed. 2, with a 15 Nov assessment given in brackets where possible.
+- The "Reader band" column groups those editorial scores: **High** for 4–5, **Medium** for 3 and **Low** for 0–2. As noted above, this is not a source-reliability rating. "n.r." means not rated in Ed. 2, with a 15 Nov assessment given in brackets where possible.
 - **Issue coverage** lists the issue areas in which the organisation has documented 2025–26 public activity: Pal = Palestine; War = anti-war/AUKUS; Prot = protest rights/civil liberties; Clim = climate/environment; Hous = housing/renters; FN = First Nations justice; FR = anti-far-right; Work = workers/industrial; YJ = youth justice; Ref = refugees; Edu = higher education; Qr = queer/trans rights.
 - **Sub-region coverage** lists the approved sub-regions with documented 2025–26 activity, offices or candidacies: IP = Inner Perth/CBD; W = Western suburbs; N = Northern suburbs; E = Eastern suburbs and Hills; SE = South-eastern suburbs; FS = Fremantle and southern coast. "SW" means a statewide remit without a local footprint in the sources.
 
@@ -303,7 +311,7 @@ The table lists public roles as stated in the sources. It has no biographies or 
 | 1 | Parties | The Greens (WA) | 5 | High | Prot; Pal; War; Clim; Hous; FR; Edu; YJ | IP; FS (+ statewide electoral) |
 | 2 | Parties | Animal Justice Party (WA) | 2 | Low | (animal welfare; not in mapped coalitions) | SW (electoral only) |
 | 3 | Parties | Socialist Alliance WA | 2 | Low | FR; War; Clim; Pal; Prot | IP; FS |
-| 4 | Parties | WA Socialists | 3 | Medium | FR; Work; Pal | IP; E; SE; FS; N |
+| 4 | Parties | WA Socialists | 3 | Medium | FR; Work; Pal | IP; E; SE; FS |
 | 5 | Socialist/progressive | Socialist Alternative and campus clubs | 3 | Medium | FR; Pal; War; Work | IP; FS |
 | 6 | Socialist/progressive | CPA – Perth Branch | 1 | Low | War; FR; Pal | IP |
 | 7 | Socialist/progressive | Red Spark | 1 | Low | War | IP; FS |
@@ -317,7 +325,7 @@ The table lists public roles as stated in the sources. It has no biographies or 
 | 15 | Unions | ETU WA | n.r. [3] | Medium | Work | E |
 | 16 | Unions | CPSU/CSA (WA) | n.r. [3] | Medium | Work | IP |
 | 17 | Unions | NTEU WA and student guilds | n.r. [3] | Medium | Edu | IP |
-| 18 | Coalitions | FOPWA | 4 | High | Pal; War | IP |
+| 18 | Coalitions | FOPWA | 4† | High | Pal; War | IP |
 | 19 | Coalitions | WA Anti-War Collective | 3 | Medium | War; Pal; Prot | IP; FS |
 | 20 | Coalitions | Stop AUKUS WA | 2 | Low | War | IP; FS |
 | 21 | Coalitions | Peace networks (IPAN, MAPW, Reject AUKUS Rockingham, etc.) | n.r. [2] | Low | War | IP; FS |
@@ -325,7 +333,7 @@ The table lists public roles as stated in the sources. It has no biographies or 
 | 23 | Coalitions | Jews for Palestine WA | 1 | Low | Pal | IP |
 | 24 | Coalitions | Unionists for Palestine WA and sector groups | 2 | Low | Pal; Work | IP |
 | 25 | Coalitions | Make Renting Fair WA | 3 | Medium | Hous | SW |
-| 26 | Coalitions | Invasion Day Boorloo / Noongar Justice Network | 4 | High | FN; YJ | IP |
+| 26 | Coalitions | Invasion Day Boorloo / Noongar Justice Network | 4† | High | FN; YJ | IP |
 | 27 | Coalitions | Boorloo Aboriginal Alliance | 3 | Medium | FN | IP |
 | 28 | Climate | Conservation Council of WA | 4 | High | Clim | IP |
 | 29 | Climate | Disrupt Burrup Hub | 3 | Medium | Clim | IP; FS |
@@ -350,16 +358,18 @@ The table lists public roles as stated in the sources. It has no biographies or 
 
 *Sources:* ratings come from [S157]. Issue and sub-region entries are drawn from the citations in 7.1–7.8 and 7.13. Ratings in square brackets are PERTH-05 assessments for nodes that Ed. 2 did not rate. Labor and Labor Left are context only and are not rated.
 
+† Score 4 is carried from Ed. 2; the 2025–26 crowd counts in this draft are organiser-side or unverified.
+
 **Summary (descriptive).**
 1. Only the Greens (WA) reach the top of the index on institutional grounds: seats and registration [S022, S026]. The highest-rated non-party nodes are FOPWA (mobilisation), Invasion Day Boorloo (recurring large rally), UnionsWA, CCWA and ALSWA (institutional) [S031, S027].
-2. On documented sub-region coverage, WA Socialists has the widest footprint (five of six sub-regions, mainly through 2025 council candidacies) [S051]. Most other nodes are documented only in Inner Perth/CBD, or there and in Fremantle and southern coast.
+2. On documented sub-region coverage, WA Socialists has the widest footprint among the nodes listed (**four of six** sub-regions — IP, E, SE, FS — mainly through 2025 council candidacies verified in [S009]). Most other nodes are documented only in Inner Perth/CBD, or there and in Fremantle and southern coast. No verified 2025 candidacy was found in the Northern suburbs.
 3. Issue coverage is broadest for the Greens (WA) and Socialist Alliance WA. Protest rights is the issue shared by the most node types (party, coalition, legal) in 2026 [S030, S033, S134].
 
 ---
 
 ## 7.12 Funding (disclosed only)
 
-[KQ6] *Confidence: High for statutory figures.* National totals are not WA or Greater Perth figures. Individual donors are never named. "Unknown" means not found in the public sources checked. It does not mean the organisation has no funding.
+[KQ6] *Confidence: High for statutory figures, as recorded on the October extracts.* National totals are not WA or Greater Perth figures. Individual donors are never named. "Unknown" means not found in the public sources checked. It does not mean the organisation has no funding. Statutory funding totals in this table (WAEC and AEC 2024–25 returns, and ACNC AIS FY24 figures) are as recorded on the October extracts [S073, S087, S027, S158] and were not re-derived in this pass.
 
 | Entity | Disclosed figure | Period and source | Note |
 |---|---|---|---|
@@ -403,7 +413,7 @@ The table lists public roles as stated in the sources. It has no biographies or 
 | 14–16 Aug | Socialism Perth 2026 | Socialist Alternative | FS (Fremantle) | "Over 100" yearly (CLAIM) | [S053] |
 | 20 Aug | HRLC letter to the Attorney-General on constitutional risk | HRLC | — | — | [S135] |
 | 25 Aug | AUKUS forum, Rockingham | Greens (WA) | FS | "100+" (CLAIM) | [S056] |
-| 29 Aug | Secret Harbour by-election | — | FS (Rockingham) | One Nation won. Greens 7.76% primary. No socialist candidate | [S067] |
+| 29 Aug | Secret Harbour by-election | — | FS (Rockingham) | One Nation won. Greens primary reported as 7.76% [S067] and 7.64% [S068]; not re-derived from the WAEC release [S005] this pass. No socialist candidate | [S067, S068, S005] |
 | 29 Aug | Forum "Solidarity will defeat racism" | SA WA; CPA-WA | IP | — | [S075] |
 | 8 Sep | Protest against the Land Forces Bill, Parliament | Right to Protest WA (among others) | IP | — | [S058] |
 | 10 Sep | Land Forces Bill passed the Legislative Council (Royal Assent 16 Sep) | — | — | Supported by Liberals and One Nation; opposed by the Greens | [S029, S069, S159] |
@@ -433,7 +443,7 @@ The table lists public roles as stated in the sources. It has no biographies or 
 
 ---
 
-## 7.14 What drives the left, and where stated positions overlap
+## 7.14 Stated aims, documented sources of strength, and where positions overlap
 
 [KQ6] Part (a) reports what organisations *say* about their own aims, quoted or closely paraphrased and sourced. It does not infer motives. Part (b) lists documented institutional facts. Part (c) sets out issues where left-side groups' stated positions overlap with positions publicly stated by centre-right or non-partisan bodies, with each side sourced. Nothing here is a recommendation.
 
@@ -466,7 +476,7 @@ The table lists public roles as stated in the sources. It has no biographies or 
 
 | Fact | Detail | Source | Confidence |
 |---|---|---|---|
-| Parliamentary seats | Greens 4 of 37 Legislative Council seats and a share of the balance of power. AJP 1 seat | [S022, S023, S024] | High |
+| Parliamentary seats | Greens 4 of 37 Legislative Council seats and a share of the balance of power. AJP 1 seat | [S022, S023] | High |
 | Party registration | WAEC-registered: Greens (WA), Animal Justice, Socialist Alliance WA. WA Socialists not registered (15 Nov 2026) | [S026, S007] | High |
 | Public funding | Greens (WA) received $507,768 in WAEC public funding (2024–25) | [S073] | High |
 | Union links | UnionsWA's associated entity is declared as associated with WA Labor, and UnionsWA promoted the 11 Oct Gaza day. ETU WA disclosed a $2,500 gift to the Greens. UnionsWA opposes the university merger | [S087, S032, S073, S041] | High |
@@ -515,7 +525,7 @@ These are descriptive public signals at organisation or institution level. Where
 
 ## Appendix D (left-side): Organisations' published contact points
 
-Organisations only. Official websites or published organisational addresses only. No individual's details. Elected members should be contacted through their official parliamentary offices.
+Organisations only. Official websites or published organisational addresses only. No individual's details. Contact points for elected members are their official parliamentary offices.
 
 | Organisation | Published contact point |
 |---|---|
@@ -557,13 +567,15 @@ Addresses are as published by each organisation in the cited sources. PERTH-07 s
 
 ## HANDOFF
 - **From:** PERTH-05 Left-Side Landscape Analyst
-- **To:** PERTH-07 Fact-Checker; PERTH-01 Editor-in-Chief (copy of 7.11 and 7.14 for PERTH-04 in `05-left-landscape/7.11-7.14-for-PERTH-04.md`)
-- **Version:** Version 1.2-draft-PERTH-05-2026-11-15
-- **Status:** ready for fact-check
-- **Delivered:** Section 7 (7.1–7.14), Appendix C (left-side), Appendix D (left-side) in `05-left-landscape/section-7-left-landscape.md`; extract of 7.11 and 7.14 in `05-left-landscape/7.11-7.14-for-PERTH-04.md`; 145 new rows in `sources/source-log.csv`.
+- **To:** PERTH-07 Fact-Checker (re-check); PERTH-01 Editor-in-Chief (status). The synced extract of 7.11 and 7.14 remains in `05-left-landscape/7.11-7.14-for-PERTH-04.md` for PERTH-04.
+- **Version:** Version 1.2-draft-PERTH-05-2026-11-16
+- **Status:** ready for re-check
+- **Delivered:** CR-003 fixes to Section 7 (7.1–7.14), Appendix C (left-side) and Appendix D (left-side) in `05-left-landscape/section-7-left-landscape.md`; extract of 7.11 and 7.14 kept in sync in `05-left-landscape/7.11-7.14-for-PERTH-04.md`. `sources/source-log.csv` was not edited (repo rule: only PERTH-07 assigns S-numbers; CR-003 asked PERTH-05 not to edit the log).
+- **Fixes applied (CR-003):** F01–F04 applied in full using R01–R04. F06, F07, F08, F10, F11, F12, F13, F14 (October-extracts label), F15 and F16 applied. F05 partly applied (Wikipedia no longer treated as the primary cite; 7.76% / 7.64% not re-derived from [S005], and CR-004 did not confirm the Greens primary). F09 partly applied (UnionsWA "Our team" page cited by URL for Rikki Hendon; [S154] no longer used for that claim).
+- **New S-IDs:** none assigned by PERTH-05. Please assign an S-ID for the UnionsWA "Our team" page (https://www.unionswa.com.au/about-us/our-team/) and replace the pending citation in 7.9 (F09). CR-003 source-notes for S009, S022, S024, S051, S067, S073, S074, S083, S087, S152, S153, S154 and S157 are proposals only and have not been written into the master log.
 - **Key Questions covered:** KQ6 (main, every finding); KQ2 (party standing, elected members, Unit 18 and merger positions); KQ8 (sub-region coverage, venues); KQ1 (renters, Cockburn Sound); KQ7 (protest-law row in 7.14c).
-- **Sources used:** 146 IDs. **New, flagged for PERTH-07: S022–S166** (added_by=PERTH-05). Reused existing: S007 (WAEC applications and notices). Of the new IDs, 29 were accessed or re-checked 11–15 Nov 2026 (S026, S030, S036–S037, S040–S041, S043, S045–S046, S057, S062, S065, S069, S071, S080, S095, S097, S102, S122, S131, S133, S136, S149, S157, S159–S160, S164–S166). The other 116 are carried from *Left of Labor* Ed. 2 or the 7 Oct map with their original Oct 2026 access dates and were not re-fetched (S022–S025, S027–S029, S031–S035, S038–S039, S042, S044, S047–S056, S058–S061, S063–S064, S066–S068, S070, S072–S079, S081–S094, S096, S098–S101, S103–S121, S123–S130, S132, S134–S135, S137–S148, S150–S156, S158, S161–S163). Grades are provisional: statutory registers A1; mainstream media B2; organisations' own pages B2 for their own statements; movement media C3 (event listings C2); Wikipedia C2.
-- **Confidence:** Medium overall. High for registers, seats, statutory funding and dated mainstream-reported events. Medium for sub-region density, matrix and reach index (editorial). Low for movement-media crowd and membership figures (CLAIM).
-- **Open questions:** (1) Outcome of the HRLC–SCALES Supreme Court matter after the 13 Oct directions hearing; no judgment found. (2) Whether the 17 Oct SA WA forum, 24 Oct QLB gig and 31 Oct WA Socialists Burswood protest went ahead; no mainstream coverage checked. (3) No mainstream crowd count found for the 11 Oct Global Day for Gaza (GL ~1,500 only). (4) WA Socialists' 2025 ward percentages are Red Flag CLAIMs, not checked against WAEC returns (S009 from PERTH-02 may allow this). (5) Liberal/Nationals positions on raising the age of criminal responsibility, and paired statements on cost of living, bushfire, amenity and youth safety, were not sourced. (6) Business participants in the UnionsWA-reported Clean Energy, Jobs & Industry Plan not identified. (7) FWC union financial reports not read (OQ-010); ACNC 2025 AIS not re-downloaded. (8) Office-bearer lists (7.9) should be re-checked before publication. (9) Social media not read (OQ-009), so outer sub-regions may be under-counted. (10) Curtin Bentley campus LGA attribution: placed in Inner Perth/CBD; PERTH-02 to confirm.
-- **Legitimate-use test:** passed. The section is descriptive only, with no recommendations, tactics, targeting, vulnerability analysis or inferred motives. 7.11 reports reach and coverage, not weaknesses. 7.13 is a calendar with no advice. 7.14(c) records stated positions only. People appear only in public roles. Appendix D lists organisational contact points only. No "What this means for organisers" box appears in Section 7.
+- **Sources used:** Existing IDs only. Ward percentages and the Balga correction now cite [S009] (reused; PERTH-02). LC seats and AJP totals prefer [S022]. Secret Harbour Greens primary is flagged pending [S005]. No source-log rows were added or amended.
+- **Confidence:** Medium overall. High for registers, seats, the four WAEC ward percentages [S009], and dated mainstream-reported events. Statutory funding remains High only as recorded on the October extracts (OQ-11). Medium for sub-region density and for 7.11 as a labelled editorial assessment. Low for movement-media crowd and membership figures (CLAIM), the unreproduced 10-in-8 total, unverified offices, and the 10-in-8 / Northern-suburbs absence claims beyond what [S009] shows.
+- **Open questions:** OQ-1 (HRLC–SCALES outcome) remains open. OQ-2 (17 / 24 / 31 Oct events) remains open. OQ-3 (mainstream 11 Oct crowd count) remains open; GL ~1,500 stays CLAIM. OQ-4 resolved as to the four ward percentages; the unreproduced 10-in-8 total remains open; Nick Brown / Balga is corrected (F01). OQ-5 (Liberal/Nationals on raising the age; other paired issues) remains open. OQ-6 (business participants in the Clean Energy plan) remains open; that 7.14(c) row stays Low. OQ-7 (FWC reports; ACNC 2025 AIS) remains open. OQ-8 partly resolved: unconfirmed 7.9 roles are marked **unverified** and still need a pre-publication official-page re-check. OQ-9 (social media not read; outer sub-regions may be under-counted) remains open. OQ-10 (Curtin Bentley LGA) remains open; Curtin is no longer placed wholly in Inner Perth. OQ-11 (7.12 statutory totals) remains open; rows labelled as October extracts. OQ-12 (Fremantle SA 0.95%) treated as unresolved: the percentage was dropped; 970 votes retained.
+- **Legitimate-use test:** passed. The section is descriptive only, with no recommendations, tactics, targeting, vulnerability analysis or inferred motives. 7.11 is labelled an Assessment, not a fact table, and is not a basis for targeting. 7.13 is a calendar with no advice. 7.14 is retitled so the heading does not imply motives; 7.14(c) records stated positions only. People appear only in public roles. Appendix D lists organisational contact points only. No "What this means for organisers" box appears in Section 7.
 
