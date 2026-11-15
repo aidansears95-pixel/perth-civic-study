@@ -39,7 +39,7 @@ Table 4.1 OSM-mapped community venues by sub-region, 15 Nov 2026 [S167]; ERP 202
 
 > **Limitation.** OpenStreetMap is volunteer-mapped and incomplete, especially in new estates. Treat counts as a sample for comparing sub-regions, not an inventory. Council facility registers are the authoritative list. Confidence: Low for any single LGA count, Medium for sub-region comparisons.
 
-**Charities (not regenerated).** No ACNC register extract with locations is on disk. The register is published on data.gov.au (CSV about 15 MB, updated 9 Nov 2026) [S168], but it has no LGA field, and a postcode-to-LGA split for the six sub-regions would need an extra correspondence file. That is beyond this pass. **Ed4's 4,004 charities (39-LGA postcodes) is withdrawn and not reused.** KQ3, KQ5, KQ6.
+**Charities (not regenerated).** No ACNC register extract with locations is on disk. The register is published on data.gov.au (CSV about 15 MB, updated 9 Nov 2026) [S168], but it has no LGA field, and a postcode-to-LGA split for the six sub-regions would need an extra correspondence file. Charity counts are an open item, deferred by the Editor on 15 Nov 2026 because of usage, and may reopen for PERTH-03. **Ed4's 4,004 charities (39-LGA postcodes) is withdrawn and not reused.** KQ3, KQ5, KQ6.
 
 ### What this means for organisers
 Use Table 4.1 to see where rooms are scarce (Northern, then South-eastern and the Fremantle–Rockingham coast), not to pick a room. The working list is each council's bookable-facilities page. In the Hills, ask brigades about hall use on their terms; in the Northern growth estates, schools, libraries and sports clubhouses are the realistic meeting places.
@@ -94,11 +94,11 @@ An inaccessible meeting excludes the older residents and parents with prams who 
 |---|---|---|
 | Venue basis | 1,196 OSM venues, 39 LGAs, five sub-regions (Edition 1 extract) | 1,691 mapped features, 29 LGAs, six sub-regions, new tag definitions [S167]; not comparable |
 | Venues per 10k | 4.8 study area; Northern 2.7 | 7.4 overall (4.3 excluding pitches); Northern 6.2 (2.8 excluding pitches) |
-| Charity count | 4,004 (39-LGA postcodes) | Withdrawn; not regenerated |
+| Charity count | 4,004 (39-LGA postcodes) | Withdrawn; open item, deferred by the Editor 15 Nov (usage); may reopen for PERTH-03 |
 | Capacity/accessibility | Not assessed | Not assessed (unchanged) |
 
 ### Open questions (Section 4)
-1. Charity counts by sub-region: download the ACNC register [S168] plus an ABS postcode-to-LGA correspondence, or address-geocode the records; needs a decision on cost (KQ3, KQ5, KQ6).
+1. **Open item: ACNC charity counts by sub-region. Deferred by the Editor on 15 Nov 2026 because of usage; may reopen for PERTH-03.** Method if reopened: the ACNC register [S168] plus an ABS postcode-to-LGA correspondence, or address-geocoding of the records (KQ3, KQ5, KQ6).
 2. Validate the OSM gaps against council facility registers for Rockingham, Kwinana and Wanneroo (KQ8).
 3. Collect published capacities and access features for the 20 most-used council venues (KQ4, KQ8).
 4. Re-access S169–S171 (inherited URLs from Ed4) before publication (KQ7).
@@ -115,5 +115,5 @@ An inaccessible meeting excludes the older residents and parents with prams who 
 - **Key Questions covered:** KQ3, KQ4, KQ5 (charity gap noted), KQ6, KQ7, KQ8, KQ9.
 - **Sources used:** S001, S002, S021, plus **new S167–S171, flagged for PERTH-07**: S167 OSM Overpass extract, 15 Nov 2026; S168 ACNC register (data.gov.au, referenced, not processed); S169 ACNC elections and advocacy guidance; S170 City of Perth marches and rallies guidance; S171 Public Order in Streets Act 1984.
 - **Confidence:** Medium for sub-region venue comparisons (one reproducible query, volunteer-mapped data); Low for any single-LGA count; capacity and accessibility not assessed.
-- **Open questions:** five, listed above. Priorities: the ACNC charity counts decision and checking OSM gaps against council registers.
+- **Open questions:** five, listed above. Priorities: checking OSM gaps against council registers. ACNC charity counts are deferred by the Editor (15 Nov, usage) and may reopen for PERTH-03.
 - **Legitimate-use test:** Passed. Venue guidance is about lawful, honest booking; the charity and church premises rule is retained; no private individuals are named; no action targets any group.
