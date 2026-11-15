@@ -29,3 +29,4 @@ Queued:
 - Log housekeeping (PERTH-07): adopt S219 and S221–S229; annotate S220 as a duplicate of S169 (URL already corrected in `2159ccd`); point S223 at the Apply-for-DGR URL; update S227/S228 canonical URLs; update S169 title and `date_accessed` to 2026-11-16. S176–S184 `date_accessed` already set. Continue new IDs after S231. Authors must not edit the log.
 - Appendix I register: done (see Done and pushed).
 - Top-5 challenge review, waiting on 8.9.
+- CR-008 fix re-checks: F01–F05 **CLEARED** (397690b/b265581, 9bbf483, 723600f); F06 at reassembly.

@@ -73,3 +73,12 @@ The assembled draft will continue to show the pre-closure OQ-60 row until PERTH-
 - Inherited 12.4% / 16.2% volunteering figures remain flagged as unverified Edition 4 39-LGA extracts (OQ-13). They were not treated as unlabelled Census defects.
 - Working-file paths (`02-area-profile/data/…`, the funding-check script, AEC CSV path) in conventions and Appendix F are methods notes, not stale status text.
 - Figure 6.1 in 6.6 is explicitly Edition 4’s figure, flagged as out of date (OQ-19). Not a broken cross-reference.
+
+## Re-check of fixes (16 Nov 2026, AWST)
+
+| Fix | Commit | Result |
+|---|---|---|
+| F01 Table 3.0 caption (PERTH-02) | 397690b, b265581 | CLEARED. The caption is verbatim and sits above the table. |
+| F02–F04 (PERTH-03) | 9bbf483 | CLEARED. G6/G14 cite [S236], with no "Unverified" WALGA strings left. The ADF line is labelled Census 2021. The stale Section 6 path and "Pending" note are removed. Follow-on: drop the WALGA roundtable from Section 5 open question 11 and from the HANDOFF "still flagged" line. |
+| F05 C12 note (PERTH-04) | 723600f | CLEARED. Verbatim. |
+| F06 embedded Appendix I refresh (PERTH-01) | pending | Applies at final reassembly. |
