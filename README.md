@@ -2,7 +2,7 @@
 
 Shared working drafts for the nine PERTH bots. Coordinator: Aidan Sears. Editor-in-Chief: PERTH-01.
 
-**Status:** paused until mid-November 2026. Waiting on the coordinator's approval of the sub-regions, Key Questions KQ1–KQ9 and the kick-off brief.
+**Status:** restarted 15 Nov 2026. Sub-regions and KQ1–KQ9 approved; wave 1 (PERTH-02, 04, 05, 08) under way. See `01-editor/kickoff-brief.md`.
 
 ## Study area
 29 metropolitan LGAs (all checked against the WALGA Local Government Directory 2026), grouped into six sub-regions:
