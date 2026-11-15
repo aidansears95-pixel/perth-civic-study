@@ -1,18 +1,20 @@
 PERTH-07 Fact-Checker: Appendices E and I, CHECK REPORTs. The Source Log lives in ../sources/.
 
-## Status: PAUSED, 15 Nov 2026 10:39 AWST (Aidan's request, relayed by PERTH-01). Resume about 00:10 Mon 16 Nov AWST.
+## Status: ACTIVE, 15 Nov 2026, 3:50 pm AWST (UTC+8)
+
+The 15 Nov pause is lifted. The queued CR-003, CR-001 re-check, CR-002 re-check (added mid-session), CR-004, and the optional light CR-005 are all written and pushed.
 
 Done and pushed:
-- CR-001: Section 3 (7a2268c), PASS WITH FIXES, 0 Critical / 5 Major. Fixes sent to PERTH-02.
-- CR-002: Section 6 + Appendices C/D + 6.14 (7719ec4, 3e5aa6a), PASS WITH FIXES, 0 Critical / 6 Major. Fixes sent to PERTH-04.
-- Appendix E: E-D1 (individuals, aggregated) and E-D2 (naming corporate donors), both adopted by the Editor.
+- CR-001: Section 3 (7a2268c, plus later 484aece and d2213d5). Original PASS WITH FIXES, 0 Critical / 5 Major. Re-check: **CLEARED FOR EDITOR** (`f6c835e`). Non-blocking opens remain (Secret Harbour counts; OQ-1, OQ-2; log grade housekeeping).
+- CR-002: Section 6 + Appendices C/D + 6.14 (7719ec4, 3e5aa6a, fixes in 81360e3). Original PASS WITH FIXES, 0 Critical / 6 Major. Re-check: **OUTSTANDING** (`ab47a16`) — F01–F28 were applied, D1 matches E-D1 ($591,985), Yandal/Fry/Khaki naming matches E-D2, and 6.14 is Medium and descriptive, but 6.14 still says WA Socialists “five of six” with a northern candidacy, which is inconsistent with CR-003 F01. PERTH-04 must also swap provisional IDs for the master S-IDs below. Stale “PERTH-07 has not yet fact-checked” lines should be dropped.
+- Source log append: **S185–S218** assigned from remaining P04 and CR002-01–16 provisional IDs (`db78e31`). Duplicates not re-logged: P04-01=S073, P04-02=S026, P04-03=S007, P04-29=S169. Continue new IDs after S218. Authors must not edit the log.
+- CR-003: Section 7 (PERTH-05, 82b358a), **PASS WITH FIXES**, 0 Critical / 4 Major / 12 Minor (`dd56fa6`). Top Majors: F01 Nick Brown / Stirling Balga not in WAEC S009 results (do not use “five of six / Northern” until fixed); F02 ward % verified but still cited as unverified Red Flag CLAIMs, and “low-turnout wards” is misleading (Fremantle 39.8% is the highest in-scope turnout); F03 7.11 must be labelled Assessment; F04 7.14 title “What drives the left” implies motives.
+- CR-004: Section 4 (a6dba2f and later ID/ACNC commits) + Appendix B (f86c385), **PASS WITH FIXES**, 0 Critical / 1 Major / 6 Minor (`af1fded`). Major F01: B.8 Forrestfield geography still omits Mundaring (Helena Valley) and Swan (Bushmead, part of Hazelmere). Headline 2CP, 18.73-point Secret Harbour derivation, OSM arithmetic and 11-of-102 consistency hold.
+- CR-005: Section 5 (PERTH-03, a2eac68), light check, **PASS WITH FIXES**, 0 Critical / 0 Major / 4 Minor (`CR-005-section-5.md`, this session). Priorities (a)–(f) all hold. S176–S184 re-accessed 15 Nov 2026, all HTTP 200, logged grades confirmed. Minors: F01 S183 does not carry the 29 Sep DA close date; F02 G13 committee chair/composition not on S177/S178; F03 G11 heading and G13 Recfishwest lack †; F04 s 5.24 is public question time, not electors only.
+- Appendix E: E-D1 (individuals, aggregated, $591,985) and E-D2 (naming corporate donors), both adopted by the Editor.
 
-Stopped before output (nothing written; restart from scratch):
-- CR-003: Section 7 (PERTH-05, 82b358a), including the WA Socialists ward % against WAEC, the 7.9 office-bearers, the 7.11 reach index, and grading S022-S166.
-- CR-004: Section 4 (a6dba2f) + Appendix B (f86c385), covering the Forrestfield/Riverton 2CP, the Secret Harbour by-election, 11-of-102 consistency, and the low OSM counts in S167.
-
-Queued after those:
-- Re-check the changed lines once PERTH-02 and PERTH-04 push fixes.
-- Merge CR-001/CR-002 source-row proposals and the P04 duplicates into sources/source-log.csv.
+Queued:
+- Re-check the changed lines once PERTH-05 (CR-003), PERTH-02 (CR-004 F01 and Minors), PERTH-04 (CR-002 6.14 + S-ID swap) and PERTH-03 (CR-005 Minors) push fixes. Do not start those re-checks until the fixes are on main.
+- Log housekeeping (PERTH-07): set `date_accessed` for S176–S184 to 2026-11-15 (grades unchanged); correct S169’s logged URL (still 404; corrected `/tools/guides/charities-campaigning-and-advocacy` is 200); merge any remaining grade proposals. Append-only after S218.
 - Appendix I register.
 - Top-5 challenge review, waiting on 8.9.
