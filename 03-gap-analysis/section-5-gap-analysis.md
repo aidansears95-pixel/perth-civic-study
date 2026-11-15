@@ -280,3 +280,40 @@ Use the ranking to choose a first role, not to ignore everything below the line.
 If you can do only one thing before Christmas 2026 (AWST), prepare a non-partisan "how to stand in 2027" session in a council that had an uncontested election (G1), or write a one-page briefing on the reform bill for every local MP (G16). If your neighbours' first concern is rent or safety, start there (G19, G18) and use electors' meetings (G3) as the lever.
 
 ---
+
+## 5.6 Function coverage view
+**Tags: KQ3, KQ5, KQ9**
+
+● = main function built by the role; ○ = little or none (assessment). The six headings below are the Edition 4 gap-role set used in the 7 November draft (People, Resources, Coordination, Communication, Local presence, Events). Section 6.9 v1.2 uses a slightly different vocabulary for the *right-side network* (Local presence, Resources, Convening, Communication, Volunteers / service, Parliamentary voice). Shared dimensions — Resources, Communication, Local presence — can be compared directly. "People" in this table is closest to 6.9's "Volunteers / service"; "Coordination" is closest to "Convening"; "Events" has no direct 6.9 equivalent (6.9 uses "Parliamentary voice" instead).
+
+| ID | Gap | People | Resources | Coordination | Communication | Local presence | Events |
+|---|---|---|---|---|---|---|---|
+| G1 | Uncontested council seats | ● | ○ | ● | ● | ● | ○ |
+| G2 | Low-turnout council races | ● | ○ | ● | ● | ● | ○ |
+| G3 | Electors' meetings and question time | ○ | ○ | ○ | ● | ● | ● |
+| G4 | Council advisory groups | ○ | ○ | ● | ○ | ● | ○ |
+| G5 | Residents' and ratepayers' associations | ● | ○ | ● | ● | ● | ● |
+| G6 | Volunteer bushfire brigades | ● | ● | ● | ○ | ● | ○ |
+| G7 | RSL sub-branches | ● | ○ | ○ | ○ | ● | ● |
+| G8 | Rotary, Lions and service clubs | ● | ● | ○ | ○ | ● | ● |
+| G9 | School boards and P&Cs | ● | ○ | ● | ○ | ● | ○ |
+| G10 | Men's sheds | ● | ○ | ○ | ○ | ● | ○ |
+| G11 | Thin charity boards | ● | ● | ● | ○ | ○ | ○ |
+| G12 | Volunteers aged 25–34 | ● | ○ | ○ | ● | ○ | ● |
+| G13 | Fishing-community voice | ● | ○ | ● | ● | ● | ● |
+| G14 | Bushfire mitigation on State land | ○ | ○ | ● | ● | ● | ○ |
+| G15 | Local news coverage | ○ | ○ | ○ | ● | ● | ○ |
+| G16 | LG reform bill | ○ | ○ | ● | ● | ○ | ● |
+| G17 | State infrastructure siting voice | ● | ○ | ● | ● | ○ | ● |
+| G18 | Local community-safety voice | ● | ○ | ● | ● | ● | ● |
+| G19 | Housing and renters' forum | ● | ○ | ● | ● | ● | ● |
+| | **Count (of 19)** | **14** | **3** | **13** | **12** | **14** | **10** |
+
+**Reading (assessment).** Resources are systematically missing: only 3 of 19 roles (brigades, service clubs, charity boards) build money, equipment or grant capacity. Communication is better covered than in Edition 4 because G17–G19 are voice functions. Local presence and people remain the strongest. Implication: outsiders need their own resource base — an incorporated association able to hold funds and apply for grants — alongside any gap role; and G11 (treasurer roles) is still the main route into resource skills, even though its *count* is unmeasured for the 29 councils.
+
+Compared with the right side's profile in Section 6.9 v1.2 (strong resources and communication, thin local presence in the growth corridors — Wanneroo, Swan, Armadale, Gosnells, Cockburn, Kwinana, and most of Joondalup and the inner southern coast), the gap roles are complementary, not duplicative. Filling G5, G6, G12, G18 and G19 in those corridors is how an independent organiser acquires the local presence that 6.8 and 6.9 mark as Thin. Secret Harbour is recorded in Section 6 as a One Nation foothold, not as a reason to treat Sub-region 6 as already covered.
+
+### What this means for organisers
+Do not look to party or peak-body infrastructure to supply local presence in the growth corridors; it is thin there by Section 6's own account. A residents' association, a safety or housing forum, a shed or a brigade support role will do more to put down roots than another metro briefing. Build or join an incorporated association if you will need to hold funds, because almost no gap role comes with a resource base attached.
+
+---
