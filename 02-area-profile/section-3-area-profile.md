@@ -6,6 +6,7 @@
 
 **Scope.** Study area: the 29 local governments in WALGA's metropolitan zones [S001], grouped into the six approved sub-regions. No LGA is split. Serpentine-Jarrahdale, the Peel councils (Mandurah, Murray, Waroona, Boddington) and the five outer shires (Chittering, Gingin, Northam, Toodyay, York) are **out of scope**. Seats that cross the boundary are kept only where they overlap an in-scope LGA, and that is stated each time.
 
+Table 3.0. Study-area population by sub-region, estimated resident population, 30 June 2025 [S002]
 | # | Sub-region | LGAs | ERP 30 Jun 2025 | Share | Growth 2024–25 |
 |---|---|---|---|---|---|
 | 1 | Inner Perth / CBD | Perth, Vincent, Subiaco, South Perth, Victoria Park (5) | 190,181 | 8.3% | 1.7% |
