@@ -72,3 +72,154 @@ Treat every score as a judgement that can be revised when withdrawn figures (cha
 Start with the problem people in that suburb already name — rents and planning in the growth corridors and infill precincts, bushfire in the Hills, fishing and coastal access in Sub-regions 3 and 6, safety where recorded rates are highest — and match it to a Direct or Pressure route in the table. Do not organise as if Mandurah, Peel brigades or Dawesville are in this study. A statewide tenant-advocacy body already exists; a local housing forum should complement it, not pretend it is absent.
 
 ---
+
+## 5.3 Gap catalogue (19 gaps)
+**Tags: KQ1, KQ3** (KQ4, KQ5, KQ7, KQ9 on individual gaps as marked)
+
+Cross-references are to **Section 6 v1.2** node names in `04-right-network/v1.2-draft-04-2026-11-15.md`. Nodes marked † are non-partisan by charter, by law or by charity rules and must not be used for party work (see §5.8). "Pending Section 6" is used only where no matching v1.2 node was found.
+
+### G1 Uncontested council seats
+**Tags: KQ2, KQ3, KQ7, KQ9**
+- **Role:** encourage and support credible local candidates of any persuasion; run candidate-information sessions and forums.
+- **Evidence (fact):** Across the 29 councils, **11 of 102 elections** (mayoral, ward and whole-of-council) were uncontested in 2025, and **15 of 149 positions** filled were elected unopposed. Peppermint Grove's whole council was elected unopposed, and Nedlands held no ordinary election [S009]. Section 3 records uncontested elections in Peppermint Grove, Subiaco (2), Canning (2), Cambridge, Mosman Park, Wanneroo, Mundaring, Armadale and Fremantle [S009]. This replaces Edition 4's 16 of 120 (39 LGAs). The Local Government Amendment and Repeal Bill 2026 would widen next-in-line backfilling of vacancies [S010], which could reduce extraordinary elections but does not create candidates. Next ordinary elections: 16 October 2027 (all-up cycles only from 2031 if the bill passes) [S010][S175]. *Unverified (Ed4 only):* the March 2026 Peppermint Grove and Nedlands Coastal extraordinary elections could not proceed [S021].
+- **Effort:** High · **Where:** All six sub-regions, with the densest 2025 concentration in the Western suburbs (Peppermint Grove, Nedlands, Cambridge, Mosman Park) and further uncontested elections in Inner Perth / CBD (Subiaco), South-eastern suburbs (Canning, Armadale), Northern suburbs (Wanneroo), Eastern suburbs and Hills (Mundaring) and Fremantle and southern coast (Fremantle). · **Route:** Pressure (Direct for forums).
+- **Competing explanations:**
+  1. *Supply problem — too few willing people* (time, abuse, low pay). For: a public dispute between the Minister and WALGA over "dysfunction" claims (4 Nov 2026) shows a hostile climate for councillors [S176] (not re-accessed this pass); Ed4's failed extraordinary elections, if confirmed, suggest absence of candidates. Against: many contested wards in the same councils, and Stirling, Joondalup and Swan filled large slates [S009].
+  2. *Information problem — people don't know how or when to stand.* For: low turnout and thin local news (G2, G15). Against: WAEC and DLGSC publish candidate guidance.
+  3. *Satisfaction — uncontested seats sit where residents are content.* For: several uncontested elections were in small, stable Western-suburbs councils. Against: uncontested elections also occurred in Wanneroo, Armadale, Canning, Mundaring and Fremantle, and failed extraordinary elections (if confirmed) suggest absence, not contentment.
+  - **Distinguish by:** comparing uncontested elections with council-level indicators (complaints, turnout, socio-economics); and asking people who attended candidate sessions why they did not stand.
+- **Right-side nodes:** Residents' and ratepayers' associations (6.3); local chambers of commerce (6.2); parties as stakeholders only — Liberal Party (WA), One Nation WA and others (6.1). Council elections are formally non-party in WA.
+
+### G2 Low-turnout council races
+**Tags: KQ2, KQ3, KQ7, KQ9**
+- **Role:** candidate, volunteer or scrutineer; turnout-awareness work.
+- **Evidence (fact):** Statewide participation in 2025 was 29.6% (postal elections 29.7%) [S009]. In the 29 councils, turnout ran from **24.2% (Cambridge)** to **39.8% (Fremantle)** [S009]. Taking each contested election's lowest-polling successful candidate, the per-council median first-preference vote ran from 415 (Cambridge) to 3,093 (Stirling); the lowest single winning vote was 233 (East Fremantle) [S009]. The 7 November draft's "study-area median 28.9%" and "28% of contested races won with under 1,000 votes" were 39-LGA Edition 4 figures and are not reused. The bill proposes WAEC-run elections and technology-assisted voting from 2031 [S010][S175].
+- **Effort:** Med–High · **Where:** All; lowest recorded turnout in the Western suburbs (Cambridge 24.2%) and a tight band in the Northern suburbs (25.4–28.9%). · **Route:** Pressure.
+- **Competing explanations:** (1) *Voluntary postal voting depresses turnout structurally* — for: WA turnout has long been around 30%; against: Fremantle reached 39.8% under the same system [S009]. (2) *Low perceived stakes* — for: thin local-news coverage (G15); against: high-salience disputes (infill) do not always lift turnout. **Distinguish by:** comparing council-level turnout against contested-issue intensity in 2025.
+- **Right-side nodes:** Residents' and ratepayers' associations (6.3); local chambers of commerce (6.2).
+
+### G3 Electors' meetings and question time
+**Tags: KQ3, KQ4, KQ7**
+- **Role:** informed elector who asks well-researched public questions.
+- **Evidence:** Open to electors by law (Local Government Act 1995 (WA) s 5.24, s 5.27–5.28) [S184] but poorly attended — *Edition 4 assessment, attendance not measured for the 29 councils this pass*. 2027 electors'-meeting dates were not re-checked in Section 3 (open item).
+- **Effort:** Low · **Where:** All. · **Route:** Pressure.
+- **Competing explanations:** (1) *Low awareness* — for: little promotion; against: agendas are published. (2) *Low efficacy* — residents think answers change nothing; for: complaint themes in local news; against: no survey evidence found. **Distinguish by:** attendance before and after promotion in one council.
+- **Right-side nodes:** Residents' and ratepayers' associations (6.3).
+
+### G4 Council advisory groups
+**Tags: KQ3, KQ4**
+- **Role:** committee member. **Evidence:** councils advertise expressions of interest (Edition 4 cited City of Perth, 2026) — *Unverified (Ed4 only)* [S021]. **Effort:** Low–Med · **Where:** Inner Perth / CBD first (documented example); other councils as they advertise. · **Route:** Both.
+- **Competing explanations:** (1) *Seats filled by the same few people* — for: anecdotal; against: no data. (2) *Groups have little influence, so few apply* — for: advisory status; against: some councils report outcomes. **Distinguish by:** EOI application counts (request via council).
+- **Right-side nodes:** local chambers of commerce and CCIWA (6.2).
+
+### G5 Residents' and ratepayers' associations
+**Tags: KQ1, KQ3, KQ4, KQ9**
+- **Role:** founder or committee member. **Evidence:** infill disputes fought by ad-hoc groups (Nedlands; Applecross in Melville); new estates have few standing bodies — *Edition 4 assessment, restated to the six sub-regions* [S021]. **Fact:** the Northern suburbs have the fewest non-pitch venues per resident (2.8 per 10,000) [S167][S002]. Section 6.3 records residents' and ratepayers' associations as a class whose presence is uneven and is a gap in some growth-corridor LGAs.
+- **Effort:** Medium · **Where:** Western suburbs and Inner Perth / CBD (infill); Fremantle and southern coast (Applecross / Melville precincts); Northern suburbs and other growth councils (Wanneroo, Swan, Armadale, Kwinana, Rockingham) where new estates lack standing associations. · **Route:** Both.
+- **Competing explanations:** (1) *Issue-driven groups fade after the dispute* — for: ad-hoc pattern; against: some long-lived associations exist in older suburbs. (2) *New-estate residents lack time and ties* (young families, FIFO) — for: venue scarcity in the Northern suburbs [S167]; against: estate Facebook groups are active (not reviewed, §3.5). **Distinguish by:** age and incorporation date of associations on the WA incorporated-associations register by suburb age.
+- **Right-side nodes:** Residents' and ratepayers' associations (6.3); Property Council (WA) and UDIA WA (6.2) as counter-parties on infill, not as allies to be captured.
+
+### G6 Volunteer bushfire brigades †
+**Tags: KQ1, KQ3, KQ8**
+- **Role:** firefighter or support role. **Evidence:** WALGA 2026 roundtable: ageing members, low recruitment, reluctance to lead — *Unverified (Ed4 only)* [S021]. Section 3.2 (assessment) places in-scope brigades mainly in Mundaring, Kalamunda, Swan, Armadale and Wanneroo. **Fact:** the Eastern suburbs and Hills hold 24 of the 59 mapped fire/SES stations (41%), mostly in Swan (12) and Mundaring (8) [S167]. Bushfire season December 2026–March 2027 (§3.8). Peel brigades are out of scope and are not used as evidence.
+- **Effort:** Med–High · **Where:** Eastern suburbs and Hills (primary); South-eastern suburbs (Armadale hills); Northern suburbs (Wanneroo fringe). · **Route:** Direct.
+- **Competing explanations:** (1) *Time and training burden* — for: WALGA findings (unverified this pass); against: support roles need less. (2) *Demographic shift* — peri-urban newcomers commute and don't know brigades exist; for: growth of Hills and fringe commuter suburbs [S002]; against: not tested. **Distinguish by:** brigade-level recruitment by role type.
+- **Right-side nodes:** Bushfire brigades and SES units (6.4)†; RSL WA and sub-branches and service clubs (6.4)†, approached only on service; councils and DFES (government).
+
+### G7 RSL sub-branches †
+**Tags: KQ3, KQ8**
+- **Role:** member or committee. **Evidence:** RSL WA reports renewal problems; 97% of veteran charities small — *Unverified (Ed4 only)* [S021]. **Fact:** Rockingham is the defence community (Fleet Base West, HMAS Stirling): 6.5% of residents have ever served, against 2.8% across the 29 councils; Sub-region 6 averages 4.0%, the highest of the six [S003]. Edition 4's "Southern, Peel" geography is replaced by this in-scope pattern. Remembrance Day and Anzac Day remain standing civic dates (§3.8).
+- **Effort:** Low–Med · **Where:** Fremantle and southern coast (especially Rockingham); Eastern suburbs and Hills (Kalamunda is a documented start-here in §3.2). · **Route:** Direct.
+- **Competing explanations:** (1) *Generational change in veterans' preferences* (younger veterans use other groups) — for: RSL WA renewal messaging (Ed4); against: not quantified. (2) *Governance load on small branches* — for: small-charity share (Ed4, not re-derived); against: same issue as G11. **Distinguish by:** age profile of sub-branch members, if RSL WA publishes it.
+- **Right-side nodes:** RSL WA and sub-branches (6.4)† — service only.
+
+### G8 Rotary, Lions and service clubs †
+**Tags: KQ3**
+- **Role:** member or project lead. **Evidence:** clubs relaxing commitments to arrest falling membership (ABC, 29 Jan 2026) — *Unverified (Ed4 only)* [S021]. **Effort:** Low–Med · **Where:** All. · **Route:** Direct.
+- **Competing explanations:** (1) *Format mismatch* (weekly meetings versus project volunteering) — for: clubs' own relaxations; against: some traditional clubs thrive. (2) *Displacement by informal or online volunteering* — for: national trend; against: no WA data in this study. **Distinguish by:** membership change in clubs that adopted flexible formats versus those that did not.
+- **Right-side nodes:** Rotary, Lions, men's sheds (6.4)†.
+
+### G9 School boards and P&Cs †
+**Tags: KQ3**
+- **Role:** community or parent member. **Evidence:** Edition 4 counted 234 P&C bodies on a 39-LGA ACNC extract, 95% small, median three responsible persons. Those counts are **withdrawn** and are not reused as 29-council figures (Section 4; deferred open item). The civic function — thin parent and community officer benches — is retained as an assessment. **Effort:** Medium · **Where:** All; most acute, as an assessment, in growth-corridor schools in Sub-regions 3, 5 and 6. · **Route:** Both.
+- **Competing explanations:** (1) *Dual-income time squeeze* — for: growth-corridor and mortgage-belt profile (assessment; mortgage shares not re-derived); against: some P&Cs are strong in the same areas. (2) *Low perceived influence of boards* — against: boards have formal roles. **Distinguish by:** P&C size versus school socio-economic index, once ACNC counts are re-derived.
+- **Right-side nodes:** Parents and citizens associations and sporting clubs (6.4)†.
+
+### G10 Men's sheds †
+**Tags: KQ1, KQ3**
+- **Role:** member or committee. **Evidence:** Edition 4 counted 39 registered sheds, 95% small, on the 39-LGA extract. Those counts are **withdrawn** and are not reused. The civic function is retained. Age 65+ shares have not been re-derived; Edition 4's Peel 65+ figure is not used. Venue scarcity in new Northern estates is the in-scope hook [S167][S002]. **Effort:** Low · **Where:** All; new estates in the Northern suburbs and other growth councils first. · **Route:** Direct.
+- **Competing explanations:** (1) *Venue shortage* — for: fewest non-pitch venues per resident in the Northern suburbs [S167]; against: sheds exist in older suburbs. (2) *Awareness* — against: sheds advertise via councils. **Distinguish by:** shed locations versus 65+ male population, once those Census shares are re-derived.
+- **Right-side nodes:** Rotary, Lions, men's sheds (6.4)†.
+
+### G11 Thin charity boards
+**Tags: KQ3, KQ5**
+- **Role:** treasurer, secretary or board member. **Evidence:** Edition 4 reported 1,290 of 4,004 study-area charities with three or fewer responsible persons, from a 39-LGA postcode extract of the ACNC 2024 AIS. **Section 4 withdraws that 4,004 figure and it is not reused.** No 29-council or six-sub-region board counts were computed this pass (deferred open item; the ACNC register was not downloaded). The civic function — member-based charities that need officers — is retained as an assessment, at lower confidence. Statewide ACNC AIS data exist as a source [S027][S168] but have not been cut to the 29 councils.
+- **Effort:** Medium · **Where:** All (assessment; sub-region breakdown is an open item). · **Route:** Direct.
+- **Competing explanations:** (1) *Fear of liability and compliance* — for: ACNC duties [S169]; against: small charities have reduced reporting. (2) *Many are small by design* (family foundations, ancillary funds) and are not "thin" in a harmful sense — for: the register includes such entities; against: P&Cs, sheds and sporting clubs are member bodies that need more officers. **Distinguish by:** splitting any future 29-council extract by charity type (member association versus trust).
+- **Right-side nodes:** Churches and parishes (6.4)†; RSL, brigades, service clubs, P&Cs, sheds and sporting clubs (6.4)†. Charities must not promote or oppose a party or candidate [S169].
+
+### G12 Volunteers aged 25–34
+**Tags: KQ1, KQ3, KQ9**
+- **Role:** peer recruiter. **Evidence:** lowest volunteering rate (12.4% against 16.2% of people aged 15+) — *Unverified (Ed4 only), 39-LGA basis, not re-derived for the 29 councils* [S021][S003 open item]. The direction of the gap is treated as a working assumption, not a 29-council fact.
+- **Effort:** Low · **Where:** All, with emphasis on the Northern, South-eastern, and Fremantle and southern coast growth corridors (assessment, from population growth [S002] rather than from a re-derived rate). · **Route:** Direct.
+- **Competing explanations:** (1) *Life-stage time pressure* (young children, commuting, two jobs) — for: corridor profile; against: the rate, if confirmed, could be cohort rather than life-stage. (2) *Nobody asks* — volunteering is recruited through existing networks this age group lacks — for: relational-organising literature (Edition 4); against: untested locally. **Distinguish by:** a small test: personal invitations versus general adverts for one event.
+- **Right-side nodes:** sporting clubs (6.4)†; WA Young Liberals (6.1) only as one stakeholder among youth bodies, never as a recruiting front for a club or brigade.
+
+### G13 Fishing-community voice
+**Tags: KQ1, KQ3, KQ4**
+- **Role:** local organiser with clubs. **Evidence:** closure since 1 Jan 2026 and expected reopening about September 2027 — *Unverified (Ed4 only)* [S021]. The 7 November draft, not re-accessed this pass, recorded a Ministerial Advisory Committee formed in February 2026 (mostly recreational fishers, chaired by a Recfishwest officer), the region becoming an exclusive recreational demersal zone, and a parliamentary inquiry hearing on 3 Nov 2026 at which DPIRD said the total catch must fall to about 100 t a year, likely a limited winter season [S177][S178]. **Geography:** in-scope coasts in the Northern suburbs (Wanneroo) and Fremantle and southern coast (Fremantle, Cockburn, Rockingham, and coastal Melville). Peel, Mandurah, Dawesville and Murray-Wellington are out of scope and are not used as the "Where" or as MP targets. Recfishwest remains the non-partisan peak (Section 6.3).
+- **Effort:** Medium · **Where:** Fremantle and southern coast; Northern suburbs (coast). · **Route:** Both.
+- **Competing explanations:** (1) *Voice exists at peak level but not locally* — Recfishwest and the Committee speak for fishers, but club members and in-scope coastal businesses lack a standing local channel — for: no standing local coalition found in Edition 4; against: Recfishwest consults clubs. (2) *The gap has largely closed* — formal channels now exist — for: Committee and inquiry [S177][S178]; against: shorter seasons, if adopted, may create new grievance. **Distinguish by:** whether in-scope coastal clubs and tackle businesses made submissions to the inquiry. Coverage is scored as more filled than in Edition 4 (see §5.4).
+- **Right-side nodes:** Recfishwest (6.3, non-partisan peak body); Shooters, Fishers and Farmers (6.1) as a parliamentary stakeholder only; local chambers of commerce, including Rockingham–Kwinana (6.2). Peel CCI is out of scope.
+
+### G14 Bushfire mitigation on State land
+**Tags: KQ1, KQ3, KQ4, KQ7**
+- **Role:** advocate; council motions. **Evidence:** WALGA: the State is not bound by the Bush Fires Act 1954 — *Unverified (Ed4 only)* [S021]. Salience is highest in the Eastern suburbs and Hills (Kalamunda, Mundaring, parts of Swan) and in the Armadale hills (South-eastern suburbs) (§3.7; Section 6.7). Peel is out of scope.
+- **Effort:** Low–Med · **Where:** Eastern suburbs and Hills; South-eastern suburbs (Armadale hills); Wanneroo fringe (Northern suburbs) as a secondary setting. · **Route:** Pressure.
+- **Competing explanations:** (1) *Legal gap* (Crown not bound) — for: WALGA position (Ed4); against: agencies run their own prescribed-burning programmes. (2) *Resourcing gap* — agencies have the duty in practice but not the crews or budget; for: burn targets often missed (not verified this edition); against: no current figures. **Distinguish by:** DBCA prescribed-burn achievement versus target for the Swan region.
+- **Right-side nodes:** Bushfire brigades and SES units (6.4)†; councils; the sitting MLA for Kalamunda as a parliamentary stakeholder because of the 82-vote 2025 margin [S004] (Section 6.7).
+
+### G15 Local news coverage
+**Tags: KQ3, KQ8**
+- **Role:** newsletter writer; council reporter. **Evidence:** Community Newspaper Group brand retired; fewer council reporters — *Unverified (Ed4 only)* [S021]. **Fact, Section 3.5:** Seven Media Group (renamed 5–10 Nov 2026) owns The West Australian, The Sunday Times, PerthNow, The Nightly, Seven and 7plus [S014][S015]; 6PR is owned by Tapt Media [S018]. Independent locals named in Table 3.2 are POST and North Coast Post (Western suburbs and western Stirling), The Herald / Perth Voice and the Melville and Cockburn Heralds (Inner Perth / CBD and Sub-region 6), Echo News (Eastern suburbs and Hills), and Yanchep News Online (Wanneroo) [S021, inherited outlets]. POST launched North Coast Post in 2026 (Ed4).
+- **Effort:** Medium · **Where:** All; the gap is sharpest, as an assessment, where no independent local is listed (much of the South-eastern suburbs, and parts of the Northern and southern-coast growth corridors). · **Route:** Direct.
+- **Competing explanations:** (1) *Market failure* — advertising moved online; for: consolidation under one metro group [S014]; against: POST's expansion shows some demand. (2) *Supply of reporting, not outlets* — outlets exist but nobody covers council meetings; for: thin council reporting; against: unmeasured. **Distinguish by:** counting council-meeting stories per council over a month.
+- **Right-side nodes:** no dedicated Section 6 media node; treat Seven Media Group mastheads and the independent locals as channels (Section 3.5), not as right-side organisations. ABC Perth remains a public broadcaster.
+
+### G16 Local government reform bill
+**Tags: KQ2, KQ3, KQ4, KQ7, KQ9**
+- **Role:** submission writer; briefing convenor.
+- **Evidence (fact):** Local Government Amendment and Repeal Bill 2026, introduced 14 Oct 2026: all-up four-year election cycles, wider next-in-line backfilling, and a voluntary amalgamation pathway [S010]. WALGA reports the all-up cycle would start from 2031 [S175]. A bill tracker records the latest stage as 29 Oct 2026, still in Parliament [S011]. The 7 November draft, not re-accessed this pass, recorded a public Minister–WALGA dispute over "dysfunction" claims on 4 Nov 2026 [S176], and WALGA's statement that most of the sector does not support the election-cycle change [S175]. Plan on the 16 October 2027 ordinary elections [S009][S010].
+- **Effort:** Low · **Where:** All. · **Route:** Pressure.
+- **Competing explanations:** (1) *Low public understanding* — debate is between the State and WALGA, not residents — for: coverage framed as a sector dispute [S176]; against: unmeasured (assessment). (2) *Low salience because changes start in 2031* — for: the deferred cycle [S175]; against: amalgamation provisions could act sooner. **Distinguish by:** whether residents' associations have made public statements on the bill.
+- **Right-side nodes:** Residents' and ratepayers' associations (6.3); Liberal Party (WA), Nationals WA and One Nation WA as parliamentary stakeholders (6.1) — brief all parties, and Independents (including the member for Nedlands).
+
+### G17 Early community voice on State infrastructure siting (Matilda Bay case)
+**Tags: KQ1, KQ3, KQ4, KQ7**
+- **Role:** supporter or volunteer with existing river-user clubs †; process watcher for future State projects.
+- **Evidence:** The 7 November draft, not re-accessed this pass, recorded more than 1,000 people at a Matilda Bay rally on 18 Oct 2026; a Parliament House rally advertised for 12 Nov 2026; and Safety on Swan (clubs, over 7,000 members) seeking a pause, a comparative review of JoJo's (Nedlands Jetty) and publication of reports [S181][S182][S183]. Organisers said the EPA assessed before final vessels, routes and speeds were set [S181]. Whether the 12 November rally proceeded was not checked on 15 November. The sitting member for Nedlands has been an Independent since 25 June 2026 (Section 6.1); the 7 November draft's "Liberal MLA" label is withdrawn.
+- **Why included:** the case is evidence of a recurrent unmet *function* — residents learn of State siting decisions late — rather than an unorganised issue. The Matilda Bay campaign itself is well served.
+- **Effort:** Medium · **Where:** Inner Perth / CBD and Western suburbs (Matilda Bay, Nedlands foreshore, Crawley). The same function may recur at other State project sites (station precincts, Westport / Cockburn Sound) but those are not scored as this gap's geography. · **Route:** Pressure.
+- **Competing explanations:** (1) *Process design* — State consultation comes after site selection; for: organisers' account [S181]; against: the 7 November draft recorded a DBCA development-application public submission period that closed 29 Sep 2026 [S183]. (2) *Contested trade-off, not process failure* — the State weighs transport benefits differently from users; for: Safety on Swan supports ferry expansion in principle [S182]; against: requests for document release imply information gaps. **Distinguish by:** the State's published site-selection reports, if released.
+- **Right-side nodes:** no dedicated Section 6 node for Safety on Swan; treat it as an issue coalition, non-partisan †. The sitting Independent MLA for Nedlands is a parliamentary stakeholder, not a Liberal office-holder. Sporting and disability clubs involved in the campaign are non-partisan †. Recfishwest (6.3) is a related coastal peak but is not a Matilda Bay node.
+
+### G18 Local community-safety voice
+**Tags: KQ1, KQ3, KQ4**
+- **Role:** convenor of a neighbourhood safety group or safety walk; informed participant in council community-safety planning.
+- **Evidence:** WA Police FY2025–26 district rates per 100,000 (offences against person or property), carried from the 7 November draft and not re-downloaded this pass: Perth 8,547.2; Cannington 8,045.4; Armadale 6,779.8; Fremantle 5,858.6; Midland 5,022.9; Mirrabooka 4,943.6; Joondalup 3,438.6; Metropolitan Region 5,785.9 [S180]. Police caution that rates are influenced by population, shopping and entertainment precincts and reporting [S179]. **Approximate, not exact, mapping (police districts ≠ sub-regions):** Perth ≈ Inner Perth / CBD; Cannington and Armadale ≈ South-eastern suburbs (Cannington may also touch Inner-eastern councils); Fremantle ≈ Fremantle and southern coast; Midland ≈ Eastern suburbs and Hills; Mirrabooka and Joondalup ≈ Northern suburbs. The Mandurah district rate is not used to set an in-scope "Where".
+- **Effort:** Medium · **Where:** Inner Perth / CBD; South-eastern suburbs; Fremantle and southern coast (Fremantle district); secondary attention in the Eastern suburbs and Hills (Midland district). · **Route:** Both.
+- **Competing explanations:** (1) *Unmet local voice* — residents in higher-rate districts lack a standing local body to work with police and council; for: Edition 4 found no compiled local-safety groups; against: Neighbourhood Watch and council safety plans exist (not mapped). (2) *Rates reflect precincts, not neighbourhoods* — high Perth and Cannington rates are driven by retail and nightlife hubs [S179]; for: the police caveat; against: Armadale is also above the metro rate. **Distinguish by:** suburb-level data from the WA Police tool, compared with resident-perceived safety, and a map of existing Neighbourhood Watch and council safety committees.
+- **Right-side nodes:** Residents' and ratepayers' associations (6.3); local chambers of commerce on retail crime (6.2). Police and councils are government stakeholders.
+
+### G19 Local housing-supply and renters' forum
+**Tags: KQ1, KQ3, KQ4, KQ8**
+- **Role:** convenor of a local housing forum that brings renters, young families and residents' groups into planning and tenancy processes.
+- **Evidence (fact):** median weekly rent $750 (houses) and $700 (units) in October 2026; vacancy 1.7% at the end of September, the lowest since November 2024; 2,144 listings for rent at the end of October [S012][S013]. The 7 November draft's "+7.3% year on year" and "under 2,000 listings" are superseded. A statewide tenant-advocacy coalition, Make Renting Fair WA, already campaigns on rent caps and tenancy law [S037][S121]; REIWA frames supply as the fix and opposes rent caps [S166][S160]. Local forum presence by sub-region is unmapped (open item).
+- **Effort:** Medium · **Where:** All, especially growth corridors in the Northern suburbs, South-eastern suburbs, Eastern suburbs and Hills (Swan), and Fremantle and southern coast (Kwinana, Rockingham); infill precincts in the Western suburbs and Inner Perth / CBD. · **Route:** Both.
+- **Competing explanations:** (1) *Renters are transient and under-organised locally*, so planning and tenancy debates hear from owners, industry and REIWA more than from local tenants — for: residents' associations are often owner-led (G5); against: Make Renting Fair WA exists statewide [S037]. (2) *Supply is a State–industry issue local groups cannot shift* — for: REIWA's supply framing [S166]; against: councils decide local planning and density. **Distinguish by:** submission authorship in recent council local-planning-strategy consultations, and a map of tenant-advocacy presence by sub-region.
+- **Right-side nodes:** REIWA, UDIA WA, Property Council (WA), CCIWA and local chambers (6.2); residents' and ratepayers' associations (6.3). Brief parliamentary stakeholders of every party, including the Shadow Treasurer / Housing portfolio (Section 6.5), on the same evidence. Overlap with left-side tenant advocacy is on diagnosis, not on rent caps (Section 6.14); this is not a reason to organise against anyone.
+
+### What this means for organisers
+The 19 roles are still the right catalogue: Peel leaving the map changed the *place*, not the *function*, except that isolation is now a growth-corridor venue problem, fishing is a Sub-region 3 and 6 coastal problem, brigades and State-land mitigation sit in the Hills and fringe, and RSL renewal is anchored in the Rockingham defence community. Charity-board, P&C and shed *counts* are not available for the 29 councils; do not quote the old 39-LGA figures as if they still describe this study area. Offer service to bodies marked †; never use them as a party platform.
+
+---
