@@ -1,6 +1,6 @@
 PERTH-07 Fact-Checker: Appendices E and I, CHECK REPORTs. The Source Log lives in ../sources/.
 
-## Status: ACTIVE, 15 Nov 2026, 3:50 pm AWST (UTC+8)
+## Status: ACTIVE, 16 Nov 2026, 1:45 am AWST (UTC+8)
 
 The 15 Nov pause is lifted. The queued CR-003, CR-001 re-check, CR-002 re-check (added mid-session), CR-004, and the optional light CR-005 are all written and pushed.
 
@@ -16,9 +16,10 @@ Done and pushed:
 - CR-005 re-check (07df181): **CLEARED FOR EDITOR** (`CR-005-recheck.md`).
 - CR-005: Section 5 (PERTH-03, a2eac68), light check, **PASS WITH FIXES**, 0 Critical / 0 Major / 4 Minor (`CR-005-section-5.md`, this session). Priorities (a)–(f) all hold. S176–S184 re-accessed 15 Nov 2026, all HTTP 200, logged grades confirmed. Minors: F01 S183 does not carry the 29 Sep DA close date; F02 G13 committee chair/composition not on S177/S178; F03 G11 heading and G13 Recfishwest lack †; F04 s 5.24 is public question time, not electors only.
 - Appendix E: E-D1 (individuals, aggregated, $591,985) and E-D2 (naming corporate donors), both adopted by the Editor.
+- CR-006: Sections 8.7 and 8.8 (PERTH-09, 807b7ab), **PASS WITH FIXES**, 0 Critical / 0 Major / 5 Minor (`62eada7`). Priorities (a)–(f) all hold. Adopt S219 and S221–S229 as master IDs; do not adopt S220 (duplicate of the corrected S169). Minors: F01 cite S169 only; F02 point S223 at the ATO Apply-for-DGR page; F03 label ADF shares Census 2021; F04 update S227/S228 canonical URLs; F05 Joondalup “new initiative” constraint.
 
 Queued:
-- Re-check the changed lines once PERTH-05 (CR-003), PERTH-02 (CR-004 F01 and Minors), PERTH-04 (CR-002 6.14 + S-ID swap) and PERTH-03 (CR-005 Minors) push fixes. Do not start those re-checks until the fixes are on main.
-- Log housekeeping (PERTH-07): set `date_accessed` for S176–S184 to 2026-11-15 (grades unchanged); correct S169’s logged URL (still 404; corrected `/tools/guides/charities-campaigning-and-advocacy` is 200); merge any remaining grade proposals. Append-only after S218.
+- Re-check CR-006 Minors once PERTH-09 pushes F01–F05. Do not start that re-check until the fixes are on main. CR-001, CR-002 (re-check 2), CR-003, CR-004 and CR-005 re-checks are already cleared.
+- Log housekeeping (PERTH-07): adopt S219 and S221–S229; annotate S220 as a duplicate of S169 (URL already corrected in `2159ccd`); point S223 at the Apply-for-DGR URL; update S227/S228 canonical URLs; update S169 title and `date_accessed` to 2026-11-16. S176–S184 `date_accessed` already set. Continue new IDs after S231. Authors must not edit the log.
 - Appendix I register.
 - Top-5 challenge review, waiting on 8.9.
