@@ -223,3 +223,39 @@ Cross-references are to **Section 6 v1.2** node names in `04-right-network/v1.2-
 The 19 roles are still the right catalogue: Peel leaving the map changed the *place*, not the *function*, except that isolation is now a growth-corridor venue problem, fishing is a Sub-region 3 and 6 coastal problem, brigades and State-land mitigation sit in the Hills and fringe, and RSL renewal is anchored in the Rockingham defence community. Charity-board, P&C and shed *counts* are not available for the 29 councils; do not quote the old 39-LGA figures as if they still describe this study area. Offer service to bodies marked †; never use them as a party platform.
 
 ---
+
+## 5.4 Scoring
+**Tags: KQ1, KQ3, KQ9**
+
+Scale (unchanged from Edition 4): Depth 1 = minor inconvenience, 5 = function failing; Breadth 1 = one locality, 5 = whole study area; Feasibility 1 = needs government or large funds, 5 = one volunteer can start this month; Values fit 1 = little overlap, 5 = core shared priority (self-reliance, local control, family, safety); Coverage (inverted) 1 = well covered, 5 = largely unmet.
+
+All scores are **assessments**. Ties are ordered by Depth, then by confidence, then by Values fit.
+
+| Rank | ID | Gap | Depth | Breadth | Feas. | Values | Cov. (inv.) | Total /25 | Change this pass | Confidence |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | G1 | Uncontested council seats | 5 | 4 | 3 | 4 | 4 | 20 | = ; confidence raised (29-LGA WAEC counts) | High — [S009] |
+| 2 | G16 | LG reform bill | 3 | 5 | 5 | 4 | 3 | 20 | = | High — bill stage [S010][S011][S175] |
+| 3 | G19 | Housing and renters' forum | 5 | 5 | 2 | 4 | 3 | 19 | = ; evidence updated (rents and listings) | Medium — REIWA [S012][S013]; local coverage unmapped |
+| 4 | G12 | Volunteers aged 25–34 | 4 | 5 | 3 | 3 | 4 | 19 | = ; rate still not re-derived | Medium — inherited 39-LGA rate [S021] |
+| 5 | G18 | Local community-safety voice | 4 | 4 | 3 | 5 | 3 | 19 | = ; Mandurah dropped from Where | Low — rates carried from 7 Nov extract [S180]; coverage unmapped |
+| 6 | G11 | Thin charity boards | 4 | 5 | 4 | 3 | 3 | 19 | Coverage 4→3 (39-LGA counts withdrawn) | Low — no 29-council extract; function retained |
+| 7 | G2 | Low-turnout council races | 4 | 4 | 3 | 4 | 3 | 18 | = ; turnout range re-sourced | High — [S009] |
+| 8 | G14 | Bushfire mitigation on State land | 4 | 2 | 4 | 5 | 3 | 18 | = ; Peel dropped from Where; Breadth still 2 | Medium — WALGA source not re-read [S021] |
+| 9 | G15 | Local news coverage | 3 | 5 | 3 | 3 | 4 | 18 | = ; ownership updated | Medium — [S014][S015]; coverage unmeasured |
+| 10 | G3 | Electors' meetings and question time | 2 | 4 | 5 | 3 | 4 | 18 | = | Medium — attendance unmeasured |
+| 11 | G13 | Fishing-community voice | 4 | 2 | 4 | 5 | 2 | 17 | = ; Where restated to Sub-regions 3 and 6 | Medium — closure inherited [S021]; inquiry not re-accessed [S177][S178] |
+| 12 | G6 | Volunteer bushfire brigades | 5 | 3 | 3 | 4 | 2 | 17 | = ; Peel dropped; Hills and fringe retained | Medium — WALGA unverified; station counts [S167] |
+| 13 | G5 | Residents' and ratepayers' associations | 3 | 3 | 4 | 4 | 3 | 17 | = ; Where restated | Medium |
+| 14 | G9 | School boards and P&Cs | 3 | 4 | 4 | 3 | 3 | 17 | = ; 234-body count withdrawn | Low — function retained, counts withdrawn |
+| 15 | G8 | Rotary, Lions and service clubs | 2 | 4 | 5 | 3 | 3 | 17 | = | Medium — ABC item unverified [S021] |
+| 16 | G7 | RSL sub-branches | 3 | 2 | 4 | 4 | 3 | 16 | = ; Where restated to Sub-region 6 and Kalamunda | Medium — ADF shares [S003]; renewal unverified |
+| 17 | G10 | Men's sheds | 2 | 3 | 5 | 3 | 3 | 16 | = ; 39-shed count withdrawn | Low — function retained, counts withdrawn |
+| 18 | G4 | Council advisory groups | 2 | 3 | 4 | 2 | 3 | 14 | = | Low |
+| 19 | G17 | State infrastructure siting voice | 3 | 2 | 3 | 3 | 2 | 13 | = ; Nedlands member label corrected | Medium — campaign documented, not re-accessed |
+
+*G16 Depth remains 3 (amalgamation and election-cycle changes are structural) and Values 4 (local control); Coverage remains 3 because WALGA now actively contests the bill. G13 coverage remains 2 (Ministerial Advisory Committee and parliamentary inquiry). G11 is the only score changed this pass: Coverage is lowered from 4 to 3 because the 39-LGA board counts are withdrawn and the scale of the gap in the 29 councils is unmeasured. That drops G11 from a three-way tie at 20 to a four-way tie at 19, ordered after G19 (higher Depth), G12 (higher confidence) and G18 (equal Depth and confidence, higher Values fit).*
+
+### What this means for organisers
+Use the ranking to choose a first role, not to ignore everything below the line. A Low-confidence gap (G11, G18, G9, G10) can still be the right local starting point if it is the one your neighbours already feel. Revisit G11 when 29-council ACNC counts exist.
+
+---
