@@ -387,7 +387,7 @@ Service first, politics elsewhere. If a role would require you to hide a party i
 8. FY2025–26 versus 2024–25 crime trend not computed; re-download [S179][S180] before publication (G18). KQ1.
 9. Map tenant-advocacy bodies' local presence by sub-region (G19). Make Renting Fair WA is documented statewide [S037][S121]. KQ3.
 10. Should v1.2 adopt police-district crime rates as a standing indicator in Appendix C? Police districts do not match the six sub-regions. KQ9.
-11. Re-verify Edition 4-only items used here: WALGA 2026 bushfire roundtable, ABC 29 January 2026 service-club membership, RSL WA renewal messaging, the March 2026 Peppermint Grove and Nedlands Coastal extraordinary elections, and DFES volunteer numbers [S021]. KQ3.
+11. Re-verify Edition 4-only items used here: ABC 29 January 2026 service-club membership, RSL WA renewal messaging, the March 2026 Peppermint Grove and Nedlands Coastal extraordinary elections, and DFES volunteer numbers [S021]. KQ3.
 12. Confirm whether the 12 November 2026 Matilda Bay Parliament House rally proceeded, and on what terms (G17). KQ1.
 
 **Resolved this pass (not carried forward as open questions):** sub-regions are the six approved groupings; the kick-off brief exists and does not change scoring weights; uncontested 2025 elections are now tabulated for the 29 councils [S009]; Section 6.9 v1.2 functions differ in vocabulary and are noted in §5.6.
