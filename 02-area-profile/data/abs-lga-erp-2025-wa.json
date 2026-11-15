@@ -1,0 +1,1235 @@
+[
+{
+"lga_code_2025": "50080",
+"lga_name_2025": "Albany",
+"erp_2024": 41714,
+"erp_2025": 42308,
+"erp_change_number_2024_25": 594,
+"erp_change_per_cent_2024_25": 1.4,
+"area_km2": 4308.458
+},
+{
+"lga_code_2025": "50210",
+"lga_name_2025": "Armadale",
+"erp_2024": 109625,
+"erp_2025": 113003,
+"erp_change_number_2024_25": 3378,
+"erp_change_per_cent_2024_25": 3.1,
+"area_km2": 559.5258
+},
+{
+"lga_code_2025": "50250",
+"lga_name_2025": "Ashburton",
+"erp_2024": 8234,
+"erp_2025": 8335,
+"erp_change_number_2024_25": 101,
+"erp_change_per_cent_2024_25": 1.2,
+"area_km2": 100817.3112
+},
+{
+"lga_code_2025": "50280",
+"lga_name_2025": "Augusta Margaret River",
+"erp_2024": 19488,
+"erp_2025": 20170,
+"erp_change_number_2024_25": 682,
+"erp_change_per_cent_2024_25": 3.5,
+"area_km2": 2122.375
+},
+{
+"lga_code_2025": "50350",
+"lga_name_2025": "Bassendean",
+"erp_2024": 17199,
+"erp_2025": 17413,
+"erp_change_number_2024_25": 214,
+"erp_change_per_cent_2024_25": 1.2,
+"area_km2": 10.3449
+},
+{
+"lga_code_2025": "50420",
+"lga_name_2025": "Bayswater",
+"erp_2024": 76271,
+"erp_2025": 77383,
+"erp_change_number_2024_25": 1112,
+"erp_change_per_cent_2024_25": 1.5,
+"area_km2": 34.6169
+},
+{
+"lga_code_2025": "50490",
+"lga_name_2025": "Belmont",
+"erp_2024": 47634,
+"erp_2025": 48221,
+"erp_change_number_2024_25": 587,
+"erp_change_per_cent_2024_25": 1.2,
+"area_km2": 39.8246
+},
+{
+"lga_code_2025": "50560",
+"lga_name_2025": "Beverley",
+"erp_2024": 1804,
+"erp_2025": 1815,
+"erp_change_number_2024_25": 11,
+"erp_change_per_cent_2024_25": 0.6,
+"area_km2": 2370.5195
+},
+{
+"lga_code_2025": "50630",
+"lga_name_2025": "Boddington",
+"erp_2024": 1809,
+"erp_2025": 1840,
+"erp_change_number_2024_25": 31,
+"erp_change_per_cent_2024_25": 1.7000000000000002,
+"area_km2": 1904.4791
+},
+{
+"lga_code_2025": "50770",
+"lga_name_2025": "Boyup Brook",
+"erp_2024": 1966,
+"erp_2025": 2000,
+"erp_change_number_2024_25": 34,
+"erp_change_per_cent_2024_25": 1.7000000000000002,
+"area_km2": 2826.4585
+},
+{
+"lga_code_2025": "50840",
+"lga_name_2025": "Bridgetown-Greenbushes",
+"erp_2024": 5812,
+"erp_2025": 5931,
+"erp_change_number_2024_25": 119,
+"erp_change_per_cent_2024_25": 2,
+"area_km2": 1337.361
+},
+{
+"lga_code_2025": "50910",
+"lga_name_2025": "Brookton",
+"erp_2024": 964,
+"erp_2025": 972,
+"erp_change_number_2024_25": 8,
+"erp_change_per_cent_2024_25": 0.8,
+"area_km2": 1601.1532
+},
+{
+"lga_code_2025": "50980",
+"lga_name_2025": "Broome",
+"erp_2024": 19001,
+"erp_2025": 19193,
+"erp_change_number_2024_25": 192,
+"erp_change_per_cent_2024_25": 1,
+"area_km2": 54401.8236
+},
+{
+"lga_code_2025": "51080",
+"lga_name_2025": "Broomehill-Tambellup",
+"erp_2024": 1105,
+"erp_2025": 1117,
+"erp_change_number_2024_25": 12,
+"erp_change_per_cent_2024_25": 1.1,
+"area_km2": 2609.6612
+},
+{
+"lga_code_2025": "51120",
+"lga_name_2025": "Bruce Rock",
+"erp_2024": 1067,
+"erp_2025": 1073,
+"erp_change_number_2024_25": 6,
+"erp_change_per_cent_2024_25": 0.6,
+"area_km2": 2724.6944
+},
+{
+"lga_code_2025": "51190",
+"lga_name_2025": "Bunbury",
+"erp_2024": 35349,
+"erp_2025": 35730,
+"erp_change_number_2024_25": 381,
+"erp_change_per_cent_2024_25": 1.1,
+"area_km2": 65.4163
+},
+{
+"lga_code_2025": "51260",
+"lga_name_2025": "Busselton",
+"erp_2024": 45189,
+"erp_2025": 46184,
+"erp_change_number_2024_25": 995,
+"erp_change_per_cent_2024_25": 2.2,
+"area_km2": 1454.0509
+},
+{
+"lga_code_2025": "51310",
+"lga_name_2025": "Cambridge",
+"erp_2024": 32139,
+"erp_2025": 32684,
+"erp_change_number_2024_25": 545,
+"erp_change_per_cent_2024_25": 1.7000000000000002,
+"area_km2": 21.9555
+},
+{
+"lga_code_2025": "51330",
+"lga_name_2025": "Canning",
+"erp_2024": 107400,
+"erp_2025": 109028,
+"erp_change_number_2024_25": 1628,
+"erp_change_per_cent_2024_25": 1.5,
+"area_km2": 64.8791
+},
+{
+"lga_code_2025": "51400",
+"lga_name_2025": "Capel",
+"erp_2024": 19753,
+"erp_2025": 20171,
+"erp_change_number_2024_25": 418,
+"erp_change_per_cent_2024_25": 2.1,
+"area_km2": 557.8983
+},
+{
+"lga_code_2025": "51470",
+"lga_name_2025": "Carnamah",
+"erp_2024": 586,
+"erp_2025": 598,
+"erp_change_number_2024_25": 12,
+"erp_change_per_cent_2024_25": 2,
+"area_km2": 2870.9316
+},
+{
+"lga_code_2025": "51540",
+"lga_name_2025": "Carnarvon",
+"erp_2024": 5622,
+"erp_2025": 5655,
+"erp_change_number_2024_25": 33,
+"erp_change_per_cent_2024_25": 0.6,
+"area_km2": 46574.705
+},
+{
+"lga_code_2025": "51610",
+"lga_name_2025": "Chapman Valley",
+"erp_2024": 1702,
+"erp_2025": 1725,
+"erp_change_number_2024_25": 23,
+"erp_change_per_cent_2024_25": 1.4,
+"area_km2": 3981.3333
+},
+{
+"lga_code_2025": "51680",
+"lga_name_2025": "Chittering",
+"erp_2024": 6778,
+"erp_2025": 7039,
+"erp_change_number_2024_25": 261,
+"erp_change_per_cent_2024_25": 3.9,
+"area_km2": 1219.9032
+},
+{
+"lga_code_2025": "51750",
+"lga_name_2025": "Claremont",
+"erp_2024": 12748,
+"erp_2025": 13091,
+"erp_change_number_2024_25": 343,
+"erp_change_per_cent_2024_25": 2.7,
+"area_km2": 4.9554
+},
+{
+"lga_code_2025": "51820",
+"lga_name_2025": "Cockburn",
+"erp_2024": 135690,
+"erp_2025": 139499,
+"erp_change_number_2024_25": 3809,
+"erp_change_per_cent_2024_25": 2.8,
+"area_km2": 167.9415
+},
+{
+"lga_code_2025": "51890",
+"lga_name_2025": "Collie",
+"erp_2024": 9440,
+"erp_2025": 9561,
+"erp_change_number_2024_25": 121,
+"erp_change_per_cent_2024_25": 1.3,
+"area_km2": 1709.815
+},
+{
+"lga_code_2025": "51960",
+"lga_name_2025": "Coolgardie",
+"erp_2024": 3829,
+"erp_2025": 3878,
+"erp_change_number_2024_25": 49,
+"erp_change_per_cent_2024_25": 1.3,
+"area_km2": 30297.6977
+},
+{
+"lga_code_2025": "52030",
+"lga_name_2025": "Coorow",
+"erp_2024": 1130,
+"erp_2025": 1149,
+"erp_change_number_2024_25": 19,
+"erp_change_per_cent_2024_25": 1.7000000000000002,
+"area_km2": 4189.8721
+},
+{
+"lga_code_2025": "52100",
+"lga_name_2025": "Corrigin",
+"erp_2024": 1043,
+"erp_2025": 1052,
+"erp_change_number_2024_25": 9,
+"erp_change_per_cent_2024_25": 0.9,
+"area_km2": 2681.271
+},
+{
+"lga_code_2025": "52170",
+"lga_name_2025": "Cottesloe",
+"erp_2024": 9021,
+"erp_2025": 9201,
+"erp_change_number_2024_25": 180,
+"erp_change_per_cent_2024_25": 2,
+"area_km2": 3.8564
+},
+{
+"lga_code_2025": "52240",
+"lga_name_2025": "Cranbrook",
+"erp_2024": 1157,
+"erp_2025": 1167,
+"erp_change_number_2024_25": 10,
+"erp_change_per_cent_2024_25": 0.9,
+"area_km2": 3276.0464
+},
+{
+"lga_code_2025": "52310",
+"lga_name_2025": "Cuballing",
+"erp_2024": 959,
+"erp_2025": 969,
+"erp_change_number_2024_25": 10,
+"erp_change_per_cent_2024_25": 1,
+"area_km2": 1195.3369
+},
+{
+"lga_code_2025": "52380",
+"lga_name_2025": "Cue",
+"erp_2024": 234,
+"erp_2025": 234,
+"erp_change_number_2024_25": 0,
+"erp_change_per_cent_2024_25": 0,
+"area_km2": 13582.1956
+},
+{
+"lga_code_2025": "52450",
+"lga_name_2025": "Cunderdin",
+"erp_2024": 1319,
+"erp_2025": 1299,
+"erp_change_number_2024_25": -20,
+"erp_change_per_cent_2024_25": -1.5,
+"area_km2": 1862.4457
+},
+{
+"lga_code_2025": "52520",
+"lga_name_2025": "Dalwallinu",
+"erp_2024": 1469,
+"erp_2025": 1455,
+"erp_change_number_2024_25": -14,
+"erp_change_per_cent_2024_25": -1,
+"area_km2": 7224.3566
+},
+{
+"lga_code_2025": "52590",
+"lga_name_2025": "Dandaragan",
+"erp_2024": 3935,
+"erp_2025": 4089,
+"erp_change_number_2024_25": 154,
+"erp_change_per_cent_2024_25": 3.9,
+"area_km2": 6711.5721
+},
+{
+"lga_code_2025": "52660",
+"lga_name_2025": "Dardanup",
+"erp_2024": 16005,
+"erp_2025": 16280,
+"erp_change_number_2024_25": 275,
+"erp_change_per_cent_2024_25": 1.7000000000000002,
+"area_km2": 525.8017
+},
+{
+"lga_code_2025": "52730",
+"lga_name_2025": "Denmark",
+"erp_2024": 6734,
+"erp_2025": 6858,
+"erp_change_number_2024_25": 124,
+"erp_change_per_cent_2024_25": 1.8,
+"area_km2": 1859.8487
+},
+{
+"lga_code_2025": "52800",
+"lga_name_2025": "Derby-West Kimberley",
+"erp_2024": 8570,
+"erp_2025": 8683,
+"erp_change_number_2024_25": 113,
+"erp_change_per_cent_2024_25": 1.3,
+"area_km2": 119730.9696
+},
+{
+"lga_code_2025": "52870",
+"lga_name_2025": "Donnybrook-Balingup",
+"erp_2024": 6608,
+"erp_2025": 6698,
+"erp_change_number_2024_25": 90,
+"erp_change_per_cent_2024_25": 1.4,
+"area_km2": 1559.856
+},
+{
+"lga_code_2025": "52940",
+"lga_name_2025": "Dowerin",
+"erp_2024": 739,
+"erp_2025": 745,
+"erp_change_number_2024_25": 6,
+"erp_change_per_cent_2024_25": 0.8,
+"area_km2": 1863.0851
+},
+{
+"lga_code_2025": "53010",
+"lga_name_2025": "Dumbleyung",
+"erp_2024": 706,
+"erp_2025": 715,
+"erp_change_number_2024_25": 9,
+"erp_change_per_cent_2024_25": 1.3,
+"area_km2": 2539.2249
+},
+{
+"lga_code_2025": "53080",
+"lga_name_2025": "Dundas",
+"erp_2024": 738,
+"erp_2025": 735,
+"erp_change_number_2024_25": -3,
+"erp_change_per_cent_2024_25": -0.4,
+"area_km2": 92886.3668
+},
+{
+"lga_code_2025": "53150",
+"lga_name_2025": "East Fremantle",
+"erp_2024": 8404,
+"erp_2025": 8426,
+"erp_change_number_2024_25": 22,
+"erp_change_per_cent_2024_25": 0.3,
+"area_km2": 3.1384
+},
+{
+"lga_code_2025": "53220",
+"lga_name_2025": "East Pilbara",
+"erp_2024": 10525,
+"erp_2025": 10663,
+"erp_change_number_2024_25": 138,
+"erp_change_per_cent_2024_25": 1.3,
+"area_km2": 372295.6721
+},
+{
+"lga_code_2025": "53290",
+"lga_name_2025": "Esperance",
+"erp_2024": 14618,
+"erp_2025": 14663,
+"erp_change_number_2024_25": 45,
+"erp_change_per_cent_2024_25": 0.3,
+"area_km2": 44797.5456
+},
+{
+"lga_code_2025": "53360",
+"lga_name_2025": "Exmouth",
+"erp_2024": 3592,
+"erp_2025": 3670,
+"erp_change_number_2024_25": 78,
+"erp_change_per_cent_2024_25": 2.2,
+"area_km2": 6488.2097
+},
+{
+"lga_code_2025": "53430",
+"lga_name_2025": "Fremantle",
+"erp_2024": 36579,
+"erp_2025": 37542,
+"erp_change_number_2024_25": 963,
+"erp_change_per_cent_2024_25": 2.6,
+"area_km2": 19.2892
+},
+{
+"lga_code_2025": "53570",
+"lga_name_2025": "Gingin",
+"erp_2024": 6364,
+"erp_2025": 6585,
+"erp_change_number_2024_25": 221,
+"erp_change_per_cent_2024_25": 3.5,
+"area_km2": 3208.3585
+},
+{
+"lga_code_2025": "53640",
+"lga_name_2025": "Gnowangerup",
+"erp_2024": 1278,
+"erp_2025": 1295,
+"erp_change_number_2024_25": 17,
+"erp_change_per_cent_2024_25": 1.3,
+"area_km2": 4265.0423
+},
+{
+"lga_code_2025": "53710",
+"lga_name_2025": "Goomalling",
+"erp_2024": 994,
+"erp_2025": 1002,
+"erp_change_number_2024_25": 8,
+"erp_change_per_cent_2024_25": 0.8,
+"area_km2": 1835.4294
+},
+{
+"lga_code_2025": "53780",
+"lga_name_2025": "Gosnells",
+"erp_2024": 141775,
+"erp_2025": 144475,
+"erp_change_number_2024_25": 2700,
+"erp_change_per_cent_2024_25": 1.9,
+"area_km2": 127.2976
+},
+{
+"lga_code_2025": "53800",
+"lga_name_2025": "Greater Geraldton",
+"erp_2024": 42505,
+"erp_2025": 42882,
+"erp_change_number_2024_25": 377,
+"erp_change_per_cent_2024_25": 0.9,
+"area_km2": 9909.0002
+},
+{
+"lga_code_2025": "53920",
+"lga_name_2025": "Halls Creek",
+"erp_2024": 4235,
+"erp_2025": 4245,
+"erp_change_number_2024_25": 10,
+"erp_change_per_cent_2024_25": 0.2,
+"area_km2": 133045.9733
+},
+{
+"lga_code_2025": "53990",
+"lga_name_2025": "Harvey",
+"erp_2024": 31613,
+"erp_2025": 32208,
+"erp_change_number_2024_25": 595,
+"erp_change_per_cent_2024_25": 1.9,
+"area_km2": 1727.607
+},
+{
+"lga_code_2025": "54060",
+"lga_name_2025": "Irwin",
+"erp_2024": 3881,
+"erp_2025": 3899,
+"erp_change_number_2024_25": 18,
+"erp_change_per_cent_2024_25": 0.5,
+"area_km2": 2369.3298
+},
+{
+"lga_code_2025": "54130",
+"lga_name_2025": "Jerramungup",
+"erp_2024": 1220,
+"erp_2025": 1248,
+"erp_change_number_2024_25": 28,
+"erp_change_per_cent_2024_25": 2.3,
+"area_km2": 6511.1803
+},
+{
+"lga_code_2025": "54170",
+"lga_name_2025": "Joondalup",
+"erp_2024": 174154,
+"erp_2025": 176595,
+"erp_change_number_2024_25": 2441,
+"erp_change_per_cent_2024_25": 1.4,
+"area_km2": 98.942
+},
+{
+"lga_code_2025": "54200",
+"lga_name_2025": "Kalamunda",
+"erp_2024": 64040,
+"erp_2025": 65007,
+"erp_change_number_2024_25": 967,
+"erp_change_per_cent_2024_25": 1.5,
+"area_km2": 324.2958
+},
+{
+"lga_code_2025": "54280",
+"lga_name_2025": "Kalgoorlie-Boulder",
+"erp_2024": 31195,
+"erp_2025": 31268,
+"erp_change_number_2024_25": 73,
+"erp_change_per_cent_2024_25": 0.2,
+"area_km2": 95500.292
+},
+{
+"lga_code_2025": "54310",
+"lga_name_2025": "Karratha",
+"erp_2024": 24878,
+"erp_2025": 25429,
+"erp_change_number_2024_25": 551,
+"erp_change_per_cent_2024_25": 2.2,
+"area_km2": 15238.2934
+},
+{
+"lga_code_2025": "54340",
+"lga_name_2025": "Katanning",
+"erp_2024": 4319,
+"erp_2025": 4345,
+"erp_change_number_2024_25": 26,
+"erp_change_per_cent_2024_25": 0.6,
+"area_km2": 1518.1854
+},
+{
+"lga_code_2025": "54410",
+"lga_name_2025": "Kellerberrin",
+"erp_2024": 1162,
+"erp_2025": 1146,
+"erp_change_number_2024_25": -16,
+"erp_change_per_cent_2024_25": -1.4,
+"area_km2": 1915.433
+},
+{
+"lga_code_2025": "54480",
+"lga_name_2025": "Kent",
+"erp_2024": 529,
+"erp_2025": 539,
+"erp_change_number_2024_25": 10,
+"erp_change_per_cent_2024_25": 1.9,
+"area_km2": 5624.5818
+},
+{
+"lga_code_2025": "54550",
+"lga_name_2025": "Kojonup",
+"erp_2024": 1974,
+"erp_2025": 1985,
+"erp_change_number_2024_25": 11,
+"erp_change_per_cent_2024_25": 0.6,
+"area_km2": 2930.9925
+},
+{
+"lga_code_2025": "54620",
+"lga_name_2025": "Kondinin",
+"erp_2024": 865,
+"erp_2025": 874,
+"erp_change_number_2024_25": 9,
+"erp_change_per_cent_2024_25": 1,
+"area_km2": 7440.8016
+},
+{
+"lga_code_2025": "54690",
+"lga_name_2025": "Koorda",
+"erp_2024": 373,
+"erp_2025": 377,
+"erp_change_number_2024_25": 4,
+"erp_change_per_cent_2024_25": 1.1,
+"area_km2": 2832.313
+},
+{
+"lga_code_2025": "54760",
+"lga_name_2025": "Kulin",
+"erp_2024": 800,
+"erp_2025": 805,
+"erp_change_number_2024_25": 5,
+"erp_change_per_cent_2024_25": 0.6,
+"area_km2": 4718.9219
+},
+{
+"lga_code_2025": "54830",
+"lga_name_2025": "Kwinana",
+"erp_2024": 54906,
+"erp_2025": 57422,
+"erp_change_number_2024_25": 2516,
+"erp_change_per_cent_2024_25": 4.6,
+"area_km2": 120.0123
+},
+{
+"lga_code_2025": "54900",
+"lga_name_2025": "Lake Grace",
+"erp_2024": 1325,
+"erp_2025": 1337,
+"erp_change_number_2024_25": 12,
+"erp_change_per_cent_2024_25": 0.9,
+"area_km2": 11886.3198
+},
+{
+"lga_code_2025": "54970",
+"lga_name_2025": "Laverton",
+"erp_2024": 1451,
+"erp_2025": 1441,
+"erp_change_number_2024_25": -10,
+"erp_change_per_cent_2024_25": -0.7000000000000001,
+"area_km2": 179993.971
+},
+{
+"lga_code_2025": "55040",
+"lga_name_2025": "Leonora",
+"erp_2024": 1745,
+"erp_2025": 1724,
+"erp_change_number_2024_25": -21,
+"erp_change_per_cent_2024_25": -1.2,
+"area_km2": 31915.0562
+},
+{
+"lga_code_2025": "55110",
+"lga_name_2025": "Mandurah",
+"erp_2024": 103346,
+"erp_2025": 106827,
+"erp_change_number_2024_25": 3481,
+"erp_change_per_cent_2024_25": 3.4,
+"area_km2": 174.8968
+},
+{
+"lga_code_2025": "55180",
+"lga_name_2025": "Manjimup",
+"erp_2024": 9536,
+"erp_2025": 9621,
+"erp_change_number_2024_25": 85,
+"erp_change_per_cent_2024_25": 0.9,
+"area_km2": 7029.6076
+},
+{
+"lga_code_2025": "55250",
+"lga_name_2025": "Meekatharra",
+"erp_2024": 1292,
+"erp_2025": 1292,
+"erp_change_number_2024_25": 0,
+"erp_change_per_cent_2024_25": 0,
+"area_km2": 100188.5478
+},
+{
+"lga_code_2025": "55320",
+"lga_name_2025": "Melville",
+"erp_2024": 113872,
+"erp_2025": 115945,
+"erp_change_number_2024_25": 2073,
+"erp_change_per_cent_2024_25": 1.8,
+"area_km2": 52.8505
+},
+{
+"lga_code_2025": "55390",
+"lga_name_2025": "Menzies",
+"erp_2024": 581,
+"erp_2025": 578,
+"erp_change_number_2024_25": -3,
+"erp_change_per_cent_2024_25": -0.5,
+"area_km2": 124115.424
+},
+{
+"lga_code_2025": "55460",
+"lga_name_2025": "Merredin",
+"erp_2024": 3347,
+"erp_2025": 3365,
+"erp_change_number_2024_25": 18,
+"erp_change_per_cent_2024_25": 0.5,
+"area_km2": 3293.7824
+},
+{
+"lga_code_2025": "55530",
+"lga_name_2025": "Mingenew",
+"erp_2024": 422,
+"erp_2025": 428,
+"erp_change_number_2024_25": 6,
+"erp_change_per_cent_2024_25": 1.4,
+"area_km2": 1934.8857
+},
+{
+"lga_code_2025": "55600",
+"lga_name_2025": "Moora",
+"erp_2024": 2441,
+"erp_2025": 2421,
+"erp_change_number_2024_25": -20,
+"erp_change_per_cent_2024_25": -0.8,
+"area_km2": 3763.0254
+},
+{
+"lga_code_2025": "55670",
+"lga_name_2025": "Morawa",
+"erp_2024": 690,
+"erp_2025": 703,
+"erp_change_number_2024_25": 13,
+"erp_change_per_cent_2024_25": 1.9,
+"area_km2": 3510.5929
+},
+{
+"lga_code_2025": "55740",
+"lga_name_2025": "Mosman Park",
+"erp_2024": 10338,
+"erp_2025": 10482,
+"erp_change_number_2024_25": 144,
+"erp_change_per_cent_2024_25": 1.4,
+"area_km2": 4.3472
+},
+{
+"lga_code_2025": "55810",
+"lga_name_2025": "Mount Magnet",
+"erp_2024": 698,
+"erp_2025": 706,
+"erp_change_number_2024_25": 8,
+"erp_change_per_cent_2024_25": 1.1,
+"area_km2": 13858.1182
+},
+{
+"lga_code_2025": "55880",
+"lga_name_2025": "Mount Marshall",
+"erp_2024": 467,
+"erp_2025": 469,
+"erp_change_number_2024_25": 2,
+"erp_change_per_cent_2024_25": 0.4,
+"area_km2": 10184.5937
+},
+{
+"lga_code_2025": "55950",
+"lga_name_2025": "Mukinbudin",
+"erp_2024": 601,
+"erp_2025": 594,
+"erp_change_number_2024_25": -7,
+"erp_change_per_cent_2024_25": -1.2,
+"area_km2": 3426.944
+},
+{
+"lga_code_2025": "56090",
+"lga_name_2025": "Mundaring",
+"erp_2024": 42434,
+"erp_2025": 43577,
+"erp_change_number_2024_25": 1143,
+"erp_change_per_cent_2024_25": 2.7,
+"area_km2": 643.2012
+},
+{
+"lga_code_2025": "56160",
+"lga_name_2025": "Murchison",
+"erp_2024": 108,
+"erp_2025": 111,
+"erp_change_number_2024_25": 3,
+"erp_change_per_cent_2024_25": 2.8,
+"area_km2": 45046.0922
+},
+{
+"lga_code_2025": "56230",
+"lga_name_2025": "Murray",
+"erp_2024": 20633,
+"erp_2025": 21447,
+"erp_change_number_2024_25": 814,
+"erp_change_per_cent_2024_25": 3.9,
+"area_km2": 1703.4688
+},
+{
+"lga_code_2025": "56300",
+"lga_name_2025": "Nannup",
+"erp_2024": 1700,
+"erp_2025": 1743,
+"erp_change_number_2024_25": 43,
+"erp_change_per_cent_2024_25": 2.5,
+"area_km2": 3053.9361
+},
+{
+"lga_code_2025": "56370",
+"lga_name_2025": "Narembeen",
+"erp_2024": 848,
+"erp_2025": 853,
+"erp_change_number_2024_25": 5,
+"erp_change_per_cent_2024_25": 0.6,
+"area_km2": 3809.0285
+},
+{
+"lga_code_2025": "56460",
+"lga_name_2025": "Narrogin",
+"erp_2024": 5043,
+"erp_2025": 4989,
+"erp_change_number_2024_25": -54,
+"erp_change_per_cent_2024_25": -1.1,
+"area_km2": 1631.3024
+},
+{
+"lga_code_2025": "56580",
+"lga_name_2025": "Nedlands",
+"erp_2024": 25290,
+"erp_2025": 25711,
+"erp_change_number_2024_25": 421,
+"erp_change_per_cent_2024_25": 1.7000000000000002,
+"area_km2": 19.6449
+},
+{
+"lga_code_2025": "56620",
+"lga_name_2025": "Ngaanyatjarraku",
+"erp_2024": 1488,
+"erp_2025": 1483,
+"erp_change_number_2024_25": -5,
+"erp_change_per_cent_2024_25": -0.3,
+"area_km2": 159815.9632
+},
+{
+"lga_code_2025": "56730",
+"lga_name_2025": "Northam",
+"erp_2024": 12452,
+"erp_2025": 12758,
+"erp_change_number_2024_25": 306,
+"erp_change_per_cent_2024_25": 2.5,
+"area_km2": 1431.2215
+},
+{
+"lga_code_2025": "56790",
+"lga_name_2025": "Northampton",
+"erp_2024": 3419,
+"erp_2025": 3459,
+"erp_change_number_2024_25": 40,
+"erp_change_per_cent_2024_25": 1.2,
+"area_km2": 12543.7142
+},
+{
+"lga_code_2025": "56860",
+"lga_name_2025": "Nungarin",
+"erp_2024": 264,
+"erp_2025": 265,
+"erp_change_number_2024_25": 1,
+"erp_change_per_cent_2024_25": 0.4,
+"area_km2": 1166.0245
+},
+{
+"lga_code_2025": "56930",
+"lga_name_2025": "Peppermint Grove",
+"erp_2024": 1793,
+"erp_2025": 1828,
+"erp_change_number_2024_25": 35,
+"erp_change_per_cent_2024_25": 2,
+"area_km2": 1.0677
+},
+{
+"lga_code_2025": "57000",
+"lga_name_2025": "Perenjori",
+"erp_2024": 659,
+"erp_2025": 665,
+"erp_change_number_2024_25": 6,
+"erp_change_per_cent_2024_25": 0.9,
+"area_km2": 8301.3551
+},
+{
+"lga_code_2025": "57080",
+"lga_name_2025": "Perth",
+"erp_2024": 34952,
+"erp_2025": 35673,
+"erp_change_number_2024_25": 721,
+"erp_change_per_cent_2024_25": 2.1,
+"area_km2": 13.7335
+},
+{
+"lga_code_2025": "57140",
+"lga_name_2025": "Pingelly",
+"erp_2024": 1094,
+"erp_2025": 1108,
+"erp_change_number_2024_25": 14,
+"erp_change_per_cent_2024_25": 1.3,
+"area_km2": 1294.5721
+},
+{
+"lga_code_2025": "57210",
+"lga_name_2025": "Plantagenet",
+"erp_2024": 5767,
+"erp_2025": 5793,
+"erp_change_number_2024_25": 26,
+"erp_change_per_cent_2024_25": 0.5,
+"area_km2": 4876.682
+},
+{
+"lga_code_2025": "57280",
+"lga_name_2025": "Port Hedland",
+"erp_2024": 17564,
+"erp_2025": 17743,
+"erp_change_number_2024_25": 179,
+"erp_change_per_cent_2024_25": 1,
+"area_km2": 18417.0777
+},
+{
+"lga_code_2025": "57350",
+"lga_name_2025": "Quairading",
+"erp_2024": 970,
+"erp_2025": 956,
+"erp_change_number_2024_25": -14,
+"erp_change_per_cent_2024_25": -1.4,
+"area_km2": 2016.9268
+},
+{
+"lga_code_2025": "57420",
+"lga_name_2025": "Ravensthorpe",
+"erp_2024": 2294,
+"erp_2025": 2309,
+"erp_change_number_2024_25": 15,
+"erp_change_per_cent_2024_25": 0.7000000000000001,
+"area_km2": 9841.7504
+},
+{
+"lga_code_2025": "57490",
+"lga_name_2025": "Rockingham",
+"erp_2024": 154956,
+"erp_2025": 159934,
+"erp_change_number_2024_25": 4978,
+"erp_change_per_cent_2024_25": 3.2,
+"area_km2": 257.4979
+},
+{
+"lga_code_2025": "57630",
+"lga_name_2025": "Sandstone",
+"erp_2024": 116,
+"erp_2025": 118,
+"erp_change_number_2024_25": 2,
+"erp_change_per_cent_2024_25": 1.7000000000000002,
+"area_km2": 32605.2912
+},
+{
+"lga_code_2025": "57700",
+"lga_name_2025": "Serpentine-Jarrahdale",
+"erp_2024": 38793,
+"erp_2025": 40531,
+"erp_change_number_2024_25": 1738,
+"erp_change_per_cent_2024_25": 4.5,
+"area_km2": 901.2054
+},
+{
+"lga_code_2025": "57770",
+"lga_name_2025": "Shark Bay",
+"erp_2024": 1171,
+"erp_2025": 1194,
+"erp_change_number_2024_25": 23,
+"erp_change_per_cent_2024_25": 2,
+"area_km2": 24201.5491
+},
+{
+"lga_code_2025": "57840",
+"lga_name_2025": "South Perth",
+"erp_2024": 48151,
+"erp_2025": 48745,
+"erp_change_number_2024_25": 594,
+"erp_change_per_cent_2024_25": 1.2,
+"area_km2": 19.8114
+},
+{
+"lga_code_2025": "57910",
+"lga_name_2025": "Stirling",
+"erp_2024": 250869,
+"erp_2025": 254821,
+"erp_change_number_2024_25": 3952,
+"erp_change_per_cent_2024_25": 1.6,
+"area_km2": 104.7273
+},
+{
+"lga_code_2025": "57980",
+"lga_name_2025": "Subiaco",
+"erp_2024": 19609,
+"erp_2025": 20038,
+"erp_change_number_2024_25": 429,
+"erp_change_per_cent_2024_25": 2.2,
+"area_km2": 5.6182
+},
+{
+"lga_code_2025": "58050",
+"lga_name_2025": "Swan",
+"erp_2024": 179896,
+"erp_2025": 187090,
+"erp_change_number_2024_25": 7194,
+"erp_change_per_cent_2024_25": 4,
+"area_km2": 1042.9936
+},
+{
+"lga_code_2025": "58190",
+"lga_name_2025": "Tammin",
+"erp_2024": 399,
+"erp_2025": 395,
+"erp_change_number_2024_25": -4,
+"erp_change_per_cent_2024_25": -1,
+"area_km2": 1101.692
+},
+{
+"lga_code_2025": "58260",
+"lga_name_2025": "Three Springs",
+"erp_2024": 598,
+"erp_2025": 606,
+"erp_change_number_2024_25": 8,
+"erp_change_per_cent_2024_25": 1.3,
+"area_km2": 2656.6928
+},
+{
+"lga_code_2025": "58330",
+"lga_name_2025": "Toodyay",
+"erp_2024": 5098,
+"erp_2025": 5251,
+"erp_change_number_2024_25": 153,
+"erp_change_per_cent_2024_25": 3,
+"area_km2": 1691.6485
+},
+{
+"lga_code_2025": "58400",
+"lga_name_2025": "Trayning",
+"erp_2024": 309,
+"erp_2025": 304,
+"erp_change_number_2024_25": -5,
+"erp_change_per_cent_2024_25": -1.6,
+"area_km2": 1651.2043
+},
+{
+"lga_code_2025": "58470",
+"lga_name_2025": "Upper Gascoyne",
+"erp_2024": 204,
+"erp_2025": 206,
+"erp_change_number_2024_25": 2,
+"erp_change_per_cent_2024_25": 1,
+"area_km2": 57809.8737
+},
+{
+"lga_code_2025": "58510",
+"lga_name_2025": "Victoria Park",
+"erp_2024": 42564,
+"erp_2025": 43333,
+"erp_change_number_2024_25": 769,
+"erp_change_per_cent_2024_25": 1.8,
+"area_km2": 17.9396
+},
+{
+"lga_code_2025": "58540",
+"lga_name_2025": "Victoria Plains",
+"erp_2024": 835,
+"erp_2025": 825,
+"erp_change_number_2024_25": -10,
+"erp_change_per_cent_2024_25": -1.2,
+"area_km2": 2551.0132
+},
+{
+"lga_code_2025": "58570",
+"lga_name_2025": "Vincent",
+"erp_2024": 41707,
+"erp_2025": 42392,
+"erp_change_number_2024_25": 685,
+"erp_change_per_cent_2024_25": 1.6,
+"area_km2": 11.3771
+},
+{
+"lga_code_2025": "58610",
+"lga_name_2025": "Wagin",
+"erp_2024": 1830,
+"erp_2025": 1841,
+"erp_change_number_2024_25": 11,
+"erp_change_per_cent_2024_25": 0.6,
+"area_km2": 1946.1763
+},
+{
+"lga_code_2025": "58680",
+"lga_name_2025": "Wandering",
+"erp_2024": 549,
+"erp_2025": 558,
+"erp_change_number_2024_25": 9,
+"erp_change_per_cent_2024_25": 1.6,
+"area_km2": 1903.8645
+},
+{
+"lga_code_2025": "58760",
+"lga_name_2025": "Wanneroo",
+"erp_2024": 238616,
+"erp_2025": 246147,
+"erp_change_number_2024_25": 7531,
+"erp_change_per_cent_2024_25": 3.2,
+"area_km2": 683.2602
+},
+{
+"lga_code_2025": "58820",
+"lga_name_2025": "Waroona",
+"erp_2024": 4556,
+"erp_2025": 4665,
+"erp_change_number_2024_25": 109,
+"erp_change_per_cent_2024_25": 2.4,
+"area_km2": 832.2285
+},
+{
+"lga_code_2025": "58890",
+"lga_name_2025": "West Arthur",
+"erp_2024": 793,
+"erp_2025": 801,
+"erp_change_number_2024_25": 8,
+"erp_change_per_cent_2024_25": 1,
+"area_km2": 2831.8272
+},
+{
+"lga_code_2025": "59030",
+"lga_name_2025": "Westonia",
+"erp_2024": 248,
+"erp_2025": 250,
+"erp_change_number_2024_25": 2,
+"erp_change_per_cent_2024_25": 0.8,
+"area_km2": 3319.4496
+},
+{
+"lga_code_2025": "59100",
+"lga_name_2025": "Wickepin",
+"erp_2024": 713,
+"erp_2025": 721,
+"erp_change_number_2024_25": 8,
+"erp_change_per_cent_2024_25": 1.1,
+"area_km2": 2040.8985
+},
+{
+"lga_code_2025": "59170",
+"lga_name_2025": "Williams",
+"erp_2024": 1069,
+"erp_2025": 1081,
+"erp_change_number_2024_25": 12,
+"erp_change_per_cent_2024_25": 1.1,
+"area_km2": 2304.7119
+},
+{
+"lga_code_2025": "59250",
+"lga_name_2025": "Wiluna",
+"erp_2024": 565,
+"erp_2025": 567,
+"erp_change_number_2024_25": 2,
+"erp_change_per_cent_2024_25": 0.4,
+"area_km2": 181297.3382
+},
+{
+"lga_code_2025": "59310",
+"lga_name_2025": "Wongan-Ballidu",
+"erp_2024": 1347,
+"erp_2025": 1357,
+"erp_change_number_2024_25": 10,
+"erp_change_per_cent_2024_25": 0.7000000000000001,
+"area_km2": 3365.0675
+},
+{
+"lga_code_2025": "59320",
+"lga_name_2025": "Woodanilling",
+"erp_2024": 494,
+"erp_2025": 495,
+"erp_change_number_2024_25": 1,
+"erp_change_per_cent_2024_25": 0.2,
+"area_km2": 1128.8348
+},
+{
+"lga_code_2025": "59330",
+"lga_name_2025": "Wyalkatchem",
+"erp_2024": 494,
+"erp_2025": 493,
+"erp_change_number_2024_25": -1,
+"erp_change_per_cent_2024_25": -0.2,
+"area_km2": 1594.4884
+},
+{
+"lga_code_2025": "59340",
+"lga_name_2025": "Wyndham-East Kimberley",
+"erp_2024": 8380,
+"erp_2025": 8441,
+"erp_change_number_2024_25": 61,
+"erp_change_per_cent_2024_25": 0.7000000000000001,
+"area_km2": 112066.3217
+},
+{
+"lga_code_2025": "59350",
+"lga_name_2025": "Yalgoo",
+"erp_2024": 355,
+"erp_2025": 356,
+"erp_change_number_2024_25": 1,
+"erp_change_per_cent_2024_25": 0.3,
+"area_km2": 27949.4641
+},
+{
+"lga_code_2025": "59360",
+"lga_name_2025": "Yilgarn",
+"erp_2024": 1215,
+"erp_2025": 1204,
+"erp_change_number_2024_25": -11,
+"erp_change_per_cent_2024_25": -0.9,
+"area_km2": 30428.7648
+},
+{
+"lga_code_2025": "59370",
+"lga_name_2025": "York",
+"erp_2024": 3661,
+"erp_2025": 3677,
+"erp_change_number_2024_25": 16,
+"erp_change_per_cent_2024_25": 0.4,
+"area_km2": 2131.5916
+}
+]
