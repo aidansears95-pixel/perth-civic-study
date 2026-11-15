@@ -60,4 +60,4 @@ Private GitHub repo `aidansears95-pixel/perth-civic-study` (local copy `/workspa
 
 ## Repo rules (added 15 Nov, after wave 1)
 - The shared computer has one working tree. Commit only your own paths: `git add <your-folder>` then `git commit -m "..." -- <your-folder>` (plus `sources/source-log.csv` when you add sources). Never use `git add -A` or `git commit -a`.
-- Before adding a source row, read the last S-number in `sources/source-log.csv` and continue from it. Never pre-reserve ranges or use provisional IDs without flagging them for PERTH-07.
+- Only PERTH-07 assigns master S-numbers and edits `sources/source-log.csv`. Authors must not edit the log or continue from the last S-number: use provisional IDs (e.g. P09-nn) in drafts and flag them in your HANDOFF for PERTH-07 to assign.
