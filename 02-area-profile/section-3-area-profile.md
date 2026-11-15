@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Section 3: Area profile (PMESII-PT)
-**Version 1.2-draft-PERTH-02-2026-11-15** · PERTH-02 Area Profile Analyst · as at Sunday 15 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-02-2026-11-15** · PERTH-02 Area Profile Analyst · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
 **Conventions.** Citations are to the master log `sources/source-log.csv` ([S001]…). Facts and assessments are labelled. Reader confidence: High / Medium / Low. Every finding carries the Key Question(s) it answers (KQ1–KQ9). "Inherited (Ed4)" means carried from Edition 4 [S021] and not re-checked this pass. Census figures are 2021 and stay that way until the first Census 2026 release (June 2027). Per-LGA working table: `02-area-profile/data/section3-lga-subregion-table.csv`.
 
@@ -25,7 +25,7 @@ Source: ABS ERP by LGA, summed by PERTH-02 [S002]. Growth = (sub-region ERP 2025
 ## 3.1 Political: where decision-makers respond most
 Seats and margins are shown because a member holding a seat by a few hundred votes has strong reasons to listen to an organised local group, whatever their party. They are not campaign targets.
 
-**State (fact).** Labor won the March 2025 election with 46 of 59 Assembly seats, Liberal 7, Nationals 6 [S004]. Kalamunda, decided by 82 votes, was the closest district in WA [S004]. On 29 Aug 2026 Luke Herdegen (One Nation) won the Secret Harbour by-election, 57.19% to Labor's Georgia Tree 42.81% after preferences (15,851 to 11,864 votes: from the WAEC by-election results page, not yet re-accessed; unverified), on 78.98% turnout; the result was declared 9 Sep 2026 [S005]. He is One Nation's first member of the Legislative Assembly (secondary) [S006]. Confidence: High. KQ2.
+**State (fact).** Labor won the March 2025 election with 46 of 59 Assembly seats, Liberal 7, Nationals 6 [S004]. Kalamunda, decided by 82 votes, was the closest district in WA [S004]. On 29 Aug 2026 Luke Herdegen (One Nation) won the Secret Harbour by-election, 57.19% to Labor's Georgia Tree 42.81% after preferences (15,851 to 11,864 votes: from the WAEC by-election results page, not yet re-accessed; unverified), on 78.98% turnout; the result was declared 9 Sep 2026 [S005]. He is One Nation's first member of the Legislative Assembly (secondary) [S006]. Confidence: Medium, matching Appendix B, while the vote counts remain unverified pending [S005]. KQ2.
 
 Table 3.1 Closest in-scope state districts, 2025, plus the 2026 by-election (WAEC two-candidate-preferred) [S004][S005]
 
@@ -35,7 +35,7 @@ Table 3.1 Closest in-scope state districts, 2025, plus the 2026 by-election (WAE
 | Fremantle | Fremantle (all but North Fremantle, which is in Cottesloe district), East Fremantle (part), Cockburn (part: North Coogee, parts of Hamilton Hill, Coogee, Spearwood) | 6 | Simone McGurk | ALP v IND | 50.85 | 424 | 84.71% |
 | Churchlands | Cambridge (part), Stirling (part: Osborne Park, Innaloo, Doubleview, Wembley Downs, Churchlands, Woodlands, Glendalough) | 2, 3 | Basil Zempilas (Opposition Leader) | LIB | 51.14 | 636 | 90.23% |
 | South Perth | South Perth (most) | 1 | Geoff Baker | ALP | 51.59 | 824 | 88.04% |
-| Nedlands | Subiaco, Nedlands (part), Perth (part: West Perth, Crawley), Cambridge (part: Floreat, Jolimont, West Leederville, Wembley) | 2, 1 | Jonathan Huston | LIB | 52.72 | 1,531 | 88.48% |
+| Nedlands | Subiaco, Nedlands (part), Perth (part: West Perth, Crawley), Cambridge (part: Floreat, Jolimont, West Leederville, Wembley) | 2, 1 | Jonathan Huston (d) | LIB | 52.72 | 1,531 | 88.48% |
 | Bateman | Melville (part) | 6 | Kim Giddens | ALP | 53.30 | 1,819 | 90.50% |
 | Kingsley | Joondalup (part), Stirling (Hamersley), Wanneroo (small part of Woodvale) | 3 | Jessica Stojkovski | ALP | 53.46 | 1,914 | 90.99% |
 | Forrestfield (added) | Kalamunda (part: Forrestfield, High Wycombe, Maida Vale, Gooseberry Hill, Wattle Grove), Mundaring (Helena Valley), Swan (Bushmead, part of Hazelmere) | 4 | Stephen Price | ALP | 54.10 | 2,228 | 86.54% |
@@ -44,7 +44,7 @@ Table 3.1 Closest in-scope state districts, 2025, plus the 2026 by-election (WAE
 
 **Forrestfield and Riverton replace Dawesville and Murray-Wellington, which overlap no in-scope LGA. After Kingsley, they are the next-closest metropolitan districts by 2CP (both Labor-held), and Riverton gives Sub-region 5 a seat on the list; both sit outside the 3.5-point band.**
 
-Notes: (a) LGA overlaps were checked by PERTH-07 against the 2023-distribution district boundaries (Landgate LGATE-069) intersected with LGA boundaries, by land area [S173, Landgate SLIP]; they are not elector-weighted. Carine district (LIB, 7.56% margin [S004]) is not in the table; it spans western Stirling and southern Joondalup (Duncraig, Marmion, Sorrento) per PERTH-07 CR-002. (b) **Dropped as out of scope:** Dawesville (ALP 51.28%; wholly in the City of Mandurah) and Murray-Wellington (LIB 51.67%; Murray, Waroona, Harvey). Neither overlaps an in-scope LGA, so both are context only [S004][S019]. (c) WAEC's margin table prints Fremantle as 0.84% even though its 2CP is 50.85% [S004]. Confidence: High for results and LGA overlaps. KQ2.
+Notes: (a) LGA overlaps were checked by PERTH-07 against the 2023-distribution district boundaries (Landgate LGATE-069) intersected with LGA boundaries, by land area [S173, Landgate SLIP]; they are not elector-weighted. Carine district (LIB, 7.56% margin [S004]) is not in the table; it spans western Stirling and southern Joondalup (Duncraig, Marmion, Sorrento) per PERTH-07 CR-002. (b) **Dropped as out of scope:** Dawesville (ALP 51.28%; wholly in the City of Mandurah) and Murray-Wellington (LIB 51.67%; Murray, Waroona, Harvey). Neither overlaps an in-scope LGA, so both are context only [S004][S019]. (c) WAEC's margin table prints Fremantle as 0.84% even though its 2CP is 50.85% [S004]. Confidence: High for results and LGA overlaps. KQ2. (d) Jonathan Huston has sat as an Independent since 25 June 2026 (see Section 6); the 2025 result is shown as elected.
 
 **Legislative Council (fact, as elected 8 Mar 2025).** 37 members: Labor 16, Liberal 10, Greens 4, Nationals 2, One Nation 2, Australian Christians 1, Legalise Cannabis 1, Animal Justice 1 [S004, p.169]. Changes since the election are not checked here. Confidence: High. KQ2, KQ5.
 
@@ -52,7 +52,7 @@ Notes: (a) LGA overlaps were checked by PERTH-07 against the 2023-distribution d
 
 **Federal (fact, AEC 2025 final).** In-scope close contests: Fremantle, ALP 50.69% v independent (1,400 votes); Bullwinkel, ALP 50.51% v LIB (1,066); Moore, ALP gain at 52.89%; Curtin, independent Kate Chaney at 53.27% v LIB [S008]. Canning (Andrew Hastie, LIB, 56.55% TPP) overlaps the study area only through the southern City of Rockingham suburbs of Secret Harbour, Golden Bay, Singleton and Karnup (Port Kennedy is in Brand); most of the division (Mandurah, Murray, Waroona and most of Serpentine-Jarrahdale) is outside scope [S008][S174]. Bullwinkel spans Sub-regions 4 and 5: nearly all of Kalamunda and Mundaring, part of Swan, the Armadale hills (Roleystone, Bedfordale, most of Kelmscott) and Gosnells' Martin and Orange Grove, plus the Avon Valley outside scope [S174][S019]. Curtin covers all six Western-suburbs councils and Subiaco; West Perth is in the Division of Perth [S174]. **Naming trap:** the federal Division of Canning does not cover the City of Canning (Sub-region 5). Confidence: High. KQ2.
 
-**Local government (fact).** Statewide participation in the 2025 ordinary elections was 29.6% (postal elections 29.7%) [S009]. Across the 29 in-scope councils, **11 of 102 elections (mayoral, ward and whole-of-council) were uncontested** in 2025, and 15 of the 149 positions filled were elected unopposed. Peppermint Grove's whole council was elected unopposed, and Nedlands held no ordinary election [S009, App. 9; p.7]. Turnout ran from 24.2% (Cambridge) to 39.8% (Fremantle) [S009, App. 2]. Taking each contested election's lowest-polling successful candidate, the per-council median first-preference vote ran from 415 (Cambridge) to 3,093 (Stirling); the lowest single winning vote was 233 (East Fremantle) [S009, App. 9]. Statewide, 54 of 221 elections were uncontested [S009]. This replaces Ed4's 39-LGA count of 16 of 120. The Local Government Amendment and Repeal Bill 2026, introduced 14 Oct 2026, would bring all-up four-year election cycles, wider next-in-line backfilling of vacancies and a voluntary amalgamation pathway [S010]; WALGA reports the all-up cycle would start from 2031 [S175, WALGA release 15 Oct 2026]. A bill tracker records the latest stage as 29 Oct 2026, still in Parliament [S011]. Plan on the 16 Oct 2027 ordinary elections. Confidence: High. KQ2, KQ3, KQ7, KQ9.
+**Local government (fact).** Statewide participation in the 2025 ordinary elections was 29.6% (postal elections 29.7%) [S009]. Across the 29 in-scope councils, **11 of 102 elections (mayoral, ward and whole-of-council) were uncontested** in 2025, and 15 of the 149 positions filled were elected unopposed. Peppermint Grove's whole council was elected unopposed, and Nedlands held no ordinary election [S009, App. 9; p.7]. Turnout ran from 24.2% (Cambridge) to 39.8% (Fremantle) [S009, App. 2]. Taking each contested election's lowest-polling successful candidate, the per-council median first-preference vote ran from 415 (Cambridge) to 3,093 (Stirling); the lowest single winning vote was 233 (East Fremantle) [S009, App. 9]. Statewide, 54 of 221 elections were uncontested [S009]. This replaces Ed4's 39-LGA count of 16 of 120. The Local Government Amendment and Repeal Bill 2026, introduced 14 Oct 2026, would bring all-up four-year election cycles, wider next-in-line backfilling of vacancies and a voluntary amalgamation pathway [S010]; WALGA reports the all-up cycle would start from 2031 [S175, WALGA release 15 Oct 2026]. It was introduced and read a first and second time in the Legislative Assembly on 14 Oct 2026; the second reading has not yet been agreed [S237]. Plan on the 16 Oct 2027 ordinary elections. Confidence: High. KQ2, KQ3, KQ7, KQ9.
 
 ### What this means for organisers
 Responsiveness is highest where the gap is smallest: Kalamunda (82 votes), Fremantle (424), Churchlands (636) and South Perth (824). The same evidence pack should go to the sitting member and to every party's likely challenger. Secret Harbour is likely to stay closely watched (assessment), although only its Rockingham suburbs are in this study. In councils, every vacancy in Peppermint Grove and at least one election in Subiaco (2), Canning (2), Cambridge, Mosman Park, Wanneroo, Mundaring, Armadale and Fremantle went uncontested in 2025, and Cambridge's winners needed the fewest votes [S009]. There, a few hundred organised electors, or simply one well-prepared candidate, can change the result in Oct 2027.
@@ -103,7 +103,7 @@ Volunteering is thinnest in the age group that would take over committees. Askin
 ## 3.5 Information environment
 **Ownership (fact, corrected).** At its AGM on **5 Nov 2026**, Southern Cross Media Group shareholders approved renaming it Seven Media Group Limited (97.56% of votes cast in favour per the ASX poll results). The ASX code changed from SXL to SMG from 10 Nov 2026 [S014][S015]. The 7 Nov draft's "6 Nov, 96.95%" quoted AdNews [S016], which reported the proxy-instruction figure; the poll result in the ASX release was 97.56% [S015]. The group owns The West Australian, The Sunday Times, PerthNow, The Nightly, Seven and 7plus [S014]. It completed the Seven West Media acquisition in January 2026 [S017]. Radio 6PR is owned by Tapt Media (Laundy Family Office) [S018]. SGH 23.2% (unverified, Ed4 only) [S021]. Confidence: High for ownership; Low for the SGH stake and editorial leans. KQ5, KQ8.
 
-Table 3.2 Information channels (as at 15 Nov 2026)
+Table 3.2 Information channels (as at 16 Nov 2026)
 
 | Outlet / channel | Owner | Documented lean / support | Status |
 |---|---|---|---|
@@ -149,12 +149,12 @@ Geography sets the issue: bushfire mitigation and brigades in the Hills, coastal
 - DPIRD recreational fishing pages; Recfishwest (non-partisan).
 - Coastal management consultations in Wanneroo, Cockburn and Rockingham.
 
-## 3.8 Time: civic calendar (as at 15 November 2026, AWST)
+## 3.8 Time: civic calendar (as at 16 November 2026, AWST)
 
 | When | Event | Status / why it matters |
 |---|---|---|
 | 10 Nov 2026 | WAEC: "One Nation WA" name change recorded | Done [S007] |
-| 14 Oct 2026 → | Local Government Amendment and Repeal Bill 2026 | In Parliament; latest recorded stage 29 Oct [S010][S011] |
+| 14 Oct 2026 → | Local Government Amendment and Repeal Bill 2026 | Introduced and read a first and second time in the LA 14 Oct 2026; second reading not yet agreed [S010][S237] |
 | Nov 2026 – Mar 2027 | Council annual electors' meetings | 2027 dates not yet re-checked for the 29 councils (open question) |
 | Dec 2026 – Mar 2027 | Bushfire season | Brigade call-outs and recruitment (Sub-region 4) |
 | Feb 2027 | AEC 2025–26 annual returns published | Funding baseline |

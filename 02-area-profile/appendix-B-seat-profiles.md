@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix B: Marginal seat profiles
-**Version 1.2-draft-PERTH-02-2026-11-15** · PERTH-02 Area Profile Analyst · as at Sunday 15 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-02-2026-11-15** · PERTH-02 Area Profile Analyst · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
 **Basis.** Seat list confirmed by the Editor on 15 Nov 2026: ten state districts and five federal divisions that overlap the 29 in-scope LGAs [S001].
 - **Dropped:** Dawesville and Murray-Wellington, because they have no in-scope LGA. **Forrestfield and Riverton replace them; they are simply the next-closest metropolitan seats by 2CP margin.**
@@ -25,7 +25,7 @@ Table B.0 Seat list
 | B.2 | Fremantle | State | 6 | ALP 50.85 v IND | 424 | In |
 | B.3 | Churchlands | State | 2, 3 | LIB 51.14 | 636 | In |
 | B.4 | South Perth | State | 1 | ALP 51.59 | 824 | In |
-| B.5 | Nedlands | State | 2, 1 | LIB 52.72 | 1,531 | In |
+| B.5 | Nedlands¹ | State | 2, 1 | LIB 52.72 | 1,531 | In |
 | B.6 | Bateman | State | 6 | ALP 53.30 | 1,819 | In |
 | B.7 | Kingsley | State | 3 | ALP 53.46 | 1,914 | In |
 | B.8 | Forrestfield | State | 4 | ALP 54.10 | 2,228 | In (replaces Dawesville) |
@@ -36,6 +36,8 @@ Table B.0 Seat list
 | B.13 | Moore | Federal | 3 | ALP 52.89 | 6,167 | In |
 | B.14 | Curtin | Federal | 2, 1, 3 | IND 53.27 | 6,888 | In |
 | B.15 | Canning | Federal | 6 | LIB 56.55 | 13,187 | Partly in (southern Rockingham only) |
+
+¹ Jonathan Huston has sat as an Independent since 25 June 2026 (see Section 6); the 2025 result is shown as elected.
 
 ---
 
@@ -89,7 +91,9 @@ A mix of renters and owner-occupiers; precinct planning is the hook. KQ1.
 ## B.5 Nedlands (state) · Sub-regions 2, 1
 | Member | 2CP | Gap | Swing | Prev. | Turnout |
 |---|---|---|---|---|---|
-| Jonathan Huston (LIB) | Huston 14,845 (52.72%) v Mary Monkhouse ALP 13,314 (47.28%) [S004] | 1,531 | 5.8 to LIB (ABC) | ALP 3.1 (ABC) | 88.48% [S004] |
+| Jonathan Huston (LIB)¹ | Huston 14,845 (52.72%) v Mary Monkhouse ALP 13,314 (47.28%) [S004] | 1,531 | 5.8 to LIB (ABC) | ALP 3.1 (ABC) | 88.48% [S004] |
+
+¹ Jonathan Huston has sat as an Independent since 25 June 2026 (see Section 6); the 2025 result is shown as elected.
 
 **Geography:** inner-west between Kings Park and Brockway Street, south of Cambridge Street: West Perth, Subiaco, Shenton Park, Nedlands, Crawley, Dalkeith, plus Town of Cambridge (part: parts of Floreat, Jolimont, West Leederville and Wembley) [S019][S173].
 **Leverage note:** brief the member and the Labor, Greens and independent challengers. KQ2.
