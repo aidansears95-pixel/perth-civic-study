@@ -67,13 +67,14 @@ Three lines of effort carry the option: fix directly; build the base and institu
 
 ## 1.3 Open items
 
-These items are flagged in the cleared sections and are not resolved in this assembly. They will be carried to Appendix I when PERTH-07 issues the open-questions register.
+Open, monitoring and resolved questions are listed in Appendix I, issued by PERTH-07 on 16 November 2026 (AWST). Source grades remain in the master source log (`sources/source-log.csv`).
 
-- Secret Harbour by-election vote counts are pending re-check against the WAEC results page (Section 3.1; Appendix B) [S005].
-- Climate 200 itemisation for Nathan Barton (Moore, in scope) remains unchecked; Susan Chapman's Forrest return is out of scope (Appendix F; OQ-007).
-- ACNC charity, P&C, shed and thin-board counts for the 29 councils and six sub-regions remain deferred (Sections 4 and 5).
-- ABC (or WAEC) previous margins and swings for Forrestfield and Riverton were not cached; those Appendix B cells show "—" [S019].
-- Appendix I, the open-questions register, is still with PERTH-07. Until it is issued, the master source log remains `sources/source-log.csv`. Provisional framework and boundary IDs P01-01 to P01-05 in Sections 2, F and H are awaiting master numbers.
+The High-impact open items in that register are:
+
+- **OQ-01.** Secret Harbour by-election vote counts are pending re-check against the WAEC results page (Section 3.1; Appendix B) [S005].
+- **OQ-13.** The G12 volunteering rate for ages 25–34 is still a 39-LGA Edition 4 figure, not a 29-council re-derivation (Section 5; Section 8.9) [S021].
+- **OQ-16.** ACNC charity, P&C, shed and thin-board counts for the 29 councils and six sub-regions remain deferred (Sections 4 and 5).
+- **OQ-28.** Section 7.12 statutory funding totals were not re-derived this pass; the rows are labelled as recorded on the October extracts (Section 7.12).
 
 ---
 

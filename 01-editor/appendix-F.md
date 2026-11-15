@@ -26,11 +26,11 @@ The Master Brief (Notes for Compilers, 24 October 2026) did not define Appendix 
 
 **Gap scores.** Section 5 scores 19 gaps on five criteria, each 1–5, summed to /25 (Depth, Breadth, Feasibility, Values fit, inverted Coverage). Scores are compiler assessments, not facts. Ties are ordered by Depth, then confidence, then Values fit. Values fit uses the Edition 4 definition: self-reliance, local control, family, safety. G11 is the only score changed in the 15–16 November pass (Coverage 4→3 after the 39-LGA board counts were withdrawn).
 
-**Maps.** Figure 2.1 is drawn from ABS ASGS Edition 3 Local Government Areas 2024 boundaries in MGA2020 Zone 50, generalised to about 60 m, with scale bars, a north arrow, and hatching so regions can be read without colour [P01-05]. Serpentine-Jarrahdale and Peel appear only as unlabelled context. The base map and the Classic Formal style module are in `08-visuals/`.
+**Maps.** Figure 2.1 is drawn from ABS ASGS Edition 3 Local Government Areas 2024 boundaries in MGA2020 Zone 50, generalised to about 60 m, with scale bars, a north arrow, and hatching so regions can be read without colour [S242]. Serpentine-Jarrahdale and Peel appear only as unlabelled context. The base map and the Classic Formal style module are in `08-visuals/`.
 
 **Source numbering.** One master sequence (S001, S002, …) is used for the whole study. Only PERTH-07 assigns master IDs and edits `sources/source-log.csv`. Authors use provisional IDs (P01-nn, and earlier P04-nn / CR002-nn now numbered S185–S218) and flag them in the HANDOFF. Edition 4's numeric footnotes are not reused as S-IDs. Inherited Edition 4 items that were not re-verified are cited to [S021] and marked "Unverified (Ed4 only)".
 
-**Standing Climate 200 gap (from Edition 4 Appendix F).** Susan Chapman (Forrest, independent; gifts $730,403) and Nathan Barton (Moore, independent; gifts $169,348) were identified in the 2025 federal candidate returns; their Climate 200 itemisation was not checked. Forrest is outside Greater Perth; Moore is inside. This remains an open item (OQ-007) and was not re-opened in the cleared sections.
+**Standing Climate 200 gap (from Edition 4 Appendix F).** Susan Chapman (Forrest, independent; gifts $730,403) and Nathan Barton (Moore, independent; gifts $169,348) were identified in the 2025 federal candidate returns; their Climate 200 itemisation was not checked. Forrest is outside Greater Perth; Moore is inside. This remains an open item (Appendix I, OQ-29; formerly OQ-007) and was not re-opened in the cleared sections.
 
 **Working files.** Section 3 LGA table: `02-area-profile/data/section3-lga-subregion-table.csv`. Section 4 query and counts: `02-area-profile/data/section4-osm-venues-by-lga.csv`, `overpass-query.ql`, `overpass-counts-raw.txt`. Sub-region lookup and boundaries: `08-visuals/data/`. AEC CSVs: `/workspace/area-study/v1.2/right-evidence/aec/` (downloaded 7 November 2026). Earlier edition scripts remain in `/workspace/area-study/` for re-running, but v1.2 figures must be re-derived on the 29-council geography.
 
@@ -40,10 +40,10 @@ The Master Brief (Notes for Compilers, 24 October 2026) did not define Appendix 
 - **From:** PERTH-01 Editor-in-Chief
 - **To:** PERTH-07 Fact-Checker
 - **Version:** Version 1.2-draft-PERTH-01-2026-11-16
-- **Status:** ready for fact-check
-- **Delivered:** `01-editor/appendix-F.md`
+- **Status:** updated after S238–S242 assignment and Appendix I issue; accompanying reassembly
+- **Delivered:** `01-editor/appendix-F.md` (Figure 2.1 boundary cite locked to [S242])
 - **Key Questions covered:** supporting notes for KQ1, KQ2, KQ3, KQ5, KQ8 (no new findings)
-- **Sources used:** S001, S002, S003, S004, S005, S008, S009, S019, S021, S073, S167, S168, S173, S230; provisional **P01-05** (ABS LGA 2024 boundaries, see Section 2 HANDOFF). Definitional cross-references to Appendix E (E-D1, E-D2) are not new sources.
+- **Sources used:** S001, S002, S003, S004, S005, S008, S009, S019, S021, S073, S167, S168, S173, S230, S242. **S242** is the ABS LGA 2024 boundary file (was P01-05; assigned `0ca1431`). Definitional cross-references to Appendix E (E-D1, E-D2) are not new sources.
 - **Confidence:** High where the note restates a cleared statutory figure; Medium for derived geography and OSM comparisons; Low where a limit or withdrawn Edition 4 count is recorded.
-- **Open questions:** (1) Definition source: this appendix follows Edition 4 Appendix F, because the Master Brief did not assign "Data notes" to the letter F — please confirm. (2) Climate 200 itemisation for Nathan Barton (Moore, in scope) remains unchecked. (3) ACNC 29-council counts remain deferred. (4) Secret Harbour vote-count verification and Forrestfield/Riverton ABC guides remain open in Appendix B. (5) Confirm P01-05.
+- **Open questions:** (1) Closed: Appendix I confirms the letter F for Data notes (OQ-79). (2) Climate 200 itemisation for Nathan Barton (Moore, in scope) remains open as Appendix I, OQ-29. (3) ACNC 29-council counts remain deferred (OQ-16). (4) Secret Harbour vote-count verification remains OQ-01; Forrestfield/Riverton ABC guides remain OQ-05. (5) Closed: [S242] assigned (`0ca1431`); the Figure 2.1 caption now uses that ID (addresses OQ-60).
 - **Legitimate-use test:** passed. Public sources and public definitions only; individual donors unnamed; no action targets left-side groups.

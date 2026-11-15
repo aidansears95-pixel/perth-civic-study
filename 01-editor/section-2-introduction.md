@@ -46,11 +46,11 @@ The study uses a short set of public professional frameworks, stated here in pla
 
 | Framework | Plain-language meaning | Where used |
 |---|---|---|
-| PMESII-PT | An area checklist: Political, Military (here: defence and emergency services), Economic, Social, Information, Infrastructure, Physical environment, Time [P01-01] | Section 3 |
-| ASCOPE | Civil considerations: Areas, Structures, Capabilities, Organisations, People, Events — where a community meets and who serves it [P01-02] | 3.9 and Section 4 |
+| PMESII-PT | An area checklist: Political, Military (here: defence and emergency services), Economic, Social, Information, Infrastructure, Physical environment, Time [S238] | Section 3 |
+| ASCOPE | Civil considerations: Areas, Structures, Capabilities, Organisations, People, Events — where a community meets and who serves it [S239] | 3.9 and Section 4 |
 | Gap analysis | Unmet needs and unfilled roles ("crowns in the gutter"), each with evidence, competing explanations, and a score out of 25 | Section 5 |
-| Civil network mapping | Who links to whom, drawn as diagrams and matrices with a simple link count [P01-02] | Sections 6–7 |
-| Structured analytic techniques | Indicators, key-assumptions checks and a pre-mortem to test the plan [P01-03][P01-04] | 8.9 and Appendix H |
+| Civil network mapping | Who links to whom, drawn as diagrams and matrices with a simple link count [S239] | Sections 6–7 |
+| Structured analytic techniques | Indicators, key-assumptions checks and a pre-mortem to test the plan [S240][S241] | 8.9 and Appendix H |
 
 **Rationale (assessment).** PMESII-PT stops the area profile from collapsing into election results alone. ASCOPE and the venue overlay (Section 4) show where organisers can actually meet people. Gap analysis ranks what is felt deeply and widely but poorly served. Network mapping, used analytically on the right and descriptively on the left, shows stakeholders and lawful overlap, not a chain of command. Structured techniques are reserved for testing the engagement plan, so recommendations are challenged before they are locked. Confidence: Medium.
 
@@ -88,7 +88,7 @@ Do not reassign councils to match the zones, or to match Edition 4's inner-city 
 
 **Close-seat scope note (fact).** Dawesville and Murray-Wellington were among Edition 4's closest state districts, but neither overlaps an in-scope LGA (Dawesville is wholly in the City of Mandurah; Murray-Wellington covers Murray, Waroona and Harvey) [S004][S019]. They are dropped from Table 3.1 and from Appendix B. In their place the area profile and Appendix B include Forrestfield (ALP 54.10% 2CP) and Riverton (ALP 54.23% 2CP), the next-closest metropolitan districts by 2CP; both sit outside the 3.5-point band used for the closest seats [S004]. Riverton is the South-eastern sub-region's only profiled state district. Secret Harbour, the federal Division of Canning, and Bullwinkel remain only for their in-scope parts. Confidence: High. KQ2.
 
-**Figure 2.1.** The six approved sub-regions of Greater Perth (29 LGAs, each whole in one sub-region), with an inner-and-western detail panel. Drawn in MGA2020 Zone 50 from ABS ASGS Edition 3 Local Government Areas 2024 boundaries, generalised to about 60 m, with scale bars, a north arrow, and hatching so the map can be read without colour. Serpentine-Jarrahdale and Peel appear only as unlabelled out-of-scope context. Source: [P01-05]; sub-regions as approved 15 November 2026; base map by PERTH-08.
+**Figure 2.1.** The six approved sub-regions of Greater Perth (29 LGAs, each whole in one sub-region), with an inner-and-western detail panel. Drawn in MGA2020 Zone 50 from ABS ASGS Edition 3 Local Government Areas 2024 boundaries, generalised to about 60 m, with scale bars, a north arrow, and hatching so the map can be read without colour. Serpentine-Jarrahdale and Peel appear only as unlabelled out-of-scope context. Source: [S242]; sub-regions as approved 15 November 2026; base map by PERTH-08.
 
 One-page cards for each sub-region are in 3.10. Seat profiles are in Appendix B.
 
@@ -139,7 +139,7 @@ Competing explanations are not collapsed into one story. In the gap analysis (Se
 | Data-handling notes | Appendix F |
 | Visual style | Appendix G |
 | How this edition was compiled | Appendix H |
-| Source grades and open questions | Master source log (`sources/source-log.csv`); Appendix I (open-questions register, PERTH-07, placeholder at assembly) |
+| Source grades and open questions | Master source log (`sources/source-log.csv`); Appendix I (open-questions register) |
 
 ---
 
@@ -147,10 +147,10 @@ Competing explanations are not collapsed into one story. In the gap analysis (Se
 - **From:** PERTH-01 Editor-in-Chief
 - **To:** PERTH-07 Fact-Checker
 - **Version:** Version 1.2-draft-PERTH-01-2026-11-16
-- **Status:** ready for fact-check
-- **Delivered:** `01-editor/section-2-introduction.md` (Section 2 only; Section 1 and Appendix A are still reserved for last)
+- **Status:** updated after S238–S242 assignment and Appendix I issue; accompanying reassembly
+- **Delivered:** `01-editor/section-2-introduction.md` (S238–S242 cites; Appendix I cross-reference locked; Figure 2.1 caption cites [S242])
 - **Key Questions covered:** KQ1–KQ9 (framed); 2.3 also KQ1, KQ2, KQ8, KQ9
-- **Sources used:** S001, S002, S003, S004, S009, S019, S021, S167. Provisional, flagged for numbering: **P01-01** US Army ATP 2-01.3 (PMESII-PT / civil considerations), **P01-02** US Army ATP 3-57.30 (civil network development and engagement), **P01-03** CIA, *A Tradecraft Primer: Structured Analytic Techniques* (2009), **P01-04** Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis*, 3rd ed., CQ Press, 2020, **P01-05** ABS, ASGS Edition 3 Local Government Areas 2024 digital boundaries (used for Figure 2.1; PERTH-08 cited geo.abs.gov.au, accessed 15 Nov 2026). S001's URL is blank in the master log; the public Directory 2026 file is at https://walga.asn.au/getmedia/85eb5241-c2ae-4e79-a305-089ecb89e5d7/The-Western-Australian-Local-Government-Directory.pdf (Metropolitan Zones, p. 6). Please fill the URL; this draft does not edit the log.
+- **Sources used:** S001, S002, S003, S004, S009, S019, S021, S167, S238, S239, S240, S241, S242. Master IDs assigned by PERTH-07 (`0ca1431`): **S238** US Army ATP 2-01.3 (PMESII-PT / civil considerations; was P01-01), **S239** US Army ATP 3-57.30 (civil network development and engagement; was P01-02), **S240** CIA, *A Tradecraft Primer: Structured Analytic Techniques* (2009; was P01-03), **S241** Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis*, 3rd ed., CQ Press, 2020 (was P01-04), **S242** ABS, ASGS Edition 3 Local Government Areas 2024 digital boundaries (Figure 2.1; was P01-05). The S001 URL is filled in the master log (`4b38862`). The Editor does not edit the log.
 - **Confidence:** High for scope, the 29-LGA list, WALGA zone memberships, ERP in Table 2.1, and the Forrestfield/Riverton scope note (cleared Sections 3 and 4 / Appendix B). Medium for the framework rationale (manuals not re-read this edition).
-- **Open questions:** (1) Confirm P01-01–P01-05 and the S001 URL. (2) Confirm that inserting Key Questions as the lead of 2.1, and therefore numbering frameworks as 2.2 rather than leaving purpose as the whole of 2.1, is acceptable. (3) Figure 2.1 is the PERTH-08 base map; a final caption should be locked once P01-05 has a master ID. (4) Section 2.5 now points Appendix I to the open-questions register and the source grades to `sources/source-log.csv`, matching the assembled running order; please confirm.
+- **Open questions:** (1) Closed: S238–S242 assigned (`0ca1431`); S001 URL filled (`4b38862`); Appendix I, OQ-64. (2) Closed: Appendix I confirms the 2.1 / 2.2 numbering and the F / H / I lettering (OQ-79). (3) Figure 2.1 caption now cites [S242] (addresses OQ-60; the register may still show that item Open until PERTH-07 updates it). (4) Closed: Appendix I is issued (`822ee26`); Section 2.5 points source grades to `sources/source-log.csv` and open questions to Appendix I.
 - **Legitimate-use test:** passed. Public sources only; public roles only; Section 7 described as descriptive only; no action targets left-side groups.
