@@ -2,8 +2,6 @@
 ## Appendix J: Action plan and RACI tracker (DRAFT)
 **Version 1.2-draft-PERTH-06-2026-11-16** · PERTH-06 Engagement Planner · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
-**Title assumption.** Neither the approved kick-off brief nor `06-engagement/README.md` defines Appendix J. Section 2's reader guide (PERTH-01 draft) points readers to "Section 8; Appendix J when issued" for the organising plan, measures and red team. PERTH-06 has therefore drafted Appendix J as the **action plan and RACI tracker**. PERTH-01 to confirm the title and placement.
-
 **Conventions.** As for Section 8.1. Main tag: KQ9 (also KQ4, KQ7). IDs are from Section 8.9 (SH-nn), Section 8.4 (action IDs) and Section 8.5 (measures P1–P11, E1–E10). Roles are generic (Section 8.4.1): CTC core team convenor; PL patch lead; REL research and evidence lead; COT compliance officer and treasurer; SAF safety lead; COM communications lead; VOL volunteer coordinator; DS data steward. Status column is for the team to update.
 
 ---
@@ -14,7 +12,7 @@
 |---|---|---|---|---|---|---|
 | 16–30 Nov 2026 | Form core team; assign roles; read Sections 5.8 and 8.10 | CTC | CTC | Role list with deputies | P11 | Not started |
 | 16 Nov – 15 Dec 2026 | X.2: adopt privacy, safety, authorisation and independence rules (§8.10) | CTC | COT, DS, SAF | Adopted rules, minuted | P11, E10 | Not started |
-| 16 Nov – 4 Dec 2026 | SH-06 / X.1: draft one-page LG reform bill briefing from the Parliament bill page [S010][S011][S175] | CTC | REL | Briefing, sourced | P6 | Not started |
+| 16 Nov – 4 Dec 2026 | SH-06 / X.1: draft one-page LG reform bill briefing from the official Parliament of WA bill page [S237] (with [S010][S175]); re-check the page before sending | CTC | REL | Briefing, sourced | P6 | Not started |
 | by 18 Dec 2026 | SH-06: letters to every relevant MLA and MLC of every party and Independents; invite to a residents' briefing | CTC | REL, COM | Letters sent; log of replies | P6, E7 | Not started |
 | by 15 Dec 2026 | SH-02 / 4.1, 5.5, 6.1: each core member contacts a brigade, SES unit, RSL sub-branch, shed or club to offer service | PL | core members | One offer per member | P1 | Not started |
 | by 11 Dec 2026 | SH-05 / 1.1, 5.3: request council community-safety plans (Inner Perth / CBD; South-eastern) | PL | PL, SAF | Plans obtained | P5 | Not started |
@@ -39,7 +37,7 @@
 | Feb 2027 | SH-01: first "bring a mate" session; record returners | PL | VOL | Session held | P2, E4 |
 | Feb 2027 | SH-09 / 4.3: bushfire mitigation evidence note to shires and members of every party | CTC | REL | Evidence note | P5, E3 |
 | Feb 2027 | SH-18 / 6.6: coastal club members helped to follow the demersal inquiry | PL | PL | Briefing to club members | P5 |
-| Feb 2027 | AEC FY2025–26 annual returns published (by 1 Feb 2027) — context only | REL | REL | — | — |
+| Feb 2027 | AEC FY2025–26 annual returns published (by 1 Feb 2027) [S233] — context only | REL | REL | — | — |
 | Mar 2027 | SH-04: first association incorporated; bank account with two signatories | CTC | COT | Certificate; account | P3 |
 | Mar 2027 | SH-03: first "How to stand" session (Western suburbs) | PL | PL, REL | Session held | P7 |
 | Mar 2027 | SH-07: first renters-and-residents meeting in a growth corridor | PL | PL | Meeting held; submission drafted | P5 |
