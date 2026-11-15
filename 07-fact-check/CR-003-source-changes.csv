@@ -1,0 +1,28 @@
+S-ID,field,current,proposed,reason
+S009,used_in,"3.1; 3.10 (contest counts via S020 tabulation)","3.1; 3.10; 7.1; 7.2; 7.9; 7.11 (2025 LG first-preference results for named WA Socialists-aligned candidates, App. 9)",CR-003 verified ward percentages against Appendix 9 on 15 Nov 2026
+S009,date_accessed,2026-10-23,2026-11-15,Re-downloaded and parsed for CR-003 (and earlier for CR-001)
+S009,credibility,2,1,Primary official results; first-preference counts reproduced from Appendix 9
+S022,date_accessed,2026-10-23,2026-11-15,Re-fetched 15 Nov 2026; LC seats and 10.94% / 170052 / AJP 18803 (1.21%) confirmed
+S022,reliability/credibility,B2,B1,ABC official election guide; figures match the declared result. Prefer this over S024 for LC facts
+S024,used_in,7.1;7.2;7.9;7.14,finding aid only; do not cite as primary for LC seats or AJP,Wikipedia C2; official figures hold on S022
+S025,date_accessed,2026-10-23,2026-11-15,Re-fetched; Senate Greens 12.84% (208327); AJP 1.11%; SA 3974 (0.25%) confirmed
+S026,date_accessed,2026-11-15,2026-11-15 (reconfirmed),Register re-fetched 15 Nov: Greens secretary Brady Rickert-O'Shea; AJP Amanda McGovern; SA WA Samuel Wainwright; WA Socialists absent
+S007,used_in,3.1; 3.8,"3.1; 3.8; 7.2; 7.14 (SA WA registered 7 Jul 2026; no advertised applications)",Reconfirmed 15 Nov on applications-and-notices page
+S048,note,,RE-CHECK before publication; HTTP 403 on 15 Nov 2026,Key 7.9 source for Mick Buchan and Brad Upton; do not treat as current
+S051,used_in,7.1;7.2;7.9;7.11,7.1;7.2;7.9 (party label and 10-in-8 CLAIM only; percentages now S009),Percentages verified on S009; keep C3 for the article and for the unreproduced 10-in-8 total
+S051,date_accessed,2026-10-23,2026-11-15,Article re-read 15 Nov 2026
+S066,date_accessed,2026-10-23,2026-11-15,Re-fetched; House Greens 11.97% (191389); SA statewide 970 (0.06%) confirmed
+S067,note,,Do not use as primary cite for Secret Harbour Greens %; replace with WAEC (S005 or CR-004 confirm),Wikipedia C2; draft already notes GL 7.64% discrepancy
+S072,date_accessed,2026-10-23,2026-11-15,Re-fetched; Pettitt Parliamentary Leader and four MLCs confirmed
+S073,note,,RE-CHECK before publication (key 7.12 statutory funding; October access),Official A1 but totals not re-derived in CR-003
+S074,note,,RE-CHECK the Fremantle 0.95% figure (F16),Statewide House SA 970 confirmed; division percentage not re-opened
+S083,note,,RE-CHECK; Vashti Fox as Secretary not on current About page,Key 7.9 office; mark unverified until a current official page is found
+S087,note,,RE-CHECK before publication (key 7.12 WAEC annual returns; October access),Official A1 but totals not re-derived in CR-003
+S114,reliability/credibility,B2,B2 (confirm C for any crowd figure taken only from S115),ABC mainstream count is the preferred Land Forces figure; GL S115 stays C3 CLAIM
+S115,reliability/credibility,C3,C3 (crowd size: grade C),Movement-media crowd; already labelled CLAIM
+S031,reliability/credibility,C3,C3 (crowd size: grade C),11 Oct ~1500 has no mainstream count (OQ-3)
+S152,note,,Dated 11 Aug 2025 (before close of nominations). Do not treat as evidence that Nick Brown stood in Balga,CR-003 F01; WAEC ballot does not include him
+S153,note,,Stale for a current FOPWA office (AAP Jun 2024 chairperson),Conflict with S051 (secretary Oct 2025); mark current role unverified
+S154,url/title,Business News 'Whittle to lead WAM',Replace with UnionsWA 'Our team' page (https://www.unionswa.com.au/about-us/our-team/) as the source for Rikki Hendon Secretary,S154 does not support the 7.9 claim; role confirmed on the team page 15 Nov 2026
+S157,reliability/credibility,C3,C3 (editorial assessment; not a fact source),7.11 reach index must be labelled Assessment; Medium confidence
+S022-S025;S027;S048;S051;S066-S068;S072-S074;S083;S087;S114;S134;S139;S142;S152-S155;S158,date_accessed (where still 2026-10-*),RE-CHECK flag for key-fact October carries,Carried-over IDs that support seats; funding; office-bearers; or headline crowd/result claims. Event-listing-only Green Left C2 rows are lower priority
