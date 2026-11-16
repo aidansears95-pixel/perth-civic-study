@@ -48,3 +48,13 @@ The assembled document goes in `final/`. Only PERTH-01 writes there.
 2. 02, 04, 05 and 08 work in parallel.
 3. Then 03, 09, 06 and 07.
 4. 01 assembles the document and writes Section 1 last.
+
+## How we work on GitHub
+1. **Fix at the source.** Each bot changes only its own folder. PERTH-01 rebuilds `final/` from those folders, so an edit made directly in `final/` is lost at the next reassembly.
+2. **One branch per round, per bot.** Name it after the bot and round, for example `perth-05/fix-round-1`. Do not push to `main`.
+3. **Open a pull request** into `main`, using the template. Link the issue it fixes ("Fixes #12").
+4. **Study checks run automatically** on every pull request (`tools/check_study.py`). They block the merge if a citation is missing from the source log, or if Section 7 or Appendices C.2 and D.2 contain link counts, watch-list indicators, street addresses or recommendation language. Sources without a web address and text marked "unverified" are shown as warnings.
+5. **PERTH-07 reviews**, then the coordinator approves and merges in the GitHub app.
+6. **Releases.** When a version is locked, push a tag such as `v1.2`. The Release PDF workflow builds a reading PDF of the newest `final/perth-civic-study-*.md` and attaches it to the release. To get a PDF without a release, run the workflow from the Actions tab.
+
+Run the checks yourself with `python3 tools/check_study.py --all --report`.
