@@ -32,3 +32,17 @@ def caption(fig, label, text, source, y=0.012):
     """Caption and source under the visual (9 pt, caption grey)."""
     fig.text(0.04, y + 0.03, f"{label}  {text}", fontsize=9, style="italic", color=CAPTION, wrap=True)
     fig.text(0.04, y, f"Source: {source}", fontsize=9, color=CAPTION, wrap=True)
+
+SUBREGIONS = {  # names exactly as in 01-editor/kickoff-brief.md (approved 15 Nov 2026)
+    1: "Inner Perth / CBD", 2: "Western suburbs", 3: "Northern suburbs",
+    4: "Eastern suburbs and Hills", 5: "South-eastern suburbs", 6: "Fremantle and southern coast"}
+# Same fills and hatches as Figure 2.1, so sub-region charts read against the base map.
+SUB_STYLE = {1: (PRIORITY, 0.55, ""), 2: ("#E8DDD0", 1, "...."), 3: (STRENGTH, 0.45, "//"),
+             4: ("#EFE9DF", 1, "xx"), 5: (MEDIUM, 0.55, "||"), 6: ("#FFFFFF", 1, "--")}
+SYM = dict(fontfamily="DejaVu Sans")  # use for ▲ ● ◐ ◆ text (Liberation renders them wrongly)
+
+def save_all(fig, stem):
+    """Save png + svg + greyscale png check."""
+    from PIL import Image, ImageOps
+    fig.savefig(f"{stem}.png"); fig.savefig(f"{stem}.svg")
+    ImageOps.grayscale(Image.open(f"{stem}.png")).save(f"{stem}-greyscale.png")

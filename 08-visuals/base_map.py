@@ -28,6 +28,9 @@ ctx = d[d.name.isin(["Serpentine-Jarrahdale","Mandurah","Murray","Chittering","G
 s[["lga_code_2024","name","sub"]].assign(sub_name=lambda x: x["sub"].map(lambda k: SUB[k][0])).to_csv("data/lga_subregion_lookup.csv", index=False)
 s.dissolve("sub", method="coverage" if False else "unary", grid_size=1).to_file("data/subregions_6.geojson", driver="GeoJSON")
 
+OFF = {"Peppermint Grove": (1800, 0)}  # detail-panel label nudges (metres)
+CIRC_FULL = {3: (0, 13000), 4: (9000, 10000), 6: (0, -9000)}  # full-panel number circles moved clear of LGA labels
+
 def draw(ax, bounds, km, label_lgas):
     ctx.plot(ax=ax, fc="#ECEAE4", ec="white", lw=0.4)
     for k, gg in s.groupby("sub"):
@@ -39,12 +42,14 @@ def draw(ax, bounds, km, label_lgas):
         p = r.geometry.representative_point()
         if not (bounds[0] < p.x < bounds[2] and bounds[1] < p.y < bounds[3]): continue
         if label_lgas(r):
-            ax.text(p.x, p.y, r["name"], fontsize=6.3, ha="center", va="center", color=TEXT,
+            dx, dy = OFF.get(r["name"], (0, 0)) if km < 20 else (0, 0)
+            ax.text(p.x + dx, p.y + dy, r["name"], fontsize=6.3, ha="center", va="center", color=TEXT,
                     bbox=dict(boxstyle="round,pad=0.15", fc=BG, ec="none", alpha=0.85))
     for k, gg in s.dissolve("sub", grid_size=1).iterrows():
         p = gg.geometry.representative_point()
         if bounds[0] < p.x < bounds[2] and bounds[1] < p.y < bounds[3]:
-            ax.text(p.x, p.y + (0 if km < 20 else 2500), str(k), fontsize=13, fontweight="bold", ha="center", va="center",
+            ox, oy = CIRC_FULL.get(k, (0, 2500)) if km >= 20 else (0, 0)
+            ax.text(p.x + ox, p.y + oy, str(k), fontsize=13, fontweight="bold", ha="center", va="center",
                     color=BG, bbox=dict(boxstyle="circle,pad=0.25", fc=TEXT, ec=BG, lw=1))
     x0, x1 = ax.get_xlim(); y0, y1 = ax.get_ylim(); bx, by = x0 + (x1-x0)*0.05, y0 + (y1-y0)*0.04
     seg = km * 500
@@ -58,19 +63,22 @@ def draw(ax, bounds, km, label_lgas):
 fig, (a, b) = plt.subplots(1, 2, figsize=(11, 8.2), gridspec_kw=dict(width_ratios=[1, 1.15]))
 tb = s.total_bounds; pad = 4000
 full = (tb[0]-pad, tb[1]-pad, tb[2]+pad, tb[3]+pad)
-draw(a, full, 20, lambda r: r["sub"] in (3, 4, 5) or r["name"] in ("Cockburn","Kwinana","Rockingham"))
+# Full panel: label only the larger outer LGAs (>= 60 km2); small inner, western and adjoining LGAs
+# are labelled in the detail panel instead, so nothing crowds or clips (e.g. Bassendean).
+draw(a, full, 20, lambda r: r.geometry.area >= 60e6)
 a.set_title("All six sub-regions (29 LGAs)", loc="left")
-ib = s[s["sub"].isin([1, 2])].total_bounds; ip = 2500
+DETAIL = ["Bayswater","Bassendean","Belmont","Melville","Fremantle","East Fremantle"]  # small LGAs adjoining 1 and 2
+ib = s[s["sub"].isin([1, 2]) | s.name.isin(DETAIL)].total_bounds; ip = 1500
 inset = (ib[0]-ip, ib[1]-ip, ib[2]+ip, ib[3]+ip)
 draw(b, inset, 4, lambda r: True)
-b.set_title("Inner and western detail (dashed box at left)", loc="left")
+b.set_title("Inner, western and adjoining LGAs (dashed box at left)", loc="left")
 a.add_patch(Rectangle((inset[0], inset[1]), inset[2]-inset[0], inset[3]-inset[1], fill=False, ec=TEXT, lw=1, ls="--"))
 hand = [Patch(fc=STY[k][0], alpha=STY[k][1], hatch=STY[k][2], ec=TEXT, label=f"{k}  {n} ({len(l)})") for k, (n, l) in SUB.items()]
 hand.append(Patch(fc="#ECEAE4", ec="white", label="Out of scope (context only, incl. Serpentine-Jarrahdale and Peel)"))
 fig.legend(handles=hand, loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 0.075))
 plt.tight_layout(rect=(0, 0.15, 1, 1))
-caption(fig, "Figure 2.1.", "The six approved sub-regions of Greater Perth (29 LGAs, each whole in one sub-region). MGA2020 Zone 50; boundaries generalised to about 60 m.",
-        "ABS, ASGS Edition 3 Local Government Areas 2024 (geo.abs.gov.au), accessed 15 Nov 2026 [S-new, flagged for PERTH-07]; sub-regions per approved kick-off brief, 15 Nov 2026.")
+caption(fig, "Figure 2.1.", "The six approved sub-regions of Greater Perth (29 LGAs, each whole in one sub-region). Small inner, western and adjoining LGAs are labelled in the detail panel. MGA2020 Zone 50; generalised to about 60 m.",
+        "ABS, ASGS Edition 3 Local Government Areas 2024 [S242]; sub-regions as approved 15 Nov 2026; base map by PERTH-08.")
 fig.savefig("fig-2-1-subregions-base.png"); fig.savefig("fig-2-1-subregions-base.svg")
 ImageOps.grayscale(Image.open("fig-2-1-subregions-base.png")).save("fig-2-1-subregions-base-greyscale.png")
 print(s.groupby("sub").name.apply(list))
