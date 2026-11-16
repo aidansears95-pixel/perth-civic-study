@@ -26,7 +26,7 @@ The 29 councils had 2,284,706 residents at 30 June 2025, up 2.3% in a year [S002
 
 ## How this edition was assembled
 
-Version 1.2 is a new study on a tighter geography, not a reprint of Edition 4 (25 October 2026). Wave 1 and the later evidence and planning sections were drafted by PERTH-02 to PERTH-09, fact-checked by PERTH-07, and first assembled by PERTH-01 on 16 November 2026 (AWST) after the last evidence clearance (CR-007 re-check, 8925629). This file is the reassembly after Appendix I was issued (`822ee26`), S238–S242 were assigned (`0ca1431`), and consistency fixes to Sections 3, 5 and 6 were cleared (`6b18e1f`).
+Version 1.2 is a new study on a tighter geography, not a reprint of Edition 4 (25 October 2026). Wave 1 and the later evidence and planning sections were drafted by PERTH-02 to PERTH-09, fact-checked by PERTH-07, and first assembled by PERTH-01 on 16 November 2026 (AWST) after the last evidence clearance (CR-007 re-check, 8925629). This file is the last reassembly of that draft: CR-008 and later author fixes are included; Appendix E has been issued; Appendix I stands at 56 Open, 4 Monitoring and 19 Resolved; and Figures 2.1, 3.1, 5.1, 6.2, 8.1, B.0 and G.1 are in `final/figures/`.
 
 Compiler notes, HANDOFF blocks, and internal "figures changed" or open-question lists addressed to the Fact-Checker have been omitted from the body; the open-questions register is Appendix I, as issued by PERTH-07. Remaining compiler notes are in `final/assembly-notes.md`. Left-side and right-side indicators and contact points have been merged into Appendices C and D. Headings, citation format and the approved reader wording have been harmonised where that could be done without adding facts. Inconsistencies that could not be resolved are recorded in `final/assembly-notes.md`.
 
@@ -143,9 +143,13 @@ Standing Edition 4 errata (not to be reintroduced) remain as listed in Appendix 
 - B.15 Canning (federal) · Sub-region 6 · partly in scope
 - Appendix C: Indicators to watch
 - Appendix D: Organisations' published contact points
-- Appendix E: Methods
-- E-D1. "Individuals, aggregated" (Section 6.10)
-- E-D2. Naming corporate donors (Section 6.10)
+- Appendix E: Methods, Grading and Verification
+- E.1 Purpose and scope
+- E.2 Source grading
+- E.3 Verification workflow
+- E.4 Study standards checked
+- E.5 Definitions and decisions
+- E.6 Limitations and open questions
 - Appendix F: Data notes
 - Appendix G: Visual style reference
 - Appendix H: Compiler methodology and notes
@@ -333,7 +337,7 @@ Do not reassign councils to match the zones, or to match Edition 4's inner-city 
 
 **Close-seat scope note (fact).** Dawesville and Murray-Wellington were among Edition 4's closest state districts, but neither overlaps an in-scope LGA (Dawesville is wholly in the City of Mandurah; Murray-Wellington covers Murray, Waroona and Harvey) [S004][S019]. They are dropped from Table 3.1 and from Appendix B. In their place the area profile and Appendix B include Forrestfield (ALP 54.10% 2CP) and Riverton (ALP 54.23% 2CP), the next-closest metropolitan districts by 2CP; both sit outside the 3.5-point band used for the closest seats [S004]. Riverton is the South-eastern sub-region's only profiled state district. Secret Harbour, the federal Division of Canning, and Bullwinkel remain only for their in-scope parts. Confidence: High. KQ2.
 
-**Figure 2.1.** The six approved sub-regions of Greater Perth (29 LGAs, each whole in one sub-region), with an inner-and-western detail panel. Drawn in MGA2020 Zone 50 from ABS ASGS Edition 3 Local Government Areas 2024 boundaries, generalised to about 60 m, with scale bars, a north arrow, and hatching so the map can be read without colour. Serpentine-Jarrahdale and Peel appear only as unlabelled out-of-scope context. Source: [S242]; sub-regions as approved 15 November 2026; base map by PERTH-08.
+**Figure 2.1.** The six approved sub-regions of Greater Perth (29 LGAs, each whole in one sub-region), with an inner-and-western detail panel. Small inner, western and adjoining LGAs are labelled in the detail panel. Drawn in MGA2020 Zone 50 from ABS ASGS Edition 3 Local Government Areas 2024 boundaries, generalised to about 60 m, with scale bars, a north arrow, and hatching so the map can be read without colour. Serpentine-Jarrahdale and Peel appear only as unlabelled out-of-scope context. Source: [S242]; sub-regions as approved 15 November 2026; base map by PERTH-08.
 
 ![Figure 2.1. The six approved sub-regions of Greater Perth (29 LGAs)](figures/fig-2-1-subregions-base.png)
 
@@ -487,6 +491,12 @@ Housing cost is the most widely felt pressure. Renters, mortgage-belt families i
 
 ## 3.4 Social: demographics, faith, ancestry and volunteering
 **Re-derived for the 29 councils (fact, Census 2021, population-weighted by PERTH-02 from ABS LGA data) [S003]:** 36.6% born overseas; Christian 41.8%; secular, other spiritual beliefs or no religion 41.9%. Born-overseas share is highest in Sub-region 5, South-eastern (43.6%), and lowest in Sub-region 2, Western (30.7%). Sub-region 2 is the most Christian (46.0%); Sub-regions 1 and 6 are the most secular (45.8% each). Confidence: High (ABS) / Medium (weighting is derived). KQ1, KQ6, KQ8.
+
+**Figure 3.1.** Residents born overseas by sub-region, Census 2021, population-weighted from ABS LGA data by PERTH-02. Dashed line: 29-council study area (36.6%). Bar fills and hatching match Figure 2.1. Census 2021 figures stand until the June 2027 release. Source: ABS Census 2021 by LGA [S003]; Section 3.4 and sub-region cards 3.10.1–3.10.6. KQ1, KQ6, KQ8.
+
+![Figure 3.1. Residents born overseas by sub-region (Census 2021)](figures/fig-3-1-born-overseas.png)
+
+*A greyscale check is at* `figures/fig-3-1-born-overseas-greyscale.png`. *Vector original:* `figures/fig-3-1-born-overseas.svg`.
 
 **Unverified (Ed4 only), 39-LGA basis, not re-derived (Confidence: Low):** Catholic 19.4%, Anglican 9.9%, Islam 2.9%, Hinduism 2.3%; ancestry English 37.2%, Australian 28.2%; 16.2% of people aged 15+ volunteered, lowest among 25–34 year-olds (12.4%) [S021]. **Open:** re-run volunteering, age 65+, mortgage and denomination shares for the 29 LGAs from Census GCP tables. KQ3.
 
@@ -1034,6 +1044,12 @@ All scores are **assessments**. Ties are ordered by Depth, then by confidence, t
 
 *G16 Depth remains 3 (amalgamation and election-cycle changes are structural) and Values 4 (local control); Coverage remains 3 because WALGA now actively contests the bill. G13 coverage remains 2 (Ministerial Advisory Committee and parliamentary inquiry). G11 is the only score changed this pass: Coverage is lowered from 4 to 3 because the 39-LGA board counts are withdrawn and the scale of the gap in the 29 councils is unmeasured. That drops G11 from a three-way tie at 20 to a four-way tie at 19, ordered after G19 (higher Depth), G12 (higher confidence) and G18 (equal Depth and confidence, higher Values fit).*
 
+**Figure 5.1.** Gap matrix: the 19 gaps by Depth against Breadth (each scored 1–5). Total /25 adds Feasibility, Values fit and inverted Coverage. All scores are PERTH-03 assessments; ties ordered by Depth, then confidence, then Values fit. Shaded: both 4 or more. No gap scores 1 on either axis, so 1 is not shown. Source: Section 5.4 scoring table; evidence for ranked gaps [S009][S010][S237][S175][S012][S013][S021][S180][S236][S014][S015][S184]. KQ1, KQ3, KQ9.
+
+![Figure 5.1. Gap matrix: the 19 gaps by Depth against Breadth](figures/fig-5-1-gap-matrix.png)
+
+*A greyscale check is at* `figures/fig-5-1-gap-matrix-greyscale.png`. *Vector original:* `figures/fig-5-1-gap-matrix.svg`.
+
 ### What this means for organisers
 Use the ranking to choose a first role, not to ignore everything below the line. A Low-confidence gap (G11, G18, G9, G10) can still be the right local starting point if it is the one your neighbours already feel. Revisit G11 when 29-council ACNC counts exist.
 
@@ -1344,6 +1360,12 @@ Terms are used in the following qualitative sense and are not a headcount:
 | Business peak bodies | Willing on their published economic issues. | Strong on policy staff, events and access. | Able as peaks; not as parties. | Strong in business and some mainstream media. | Statewide rather than sub-regional; local chambers give Partial coverage where they exist (northern, eastern and southern-coast examples named in 6.2). | High |
 | Common-interest bodies (fishing, shooting, faith, residents) | Willing on their own issues. | Varies; volunteers and specialist knowledge rather than large disclosed party-style budgets, except for the shooting gifts in 6.10. | Able as incorporated peaks or clubs; charities are constrained in partisan activity [S169]. | Partial. | Uneven. Fishing interest is coastal (western suburbs; Fremantle and southern coast). Hills bushfire interest is eastern. Residents' groups depend on what already exists locally [KQ3]. | Medium |
 | Think-tanks (IPA, Mannkal) and Advance (national) | Willing on ideas and, in Advance's case, campaigning (national). | IPA and Mannkal: unclear at WA scale. Advance: large nationally ($13,459,036 receipts) but no WA split [S073]. | Legal entities exist; Mannkal finances remain a gap. | Partial at national level; WA reach not demonstrated from the sources read. | **Not demonstrated** at sub-region scale. | Low |
+
+**Figure 6.2.** Right-side party coverage by sub-region: Liberal Party (WA), Nationals WA and One Nation WA. Bands are the Section 6.8 Coverage assessment (documented seats, branches and activity), not a headcount, and are descriptive only. Business, common-interest and service bodies are not shown (statewide or not their role, 6.8–6.9). Nedlands is not counted as Liberal. Source: Section 6.8 node evaluation and 6.9 network functions (assessment) [S073][S186][S198][S026][S196]. KQ5, KQ3.
+
+![Figure 6.2. Right-side party coverage by sub-region](figures/fig-6-2-right-presence-by-subregion.png)
+
+*A greyscale check is at* `figures/fig-6-2-right-presence-by-subregion-greyscale.png`. *Vector original:* `figures/fig-6-2-right-presence-by-subregion.svg`.
 
 ### What this means for organisers
 
@@ -2636,6 +2658,12 @@ Table 8.9b. The single ranked start-here list.
 
 **Top five for PERTH-07's challenge review:** SH-01, SH-02, SH-03, SH-04, SH-05.
 
+**Figure 8.1.** Timeline of the top-five start-here actions (SH-01 to SH-05) and SH-06, as at 16 November 2026 (AWST). Windows and milestones from Appendix J; ranks and scores from Table 8.9b. SH-05 has no dated step after the request for safety plans. † service-only host (Section 5.8). Every action is lawful public civic activity; none targets any group. Source: Section 8.9.3 Table 8.9b; Appendix J (J.1, J.2) [S021][S167][S003][S236][S009][S221][S222][S180][S237][S010][S175]. KQ9, KQ3, KQ4, KQ7.
+
+![Figure 8.1. Timeline of the top-five start-here actions plus SH-06](figures/fig-8-1-start-here-timeline.png)
+
+*A greyscale check is at* `figures/fig-8-1-start-here-timeline-greyscale.png`. *Vector original:* `figures/fig-8-1-start-here-timeline.svg`.
+
 **Reading the list (assessment).** The top of the list favours cheap, Direct, service-first actions that can start in the bushfire season and before Christmas (SH-01, SH-02), then the two structural moves that the 2027 elections and the resource gap demand (SH-03, SH-04). The bill briefing (SH-06) scores 29 and should be done in December 2026 regardless of rank, because the bill is in Parliament now (LA Second Reading as at 16 Nov 2026) [S237]. **Weighting sensitivity:** under equal weights SH-06 would rank first, and under an Impact ×2 weighting it would tie for first with SH-01 and SH-02, so the published top five depends on the Impact ×3 weight; that weight is retained because KQ9 asks where starting will most increase capacity, and SH-06 is kept as the time-critical December 2026 companion, outside the top five. Lower-ranked items are not unimportant; several are enablers (SH-10, SH-15) or local variants (SH-13, SH-17, SH-18). Confidence: Medium overall; the method is transparent and another organiser could weight it differently.
 
 ### 8.9.4 Merged and dropped candidates
@@ -2831,6 +2859,12 @@ Table B.0 Seat list
 
 ¹ Jonathan Huston has sat as an Independent since 25 June 2026 (see Section 6); the 2025 result is shown as elected.
 
+**Figure B.0.** The 15 Appendix B seats (ten state districts, five federal divisions) ranked by two-candidate-preferred margin. Seat names (S) state, (F) federal. Secret Harbour, Bullwinkel and Canning are only partly in scope; vote counts for Secret Harbour are unverified (percentages verified). Listed because members have reason to respond, not as targets. Margins come from rounded 2CP percentages. Source: WAEC 2025 State Election results [S004]; WAEC Secret Harbour by-election [S005]; AEC 2025 federal results [S008]; Appendix B Table B.0. KQ2.
+
+![Figure B.0. The 15 Appendix B seats by 2CP margin](figures/fig-b-0-seats-2cp-margin.png)
+
+*A greyscale check is at* `figures/fig-b-0-seats-2cp-margin-greyscale.png`. *Vector original:* `figures/fig-b-0-seats-2cp-margin.svg`.
+
 ---
 
 ## B.1 Kalamunda (state) · Sub-region 4
@@ -3002,7 +3036,7 @@ Affluent western suburbs overlapping Churchlands (B.3) and Nedlands (B.5). Indep
 **Start-here candidates:** Curtin electorate office; POST Newspapers; Town of Claremont and City of Subiaco consultation pages.
 
 ## B.15 Canning (federal) · Sub-region 6 · partly in scope
-**In-scope part only:** southern City of Rockingham suburbs (Secret Harbour, Golden Bay, Singleton). Most of the division is **outside scope** (Mandurah, Murray, Waroona, part of Serpentine-Jarrahdale) [S019]. **Naming trap:** the Division of Canning does not cover the City of Canning (Sub-region 5).
+**In-scope part only:** southern City of Rockingham suburbs (Secret Harbour, Golden Bay, Singleton, Karnup). Most of the division is **outside scope** (Mandurah, Murray, Waroona, part of Serpentine-Jarrahdale) [S019]. **Naming trap:** the Division of Canning does not cover the City of Canning (Sub-region 5).
 | Member | 2CP | Gap | Swing | Prev. | Turnout |
 |---|---|---|---|---|---|
 | Andrew Hastie (LIB) | Hastie 56,917 (56.55%) v Jarrad Goold ALP 43,730 (43.45%) [S008] | 13,187 | 5.35 to LIB [S008] | LIB 1.2 notional (ABC) | 87.2% (ABC) |
@@ -3146,23 +3180,123 @@ Addresses are as published by each organisation in the cited sources. PERTH-07 s
 
 ---
 
-## Appendix E: Methods
-**Owner:** PERTH-07 · working file as cleared with Section 6 · Classic Formal
+## Appendix E: Methods, Grading and Verification
+**Version 1.2** · PERTH-07 Fact-Checker and Source Librarian · issued Monday 16 November 2026 (AWST, UTC+8)
 
-This file lists the analytical and civilian methods and definitions used in the study. Each entry gives its status and the decision behind it.
+This appendix records the methods, source grading and verification practice used in Version 1.2. It expands the earlier working file (E-D1 and E-D2 only). Those decision IDs are retained, because Appendices F and H refer to them. No new research was undertaken for this issue; the text restates practice already recorded in CHECK REPORTs CR-001 to CR-008, their re-checks, the assembly re-check, and the master source log (`sources/source-log.csv`).
 
-## E-D1. "Individuals, aggregated" (Section 6.10)
+Related files in this folder are the CHECK REPORTs and re-checks, `CR-assembly-recheck-2026-11-16.md`, Appendix I, and the funding-reproduction script `CR-002-funding-check.py`. The source log itself lives at `sources/source-log.csv` and does not carry an appendix letter.
+
+## E.1 Purpose and scope
+
+The study area is the 29 local government areas (LGAs) of Greater Perth, grouped in six sub-regions. Peel, Mandurah and Serpentine-Jarrahdale are out of scope. Only public sources are used. Census figures are labelled Census 2021. Edition 4 is a finding aid, not evidence: items that rest only on [S021] are flagged and are not treated as verified study-area facts.
+
+Study-area boundaries follow the ABS ASGS Edition 3 Local Government Areas 2024 digital boundary files [S242].
+
+The analytic frameworks cited in Section 2.2 are ATP 2-01.3 [S238], ATP 3-57.30 [S239], *A Tradecraft Primer* [S240] and *Structured Analytic Techniques for Intelligence Analysis*, 3rd ed. [S241]. This appendix does not restate those manuals. Logged grades for those methods sources, checked against the source log for this issue, are A1 for [S238], [S239] and [S242], A2 for [S240], and B2 for [S241].
+
+## E.2 Source grading
+
+Sources are graded on the Admiralty scale: reliability A–F and credibility 1–6. Those grades are recorded in the master source log. Claim-level confidence is stated separately as High, Medium or Low.
+
+**Reliability (A–F)**
+
+| Grade | Meaning |
+|---|---|
+| A | Completely reliable |
+| B | Usually reliable |
+| C | Fairly reliable |
+| D | Not usually reliable |
+| E | Unreliable |
+| F | Reliability cannot be judged |
+
+**Credibility (1–6)**
+
+| Grade | Meaning |
+|---|---|
+| 1 | Confirmed by other sources |
+| 2 | Probably true |
+| 3 | Possibly true |
+| 4 | Doubtful |
+| 5 | Improbable |
+| 6 | Truth cannot be judged |
+
+A combined grade is written as a letter and a number (for example A1, B3). Official and statutory pages used in this edition are typically A1 or A2. Internal compilations cannot, on their own, establish the reliability of the underlying evidence (CR-001, on [S020] and [S021]).
+
+**Claim confidence.** High, Medium and Low are applied to claims, not to sources. High is used where a figure has been independently confirmed or re-derived from a primary official source. Medium is used where a claim is consistent with the sources but has not been fully re-derived, rests on a secondary report, or is a labelled Assessment. Low is used for inherited, unverified or otherwise flagged items, including Edition 4-only leftovers.
+
+A section may carry mixed confidence. For example, Secret Harbour percentages, turnout and the 9 September 2026 declaration are treated as holding on [S005], while the vote counts remain unverified and Medium or Low (OQ-01).
+
+**Source-log fields.** Each row in `sources/source-log.csv` carries: `id`, `title`, `publisher`, `url`, `date_published`, `date_accessed`, `reliability`, `credibility`, `used_in` and `added_by`.
+
+**S-number rules.** Only PERTH-07 assigns S-numbers and edits the source log. Authors must not edit the log. The log for this edition runs S001–S242.
+
+Duplicates are flagged rather than deleted: S220 is marked "DUPLICATE of S169 — do not cite; use [S169]"; S168 is the same ACNC dataset as S063 and either may be cited. Provisional IDs (for example P01-nn, P04-nn, P06-nn) are replaced by master S-IDs before publication. Citations in the study use only logged `[Snnn]` IDs; [S220] is not cited as a source.
+
+## E.3 Verification workflow
+
+Specialists draft their sections and hand them to PERTH-07. PERTH-07 issues a CHECK REPORT. Findings are graded Critical, Major or Minor. The author applies the required fixes in that author's own files only (authors do not edit the source log). PERTH-07 then re-checks the changed lines, and only then does the section go to the Editor (PERTH-01). Assembly consistency is checked after reassembly. A final consistency pass was run on the reassembled draft (CR-008).
+
+Each CHECK REPORT records the commit checked, a verdict, priority or standing-standard tests, findings with required fixes, remaining open questions, and a HANDOFF. Later light checks (CR-005, CR-006, CR-007 and CR-008) tested consistency with already-cleared figures and did not re-derive every earlier number from primary returns. Reports and re-checks live in this folder.
+
+| Check | Section covered | Original verdict | Outcome |
+|---|---|---|---|
+| CR-001 | Section 3 (Area profile) | PASS WITH FIXES, 0 Critical / 5 Major / 21 Minor (`7a2268c`) | Re-check **CLEARED FOR EDITOR** (`f6c835e`). Non-blocking opens remain (Secret Harbour counts; OQ-01, OQ-03, OQ-04). |
+| CR-002 | Section 6, Appendices C and D (right-side), and 6.14 | PASS WITH FIXES, 0 Critical / 6 Major / 22 Minor (`7719ec4`, `3e5aa6a`) | First re-check **OUTSTANDING** (`ab47a16`) on the 6.14 WA Socialists footprint. Re-check 2 **CLEARED FOR EDITOR** (`0c7538d`). |
+| CR-003 | Section 7 (Left civic landscape; descriptive only) | PASS WITH FIXES, 0 Critical / 4 Major / 12 Minor (`82b358a`; report `dd56fa6`) | Re-check **CLEARED FOR EDITOR** (`6ef503b`), subject to a mechanical [S231] citation swap, later applied (`073f1cc`). |
+| CR-004 | Section 4 (Civil overlay) and Appendix B (Seat profiles) | PASS WITH FIXES, 0 Critical / 1 Major / 6 Minor (`a6dba2f`, `f86c385`; report `af1fded`) | Re-check **CLEARED FOR EDITOR** (`4e0470c`), subject to the [S230] ID swap. |
+| CR-005 | Section 5 (Gap analysis), light check | PASS WITH FIXES, 0 Critical / 0 Major / 4 Minor (`a2eac68`) | Re-check **CLEARED FOR EDITOR** (`07df181`). |
+| CR-006 | Sections 8.7 and 8.8 (Economic opportunities; cultural and patronage infrastructure) | PASS WITH FIXES, 0 Critical / 0 Major / 5 Minor (`807b7ab`; report `62eada7`) | Re-check **CLEARED FOR EDITOR** (`42fd139`). |
+| CR-007 | Sections 8.1–8.6, 8.9, 8.10 and draft Appendices A and J | PASS WITH FIXES, 0 Critical / 0 Major / 8 Minor (`8f778d2`) | Re-check **CLEARED FOR EDITOR** (`6176ad2`). Includes the top-five challenge review. |
+| CR-008 | Final consistency pass on the reassembled draft | PASS WITH FIXES, 0 Critical / 0 Major / 6 Minor (`398bcec`) | F01–F05 **CLEARED** (`fab2f3d`). F06 (refresh the embedded Appendix I) completed at reassembly (`a6699c2`). |
+
+Assembly consistency re-checks of later bill-stage, geography and housing alignments (`1c08cd7`, `b0a7811`, `62f0cf5`) were **CLEARED** (`CR-assembly-recheck-2026-11-16.md`), with one date-label minor on the Section 6 office-holder tables, later restored (`2123550`).
+
+## E.4 Study standards checked
+
+Each CHECK REPORT tests the standing standards of the study. Public sources only, and the 29-LGA scope in E.1, are part of that test. The remaining standards are:
+
+- **People rule.** People are named only in public roles. Private individuals, family details, personal contacts and named individual donors do not appear. Organisation contact points in Appendix D are published organisational contacts only, not personal details.
+- **Section 7 is descriptive only.** No motives are inferred. The section is not used to recommend actions against any left-side body. In the engagement plan, Section 7 is used only for clash avoidance and issue-by-issue overlap.
+- **Fact is kept separate from labelled Assessment.** Editorial judgements (including 7.11 and the 8.9 scores) are labelled as such and are not treated as source facts.
+- **KQ tags.** Every finding carries a Key Question tag (KQ1–KQ9).
+- **Legitimate-use test.** No action targets, counters or monitors any group, person or party. Actions are lawful public civic participation. Bodies marked † are treated as service-only and are not asked to carry organiser goals; party work is kept off † premises.
+- **Analytical standard.** An Assessment must not offer only one explanation where more than one reading is open; competing explanations are required (CR-002 F17).
+
+## E.5 Definitions and decisions
+
+### E-D1. "Individuals, aggregated" (Section 6.10)
 
 - **Status:** Adopted by PERTH-01 Editor-in-Chief, 15 Nov 2026 (AWST). Proposed in CR-002 (finding F02).
 - **Definition:** Itemised lines on the Liberal Party (W.A. Division) FY2024–25 AEC detailed-receipts return where the counterparty is a natural person or a trust. Trading names that are not clearly persons are excluded, and the excluded names are listed.
-- **Result under D1:** $591,985 (18 "Donation Received" lines, including one $20,000 family-trust line; $571,985 without the trust). It replaces the draft's $616,985, which had counted a company line ("Austtralian Gypsum", $25,000) as an individual.
+- **Result under D1:** $591,985 (18 "Donation Received" lines, including one $20,000 family-trust line; $571,985 without the trust). It replaces the draft's $616,985, which had counted a company line recorded under the misspelt name "Austtralian Gypsum" ($25,000, spelling as in the AEC record) as an individual.
 - **Reproduction:** `07-fact-check/CR-002-funding-check.py`. The script prints totals only and no donor names.
 - **Presentation rule:** individual donors are never named (people rule). Section 6.10 states D1 in a footnote (PERTH-04).
 
-## E-D2. Naming corporate donors (Section 6.10)
+### E-D2. Naming corporate donors (Section 6.10)
 
 - **Status:** Adopted by PERTH-01, 15 Nov 2026 (AWST).
 - **Rule:** Private investment companies that are disclosed donors on a public AEC return (e.g. Yandal Investments, Fry Holdings, Khaki Investments) may be named. Give only the entity name, the amount and the AEC source. Do not name, guess at or link to the people behind them, and draw no inference about motive. This rule serves KQ5 (how the network is funded).
+
+The Editor's decision on those three entities is as stated in E-D2: give only the entity name, the amount and the AEC source [S073]. Do not name, guess at or link to the people behind them, and draw no inference about motive.
+
+### Other method decisions recorded in the CHECK REPORTs
+
+- **s 5.28 threshold (CR-007; applied `6176ad2`).** Official consolidation 07-at0-01 of the *Local Government Act 1995* (WA), currency start 26 June 2026 [S184]. Exact wording of s 5.28(1): a special meeting of the electors of a district is to be held on the request of not less than (a) 300 electors or 5% of the number of electors — whichever is the lesser number; or (b) one-third of the number of council members. The meeting is to be held not more than 35 days after the request is received. The Local Government Amendment and Repeal Bill 2026 (Bill No. 79), as introduced, does not amend s 5.28.
+- **Bill stage (CR-007, CR-008).** The official status of Bill No. 79 is taken from the Parliament of Western Australia Progress of Bills page [S237]. As at 16 November 2026 the bill was introduced, and had its first and second readings, on 14 October 2026; its status is Legislative Assembly Second Reading, not agreed. [S011] and "29 Oct" are not used for the bill stage. Later stages are monitored as OQ-20 in Appendix I.
+- **Top-five scoring (CR-007 challenge review).** SH-01 to SH-05 are retained as the published top five. SH-06 is kept as a December 2026 time-critical companion, to be done regardless of rank. The published formula weights Impact ×3 (Score = 3×I + F + T + C + R). That weighting is sensitive: with equal weights, SH-06 ranks first; with Impact ×2, it ties for first. Impact ×3 is retained, and the sensitivity is disclosed in Section 8.9.
+- **G12 volunteering rate (CR-005, CR-007).** The G12 rate for ages 25–34 remains a 39-LGA Edition 4 figure, cited to [S021], and must not be quoted as a 29-council fact. G6 and G14, also inherited, are confirmed on [S236]. The withdrawn 39-LGA ACNC counts are not restored as study-area figures (OQ-16).
+- **Office-holder "as at" dates (assembly re-check; `2123550`).** Section 6 office-holder tables and 6.11 state "as at 15 Nov 2026 (verified, CR-002)". The officers were not re-verified on 16 November 2026, so a later 16 November label was not adopted.
+
+## E.6 Limitations and open questions
+
+Open, monitoring and resolved questions are recorded in Appendix I (`07-fact-check/appendix-I-open-questions.md`). This appendix does not restate that register.
+
+The High-impact open items at issue of this appendix are: OQ-01 (Secret Harbour by-election vote counts), OQ-13 (the G12 25–34 volunteering rate, still a 39-LGA figure), OQ-16 (deferred 29-council ACNC counts) and OQ-28 (Section 7.12 statutory funding totals, labelled as October extracts). The High-impact monitoring item is OQ-20 (later stages of Bill No. 79, [S237]).
+
+Remaining method limitations include items still flagged Low or unverified in the cleared sections, area-based (not elector-weighted) district-to-LGA overlaps (OQ-03), and source-log housekeeping still open in Appendix I (including OQ-31 and the S041 dated-page recites, OQ-32).
+
+This issue of Appendix E resolves OQ-61 in that register. OQ-19 (further figures) is unchanged.
 
 ---
 
@@ -3220,7 +3354,7 @@ The one-page Classic Formal style reference is Figure G.1, drawn by PERTH-08. Th
 
 **Party colours** on charts, when used: Labor red, Liberal blue, Nationals green, One Nation orange, Greens light green, independents grey. Labels always name the party, so the chart remains readable in greyscale.
 
-Figure 2.1 (Section 2.3) is the six-sub-region base map, drawn in MGA2020 Zone 50 from ABS ASGS Edition 3 Local Government Areas 2024 boundaries, with hatching so the map can be read without colour.
+Figure 2.1 (Section 2.3) is the six-sub-region base map, drawn in MGA2020 Zone 50 from ABS ASGS Edition 3 Local Government Areas 2024 boundaries, with hatching so the map can be read without colour. The other figures drawn in this style, and cleared by PERTH-07 on 16 November 2026, are Figure 3.1 (Section 3.4), Figure 5.1 (Section 5.4), Figure 6.2 (Section 6.8), Figure 8.1 (Section 8.9) and Figure B.0 (Appendix B). A full list is in Appendix H.
 
 ---
 
@@ -3241,11 +3375,13 @@ The reader is unchanged in perspective from Edition 4: a right-wing community or
 
 **Analytical standard applied to every section.** Public sources only. Fact is separated from assessment. People are named only in public roles. Findings are tagged to Key Questions. Sources are graded A–F (reliability) and 1–6 (credibility); readers see High, Medium or Low confidence. Competing explanations are not collapsed into one story. Recommended actions must be lawful public civic activity. No action may target left-side groups.
 
-**Status as at 16 November 2026 (AWST).** The following packages have been cleared for the Editor by PERTH-07: Section 3 (CR-001, with assembly-consistency fixes in `b0a7811`); Section 4 and Appendix B (CR-004); Section 5 (CR-005, with the G16 cite aligned to [S237] in `1c08cd7`); Section 6 and Appendices C and D (CR-002, second re-check, with 6.7 aligned in `62f0cf5` and office-holder "as at 15 Nov 2026 (verified, CR-002)" labels restored in `2123550`); Section 7 (CR-003 re-check); subsections 8.7–8.8 (CR-006 re-check, d7c600e); and the engagement plan — 8.1–8.6, 8.9, 8.10 and the drafts of Appendices A and J (CR-007 re-check, 8925629). Those consistency fixes were cleared in `6b18e1f`. Section 6.14 follows the cleared Section 7. PERTH-07 assigned S238–S242 (`0ca1431`), filled the S001 URL (`4b38862`), and issued Appendix I (`822ee26`). CR-008 (final consistency pass) passed, with author fixes F01–F05 cleared in `fab2f3d` and OQ-60 closed in the register (`98e9a7e`). The register now stands at 58 Open, 4 Monitoring and 17 Resolved. Section 1 and Appendix A were written last, after the evidence clearances, and the document was reassembled after CR-008.
+**Status as at 16 November 2026 (AWST).** The following packages have been cleared for the Editor by PERTH-07: Section 3 (CR-001, with assembly-consistency fixes in `b0a7811`); Section 4 and Appendix B (CR-004); Section 5 (CR-005, with the G16 cite aligned to [S237] in `1c08cd7`); Section 6 and Appendices C and D (CR-002, second re-check, with 6.7 aligned in `62f0cf5` and office-holder "as at 15 Nov 2026 (verified, CR-002)" labels restored in `2123550`); Section 7 (CR-003 re-check); subsections 8.7–8.8 (CR-006 re-check, d7c600e); and the engagement plan — 8.1–8.6, 8.9, 8.10 and the drafts of Appendices A and J (CR-007 re-check, 8925629). Those consistency fixes were cleared in `6b18e1f`. Section 6.14 follows the cleared Section 7. PERTH-07 assigned S238–S242 (`0ca1431`), filled the S001 URL (`4b38862`), and issued Appendix I (`822ee26`). CR-008 (final consistency pass) passed, with author fixes F01–F05 cleared in `fab2f3d` and OQ-60 closed in the register (`98e9a7e`). PERTH-07 issued Appendix E as “Methods, Grading and Verification” (`d27639e`, typo fixes `64f6a22` and `ff95a6e`), closing OQ-61. PERTH-08 added Figures 3.1, 5.1, 6.2, 8.1 and B.0 and tidied Figure 2.1 (`3993ae9`); PERTH-07 cleared the captions and source IDs, closing OQ-19 (`9be0f38`). The register now stands at 56 Open, 4 Monitoring and 19 Resolved (`9be0f38`). Section 1 and Appendix A were written last, after the evidence clearances; this file is the reassembly after those issues.
 
 **This appendix and Section 2** draw facts only from the cleared packages and the master source log. New manuals and the Figure 2.1 boundary file, previously flagged as P01-01–P01-05, are cited as [S238]–[S242], assigned by PERTH-07 (`0ca1431`). The Editor does not edit the source log.
 
 The pre-mortem and red-team challenge to Option A are in Section 8.6 (cleared in CR-007). The single ranked start-here list, including the Impact ×3 weighting and the SH-06 sensitivity disclosure, is in Section 8.9 (also cleared in CR-007). Structured analytic techniques used for those steps are [S240] and [S241]; the manuals were not re-read this edition.
+
+**Figures in this assembly (PERTH-08; captions and source IDs cleared by PERTH-07, 16 November 2026, AWST).** Figure 2.1, six approved sub-regions (Section 2.3) [S242]. Figure 3.1, born-overseas share by sub-region (Section 3.4) [S003]. Figure 5.1, gap matrix of the 19 gaps by Depth and Breadth (Section 5.4). Figure 6.2, right-side party coverage by sub-region (Section 6.8). Figure 8.1, timeline of the top-five start-here actions plus SH-06 (Section 8.9). Figure B.0, the 15 Appendix B seats by 2CP margin (Appendix B); margins come from rounded 2CP percentages. Figure G.1, Classic Formal visual style reference (Appendix G).
 
 ---
 
@@ -3329,7 +3465,7 @@ Standards for the register, as for the study: public sources only; people named 
 | OQ-16 | ACNC charity, P&C, shed and thin-board counts for the 29 councils and six sub-regions remain deferred (Section 4 Q1; Section 5 Q1; Appendix F) | 4.1; 5 (G9–G11); App. F; 1.3 | KQ3, KQ5 | PERTH-03 | Deferred by the Editor on 15 Nov 2026 (usage). Edition 4's 39-LGA counts are withdrawn and must not be restored. The ACNC register [S168] (same dataset as [S063]) has no LGA field | High | Open | If reopened: [S168] plus an ABS postcode-to-LGA correspondence (or geocoded addresses), cut by charity type. Keep G9–G11 at Low until then |
 | OQ-17 | OSM venue gaps should be checked against council facility registers for Rockingham, Kwinana and Wanneroo (Section 4 Q2) | 4.1 | KQ8 | PERTH-02 | The OSM undercount is already caveated; Wanneroo's five public libraries are cited to [S230]. Totals remain a lower bound [S167] | Med | Open | Compare the three councils' published facility lists with the Overpass extract |
 | OQ-18 | Published capacities and access features for the 20 most-used council venues have not been collected (Section 4 Q3) | 4.1 | KQ4, KQ8 | PERTH-02 | Capacity and accessibility were not assessed; Table 4.1 must not be read as an inventory | Low | Open | Collect published capacity and access notes only if a later pass needs them |
-| OQ-19 | No further PERTH-08 figures were produced beyond Figure 2.1 and the Appendix G style reference (Section 4 Q5; assembly note 11) | 4.1; App. G; 6 | — | PERTH-08 | Table 4.1 could support a sub-region bar chart. A right-side landscape redraw was also requested in the Section 6 HANDOFF | Low | Open | Optional charts from existing tables; redraw the right-side landscape figure if scheduled |
+| OQ-19 | No further PERTH-08 figures were produced beyond Figure 2.1 and the Appendix G style reference (Section 4 Q5; assembly note 11) | 4.1; App. G; 6 | — | PERTH-08 | Table 4.1 could support a sub-region bar chart. A right-side landscape redraw was also requested in the Section 6 HANDOFF | Low | Resolved | PERTH-08 produced Figures 3.1, 5.1, 6.2, 8.1 and B.0 and tidied Figure 2.1 (commit 3993ae9). PERTH-07 checked the captions and source IDs on 16 Nov 2026 and cleared them; no new sources. |
 | OQ-20 | Local Government Amendment and Repeal Bill 2026 (Bill No. 79) — later stages, Council or assent dates (assembly notes 1 and 6, now sourced) | 3.1; 3.8; 5.2; 5.4 (G16); 8.1; 8.4; 8.9 (SH-06); App. J | KQ7, KQ9 | PERTH-06 | Official status as at 16 Nov 2026 is Legislative Assembly Second Reading, dated stages 14 Oct 2026, not agreed; no Council or assent dates [S237]. Sections 3, 5 and 8 now all cite [S237] (`1c08cd7`, `b0a7811`, `6176ad2`). S011 and "29 Oct" have been dropped | High | Monitoring | Re-check the Parliament Progress of Bills page [S237] before any SH-06 briefing and at each monthly check-in |
 | OQ-21 | Whether the bill has a committee referral or public submission window is not established (Section 5 Q6) | 5 (G16) | KQ7 | PERTH-03 | [S176] was re-accessed and the Minister–WALGA dispute holds. That article does not answer this question | Med | Open | Check the Parliament page [S237] and Hansard for a referral or submission window |
 | OQ-22 | Parliament of WA petition rules are not logged in the v1.2 source log (PERTH-06 open item; CR-007) | 8.4 | KQ7 | PERTH-07 | Petitions are mentioned but are not a primary action. Edition 4 treated them as a recognised lever | Med | Open | Log the official Legislative Assembly and Council petition pages if petitions are to be used |
@@ -3371,7 +3507,7 @@ Standards for the register, as for the study: public sources only; people named 
 | OQ-58 | No study-wide festival or cultural-events calendar was compiled (8.7 Q9) | 8.8 | KQ8, KQ9 | PERTH-09 | Local council "what's on" pages are the working substitute. Festival dates were not compiled and must not be remembered unsourced | Low | Open | Keep using council pages, or compile a sourced calendar in a later pass |
 | OQ-59 | In-scope social-enterprise grant or support programs were not verified (8.7 Q12) | 8.7 | KQ8 | PERTH-09 | Flagged only; no amounts or program names are quoted | Low | Open | Verify official programs only if a later pass recommends this pathway |
 | OQ-60 | Figure 2.1's final caption should be locked now that the boundary file has a master ID | 2.4; App. F | — | PERTH-01 | The boundary source is [S242] (`0ca1431`). The assembled Figure 2.1 caption in `398bcec` cites [S242]; no provisional P01-05 label remains | — | Resolved — `398bcec` | None |
-| OQ-61 | Appendix E remains a short working file (E-D1 and E-D2 only); broader methods definitions were not expanded at assembly (assembly note 10) | App. E | — | PERTH-07 | E-D1 and E-D2 are adopted and are referenced from Appendix F and Appendix H | Low | Open | Expand Appendix E only if the Editor asks for a fuller methods note |
+| OQ-61 | Appendix E remains a short working file (E-D1 and E-D2 only); broader methods definitions were not expanded at assembly (assembly note 10) | App. E | — | PERTH-07 | Issued as "Appendix E: Methods, Grading and Verification" in this commit. E-D1 and E-D2 are retained and remain the references used by Appendices F and H. No new research was added. | — | Resolved (`d27639e`) | None |
 | OQ-62 | FY2025–26 AEC annual returns are due to be published by 1 Feb 2027 | 8; App. J | KQ5, KQ7 | PERTH-04 | Date cited to [S233] (`6176ad2`). Current funding figures are FY2024–25 [S073] | Med | Monitoring | Re-open 6.10 and 7.12 when the returns are published |
 | OQ-63 | 2027 Invasion Day Boorloo rally details are not yet published | 7.13 | KQ6 | PERTH-05 | Listed as a recurring event; 2027 details marked not yet published [S126] | Low | Monitoring | Update the calendar row when a 2027 public notice appears |
 | OQ-64 | P01-01 to P01-05 (framework manuals and the ABS LGA 2024 boundary file) and the blank S001 URL | 2.2; 2.4; App. F; App. H | — | PERTH-07 | Assigned: P01-01=[S238], P01-02=[S239], P01-03=[S240], P01-04=[S241], P01-05=[S242] (`0ca1431`). S001 URL filled with the WALGA Directory 2026 PDF (`4b38862`) | — | Resolved — `0ca1431`, `4b38862` | No remaining [P01-nn] cites in the assembled draft; Figure 2.1 caption locked under OQ-60 (`398bcec`) |
@@ -3397,6 +3533,8 @@ Standards for the register, as for the study: public sources only; people named 
 
 A short recap of items closed on or before 16 November 2026 (AWST). Details and commits are in the table.
 
+- **Appendix E issued.** The working file (E-D1 and E-D2 only) has been issued as "Appendix E: Methods, Grading and Verification". OQ-61 is closed (`d27639e`). E-D1 and E-D2 are retained.
+- **New figures checked.** Figures 3.1, 5.1, 6.2, 8.1 and B.0, plus the tidied Figure 2.1 (`3993ae9`): captions and source IDs cleared by PERTH-07. OQ-19 is closed.
 - **Figure 2.1 caption.** The assembled caption in `398bcec` cites [S242]. OQ-60 is closed.
 - **Sources numbered.** P01-01–P01-05 are [S238]–[S242] (`0ca1431`). P06-01–P06-04 are [S232]–[S235] (`5e03838`). S219 and S221–S229 are adopted; S220 is not. S173–S175, S230 and S231 are assigned. The S001 URL is the WALGA Directory 2026 PDF (`4b38862`).
 - **URLs and duplicates.** S169's URL was corrected and S220 is marked a duplicate (`2159ccd`, `57c85c5`, `42fd139`). S063 and S168 are the same ACNC dataset (`9815ddf`). The old incorporated-associations URL is replaced by [S221] and [S222]. S170 and S171 are live (HTTP 200).
