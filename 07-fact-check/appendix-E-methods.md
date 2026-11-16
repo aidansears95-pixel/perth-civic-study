@@ -88,7 +88,7 @@ Each CHECK REPORT tests the standing standards of the study. Public sources only
 
 - **Status:** Adopted by PERTH-01 Editor-in-Chief, 15 Nov 2026 (AWST). Proposed in CR-002 (finding F02).
 - **Definition:** Itemised lines on the Liberal Party (W.A. Division) FY2024–25 AEC detailed-receipts return where the counterparty is a natural person or a trust. Trading names that are not clearly persons are excluded, and the excluded names are listed.
-- **Result under D1:** $591,985 (18 "Donation Received" lines, including one $20,000 family-trust line; $571,985 without the trust). It replaces the draft's $616,985, which had counted a company line ("Australian Gypsum", $25,000) as an individual.
+- **Result under D1:** $591,985 (18 "Donation Received" lines, including one $20,000 family-trust line; $571,985 without the trust). It replaces the draft's $616,985, which had counted a company line recorded under the misspelt name "Austtralian Gypsum" ($25,000, spelling as in the AEC record) as an individual.
 - **Reproduction:** `07-fact-check/CR-002-funding-check.py`. The script prints totals only and no donor names.
 - **Presentation rule:** individual donors are never named (people rule). Section 6.10 states D1 in a footnote (PERTH-04).
 
