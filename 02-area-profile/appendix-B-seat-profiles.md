@@ -210,7 +210,7 @@ Affluent western suburbs overlapping Churchlands (B.3) and Nedlands (B.5). Indep
 **Start-here candidates:** Curtin electorate office; POST Newspapers; Town of Claremont and City of Subiaco consultation pages.
 
 ## B.15 Canning (federal) · Sub-region 6 · partly in scope
-**In-scope part only:** southern City of Rockingham suburbs (Secret Harbour, Golden Bay, Singleton). Most of the division is **outside scope** (Mandurah, Murray, Waroona, part of Serpentine-Jarrahdale) [S019]. **Naming trap:** the Division of Canning does not cover the City of Canning (Sub-region 5).
+**In-scope part only:** southern City of Rockingham suburbs (Secret Harbour, Golden Bay, Singleton, Karnup). Most of the division is **outside scope** (Mandurah, Murray, Waroona, part of Serpentine-Jarrahdale) [S019]. **Naming trap:** the Division of Canning does not cover the City of Canning (Sub-region 5).
 | Member | 2CP | Gap | Swing | Prev. | Turnout |
 |---|---|---|---|---|---|
 | Andrew Hastie (LIB) | Hastie 56,917 (56.55%) v Jarrad Goold ALP 43,730 (43.45%) [S008] | 13,187 | 5.35 to LIB [S008] | LIB 1.2 notional (ABC) | 87.2% (ABC) |
