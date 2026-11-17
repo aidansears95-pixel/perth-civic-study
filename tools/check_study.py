@@ -9,15 +9,19 @@ Run by GitHub Actions on every pull request, and on demand:
 
 Errors (block a pull request):
   CIT        A citation like [S123] has no row in sources/source-log.csv.
-  S7-METRIC  Section 7 counts or ranks organisations by their links (Note 1.12).
   S7-WATCH   Section 7 or Appendix C.2 carries a watch list on left-side groups (Note 1.18).
   S7-ADDR    Section 7 or Appendix D.2 gives a street address.
-  S7-ADVICE  Section 7 uses recommendation or targeting language.
+  S7-ADVICE  Section 7 uses recommendation or targeting language, or frames a group
+             as a node to disrupt, isolate or counter (Note 1.12 Amendment A1).
   PRIVACY    An email address or personal phone number appears in study text.
 
 Warnings (shown, never block):
   URL        A cited source has no web address in the source log.
   UNVERIFIED Text still marked "unverified".
+
+Organisation-level link counts and a "most connected" ranking are allowed in
+Section 7 under Amendment A1 to Note 1.12 (17 Nov 2026); PERTH-07 checks them
+against A1's conditions by hand.
 
 Uses the Python standard library only.
 """
@@ -42,12 +46,6 @@ LEFT_DIR = "05-left-landscape"
 BRACKET = re.compile(r"\[([^\]\n]{1,200})\]")
 SID = re.compile(r"(?<![A-Za-z0-9])S(\d{3})(?!\d)")
 
-S7_METRIC = re.compile(
-    r"Total distinct links|Co-host partners \(n\)|Structural ties \(n\)|"
-    r"\bcentrality\b|\bbetweenness\b|\beigenvector\b|\bdegree (?:score|count|rank)\b|"
-    r"\branked by (?:the )?(?:number of )?(?:links|ties|connections)\b",
-    re.IGNORECASE,
-)
 S7_WATCH = re.compile(r"^\|\s*C-L\d+\b")
 STREET = re.compile(
     r"\b\d+[A-Za-z]?(?:/\d+[A-Za-z]?)?,?\s+(?:[A-Z][a-z']+\s){1,3}"
@@ -56,7 +54,8 @@ STREET = re.compile(
 )
 S7_ADVICE = re.compile(
     r"\b(?:organisers|we|you|the organiser|right-side groups)\s+(?:should|could|must|can)\s+"
-    r"(?:target|counter|disrupt|exploit|pressure|undermine|split|infiltrate)\b|"
+    r"(?:target|counter|disrupt|exploit|pressure|undermine|split|infiltrate|isolate)\b|"
+    r"\bnodes? to (?:disrupt|isolate|counter|remove|target)\b|"
     r"\bhow to (?:counter|beat|disrupt|undermine)\b|\bpressure points?\b|\bweak points?\b|"
     r"\bexploit(?:ing|able)?\b(?! of)|\bwedge (?:issue|between)\b|\bdrive a wedge\b",
     re.IGNORECASE,
@@ -64,7 +63,7 @@ S7_ADVICE = re.compile(
 # Disclaimers that name what Section 7 leaves out are allowed.
 S7_DISCLAIMER = re.compile(
     r"\b(?:no|not|nothing|without|never|contains no|does not)\b[^.|]{0,120}"
-    r"(?:target|exploit|weak point|pressure point|counter|disrupt|vulnerab)",
+    r"(?:target|exploit|weak point|pressure point|counter|disrupt|isolate|vulnerab)",
     re.IGNORECASE,
 )
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
@@ -175,8 +174,6 @@ def check_file(path, sources, out):
             out.add("warning", "UNVERIFIED", relpath, n, "Still marked unverified. Verify before publication or remove.")
         if not in_ranges(n, left):
             continue
-        if S7_METRIC.search(line):
-            out.add("error", "S7-METRIC", relpath, n, "Section 7 counts or ranks organisations by links (Note 1.12). Keep the event list and structural ties; drop the counts.")
         if S7_WATCH.search(line):
             out.add("error", "S7-WATCH", relpath, n, "Watch-list indicator on left-side groups (Note 1.18). Move issue indicators to C.1; delete group-watching ones.")
         if STREET.search(line):
