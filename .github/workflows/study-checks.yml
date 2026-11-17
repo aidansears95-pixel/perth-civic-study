@@ -1,0 +1,36 @@
+name: Study checks
+
+# Pull requests: check only the files the pull request changes, and block on errors.
+# Pushes to main and manual runs: report on the whole study without blocking.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check the files this pull request changes
+        if: github.event_name == 'pull_request'
+        run: |
+          git diff --name-only --diff-filter=ACMR "origin/${{ github.base_ref }}...HEAD" -- '*.md' > changed.txt
+          echo "Changed study files:"
+          cat changed.txt
+          if [ -s changed.txt ]; then
+            xargs -a changed.txt python3 tools/check_study.py
+          else
+            echo "No study text changed."
+          fi
+
+      - name: Report on the whole study
+        if: github.event_name != 'pull_request'
+        run: python3 tools/check_study.py --all --report

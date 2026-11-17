@@ -1,0 +1,39 @@
+name: Release PDF
+
+# Push a tag such as v1.2 to publish a release with the PDF attached.
+# A manual run builds the PDF and keeps it as a download on the run page.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install pandoc
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+
+      - name: Build the PDF
+        run: bash tools/build_pdf.sh
+
+      - name: Keep the PDF as a download
+        uses: actions/upload-artifact@v4
+        with:
+          name: study-pdf
+          path: build/*.pdf
+
+      - name: Attach the PDF to the release
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || \
+            gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" \
+              --notes "Assembled study as at $GITHUB_REF_NAME, with a reading PDF."
+          gh release upload "$GITHUB_REF_NAME" build/*.pdf --clobber

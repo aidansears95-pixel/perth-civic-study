@@ -1,0 +1,46 @@
+name: Fix for a bot
+description: A change one bot needs to make in its own folder.
+title: "PERTH-0X: "
+labels: ["fix"]
+body:
+  - type: dropdown
+    id: bot
+    attributes:
+      label: Bot
+      options:
+        - PERTH-01 Editor-in-Chief
+        - PERTH-02 Area Profile
+        - PERTH-03 Gap Analyst
+        - PERTH-04 Right-Side Network
+        - PERTH-05 Left-Side Landscape
+        - PERTH-06 Engagement Planner
+        - PERTH-07 Fact-Checker
+        - PERTH-08 Visual Producer
+        - PERTH-09 Economic and Cultural
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Section and file
+      placeholder: "7.10 · 05-left-landscape/section-7-left-landscape.md"
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What to change, and why
+      description: Point to the Master Brief note where it applies (e.g. Note 1.18).
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Guardrail (must fix before sharing)
+        - Missing from the brief
+        - Accuracy or source
+        - Presentation
+    validations:
+      required: true
