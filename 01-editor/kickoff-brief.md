@@ -61,3 +61,13 @@ Private GitHub repo `aidansears95-pixel/perth-civic-study` (local copy `/workspa
 ## Repo rules (added 15 Nov, after wave 1)
 - The shared computer has one working tree. Commit only your own paths: `git add <your-folder>` then `git commit -m "..." -- <your-folder>` (plus `sources/source-log.csv` when you add sources). Never use `git add -A` or `git commit -a`.
 - Only PERTH-07 assigns master S-numbers and edits `sources/source-log.csv`. Authors must not edit the log or continue from the last S-number: use provisional IDs (e.g. P09-nn) in drafts and flag them in your HANDOFF for PERTH-07 to assign.
+
+## Amendment A1: Note 1.12 (approved by Aidan, 17 Nov 2026)
+Note 1.12 previously barred link counts, rankings and centrality for left-side groups. It is amended so the left side gets the same connection mapping as the right side (Section 6). Link counts and a "most connected" ranking are allowed, under these conditions:
+- They are at the organisation level only and come from public sources only.
+- Individuals are named only in their public roles, with no person-level centrality for private individuals.
+- Section 7 stays descriptive, and no action in Section 8 or elsewhere targets left-side groups.
+- No ongoing monitoring or group-watching indicators on lawful groups (Note 1.18 is unchanged).
+- No group is framed as a node to disrupt, isolate or counter.
+
+PERTH-07 checks any left-side network graphic or table against these conditions before it reaches the Editor. Any wording in Sections 2 and 7 and Appendices F and H that cites the old Note 1.12 limit is updated in fix round 1.
