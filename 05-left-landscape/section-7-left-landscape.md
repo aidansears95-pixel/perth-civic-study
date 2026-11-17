@@ -5,7 +5,7 @@
 Prepared by PERTH-05 Left-Side Landscape Analyst. Compiled 15 November 2026 (AWST, Perth). CR-003 fixes applied 16 November 2026 (AWST). Fix round 1 (guardrails, issue #2) applied 16 November 2026 (AWST). All dates are AWST. Position stated **as at 15 November 2026**.
 Main Key Question: **KQ6**. Secondary tags (KQ2, KQ8 and others) are shown only where they genuinely apply.
 
-**Changes in this draft (fix round 1, guardrails).** Table 7.10b (link counts per organisation) deleted (Note 1.12). Left-side indicators deleted; issue indicators handed to PERTH-04 for Appendix C.1 (Note 1.18). Unsuccessful 2025 candidates no longer named. Eleven office-holder rows that could not be confirmed on a current official page removed from 7.9, for PERTH-07 to restore once verified. Street addresses removed from 7.1, 7.4, 7.8 and Appendix D. See `HANDOFF-PERTH-05-fix-round-1.md`.
+**Changes in this draft (fix round 1, guardrails).** Table 7.10b (link counts) kept under Amendment A1 to Note 1.12 (17 Nov 2026); PERTH-07 checks it against A1's conditions. Left-side indicators deleted; issue indicators handed to PERTH-04 for Appendix C.1 (Note 1.18). Unsuccessful 2025 candidates no longer named. Eleven office-holder rows that could not be confirmed on a current official page removed from 7.9, for PERTH-07 to restore once verified. Street addresses removed from 7.1, 7.4, 7.8 and Appendix D. See `HANDOFF-PERTH-05-fix-round-1.md`.
 
 **Changes in this draft (CR-003).** F01 applied (prospective Balga candidate removed; Northern-suburbs cell rewritten; 7.11 coverage now four of six, no N). F02 applied (ward percentages cited as FACT to [S009]; "low-turnout wards" dropped). F03 applied (7.11 Assessment label; Reader band is not source confidence; FOPWA and Invasion Day reach-4 caveat). F04 applied (7.14 retitled). F05 partly applied (Wikipedia no longer treated as the primary cite for the Secret Harbour Greens primary; the figure was not re-derived from [S005] / CR-004 this pass). F06 applied (LC seats and AJP totals cited to [S022]; [S024] kept only as a finding aid for the contested left-of-Labor placement). F07 applied (Wainwright "national co-convenor" marked CLAIM). F08 applied (FOPWA office-holder descriptions dated; row since removed in fix round 1). F09 applied (Rikki Hendon cited to the UnionsWA "Our team" page [S231], logged by PERTH-07). F10 applied (WA Socialists secretary marked unverified; row since removed in fix round 1). F11 applied (unconfirmed 7.9 roles marked unverified). F12 applied (Curtin not placed wholly in Inner Perth). F13 applied (Appendix D wording). F14 applied (7.12 statutory rows labelled as recorded on the October extracts). F15 applied (no further text change beyond the F03 reach-4 caveat). F16 applied (Fremantle 0.95% dropped; 970 votes retained). Section 7 remains descriptive only: no recommendations, tactics or inferred motives.
 
@@ -216,6 +216,48 @@ The table lists public roles as stated in the sources. It has no biographies or 
 | E9 | 11 Oct | Global Day for Gaza | FOPWA; Unionists for Palestine WA (promoted by UnionsWA) | [S032] |
 | E10 | 15 Nov | Rally, Russell Square | Jews for Palestine WA; FOPWA | [S043] |
 | E11 | 5 Oct | Land Forces community day, Boorloo Activist Centre | WA Anti-War Collective; Wage Peace – Disrupt War | [S113] |
+
+**Table 7.10b. Link count per organisation** (distinct partner organisations; counted from Table 7.10a plus the structural ties listed)
+
+| Organisation | Co-hosted events | Co-host partners (n) | Structural ties (n) | Total distinct links | Partners |
+|---|---|---|---|---|---|
+| IPAN (WA) | E2, E4, E6, E6b, E7 | 14 | 0 | 14 | CPA – Perth Branch; Extinction Rebellion WA; FOPWA; Grandparents for Climate Action / Voices for Climate; Nuclear Free WA; Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades); Red Spark; Right to Protest WA; Socialist Alliance WA; Stop AUKUS WA; Students for Palestine WA; The Greens (WA); Unionists for Palestine WA; WA Anti-War Collective |
+| Stop AUKUS WA | E2, E4, E6, E6b, E7 | 14 | 0 | 14 | CPA – Perth Branch; Extinction Rebellion WA; FOPWA; Grandparents for Climate Action / Voices for Climate; IPAN (WA); Nuclear Free WA; Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades); Red Spark; Right to Protest WA; Socialist Alliance WA; Students for Palestine WA; The Greens (WA); Unionists for Palestine WA; WA Anti-War Collective |
+| Nuclear Free WA | E2, E4, E6, E7 | 13 | 0 | 13 | CPA – Perth Branch; Extinction Rebellion WA; FOPWA; IPAN (WA); Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades); Red Spark; Right to Protest WA; Socialist Alliance WA; Stop AUKUS WA; Students for Palestine WA; The Greens (WA); Unionists for Palestine WA; WA Anti-War Collective |
+| WA Anti-War Collective | E6b, E7, E11 | 10 | 0 | 10 | Extinction Rebellion WA; FOPWA; Grandparents for Climate Action / Voices for Climate; IPAN (WA); Nuclear Free WA; Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades); Right to Protest WA; Stop AUKUS WA; Students for Palestine WA; Wage Peace – Disrupt War |
+| Socialist Alliance WA | E1, E4, E5 | 8 | 2 | 10 | Boorloo Activist Centre (hub) (S); CPA – Perth Branch; Green Left (S); IPAN (WA); Nuclear Free WA; Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades); Red Spark; Stop AUKUS WA; The Greens (WA); WA Socialists |
+| FOPWA | E3, E7, E9, E10 | 9 | 0 | 9 | Extinction Rebellion WA; IPAN (WA); Jews for Palestine WA; Nuclear Free WA; Right to Protest WA; Stop AUKUS WA; Students for Palestine WA; Unionists for Palestine WA; WA Anti-War Collective |
+| Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades) | E4, E6, E6b | 8 | 0 | 8 | CPA – Perth Branch; Grandparents for Climate Action / Voices for Climate; IPAN (WA); Nuclear Free WA; Red Spark; Socialist Alliance WA; Stop AUKUS WA; WA Anti-War Collective |
+| Extinction Rebellion WA | E7 | 7 | 0 | 7 | FOPWA; IPAN (WA); Nuclear Free WA; Right to Protest WA; Stop AUKUS WA; Students for Palestine WA; WA Anti-War Collective |
+| Right to Protest WA | E7 | 7 | 0 | 7 | Extinction Rebellion WA; FOPWA; IPAN (WA); Nuclear Free WA; Stop AUKUS WA; Students for Palestine WA; WA Anti-War Collective |
+| Students for Palestine WA | E7 | 7 | 0 | 7 | Extinction Rebellion WA; FOPWA; IPAN (WA); Nuclear Free WA; Right to Protest WA; Stop AUKUS WA; WA Anti-War Collective |
+| The Greens (WA) | E1, E2 | 6 | 1 | 7 | ETU WA (S); IPAN (WA); Nuclear Free WA; Socialist Alliance WA; Stop AUKUS WA; Unionists for Palestine WA; WA Socialists |
+| CPA – Perth Branch | E4, E5 | 6 | 0 | 6 | IPAN (WA); Nuclear Free WA; Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades); Red Spark; Socialist Alliance WA; Stop AUKUS WA |
+| Red Spark | E4 | 6 | 0 | 6 | CPA – Perth Branch; IPAN (WA); Nuclear Free WA; Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades); Socialist Alliance WA; Stop AUKUS WA |
+| Unionists for Palestine WA | E2, E3, E9 | 6 | 0 | 6 | FOPWA; IPAN (WA); Jews for Palestine WA; Nuclear Free WA; Stop AUKUS WA; The Greens (WA) |
+| Grandparents for Climate Action / Voices for Climate | E6b | 4 | 0 | 4 | IPAN (WA); Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades); Stop AUKUS WA; WA Anti-War Collective |
+| WA Socialists | E1 | 2 | 1 | 3 | Socialist Alliance WA; Socialist Alternative (S); The Greens (WA) |
+| Community Legal WA | — | 0 | 3 | 3 | Circle Green (S); SCALES (S); Street Law Centre WA (S) |
+| Jews for Palestine WA | E3, E10 | 2 | 0 | 2 | FOPWA; Unionists for Palestine WA |
+| Circle Green | — | 0 | 2 | 2 | Community Legal WA (S); Make Renting Fair WA (S) |
+| SCALES | — | 0 | 2 | 2 | Community Legal WA (S); HRLC (S) |
+| Socialist Alternative | — | 0 | 2 | 2 | Red Flag (S); WA Socialists (S) |
+| ILPS Australia | E8 | 1 | 0 | 1 | Migrante Perth |
+| Migrante Perth | E8 | 1 | 0 | 1 | ILPS Australia |
+| Wage Peace – Disrupt War | E11 | 1 | 0 | 1 | WA Anti-War Collective |
+| ALSWA | — | 0 | 1 | 1 | Boorloo Aboriginal Alliance (S) |
+| Boorloo Aboriginal Alliance | — | 0 | 1 | 1 | ALSWA (S) |
+| Boorloo Activist Centre (hub) | — | 0 | 1 | 1 | Socialist Alliance WA (S) |
+| ETU WA | — | 0 | 1 | 1 | The Greens (WA) (S) |
+| Green Left | — | 0 | 1 | 1 | Socialist Alliance WA (S) |
+| HRLC | — | 0 | 1 | 1 | SCALES (S) |
+| Make Renting Fair WA | — | 0 | 1 | 1 | Circle Green (S) |
+| Red Flag | — | 0 | 1 | 1 | Socialist Alternative (S) |
+| Street Law Centre WA | — | 0 | 1 | 1 | Community Legal WA (S) |
+| UnionsWA | — | 0 | 1 | 1 | WA Labor (S) |
+| WA Labor | — | 0 | 1 | 1 | UnionsWA (S) |
+
+*Note:* E11 is the 5 Oct community day (WA Anti-War Collective; Wage Peace – Disrupt War) [S113]. (S) marks a structural tie rather than co-hosting. Counts are dominated by the 6 Oct co-host list (E7), because one shared event links every co-host to every other. Counts reflect only the sources checked. Groups that mainly post on social media may be under-counted. Counts describe public co-hosting only; they are not a measure of size, influence or importance.
 
 **Structural ties (FACT unless marked):**
 - Socialist Alliance WA and Green Left (publisher link; CLAIM per Labor Tribune, and Resistance Books) [S089, S149].

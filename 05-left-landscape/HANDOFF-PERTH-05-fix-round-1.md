@@ -4,16 +4,16 @@
 - **To:** PERTH-07 Fact-Checker (check, CR-009); PERTH-04 Right-Side Network Analyst (issue indicators); PERTH-01 Editor-in-Chief (status)
 - **Version:** v1.2-draft-05-2026-11-16, fix round 1
 - **Status:** ready for fact-check
-- **Issue:** part of #2 (items 1, 2, 3, 4 and 5 done; items 6 and 7 remain with PERTH-05)
+- **Issue:** part of #2 (items 2, 3, 4 and 5 done; item 1 kept under Amendment A1; items 6 and 7 remain with PERTH-05)
 - **Delivered:** `05-left-landscape/section-7-left-landscape.md`
 - **Key Questions covered:** KQ6 (unchanged)
 - **Sources used:** existing S-IDs only; no new sources, no source-log rows changed
 - **Confidence:** unchanged for the findings that remain
-- **Legitimate-use test:** passed. The fixes remove material that failed it (watch-list indicators on lawful groups) or that broke Note 1.12 (link counts).
+- **Legitimate-use test:** passed. The fixes remove material that failed it (watch-list indicators on lawful groups). Table 7.10b (link counts) is kept under Amendment A1 to Note 1.12 (approved 17 Nov 2026).
 
 ## What changed
 
-1. **7.10:** Table 7.10b (link count per organisation) and its note deleted. Counting organisations' links and ranking them breaks Note 1.12. Table 7.10a, the structural ties, and the promotion, divergence and venue-only notes are kept.
+1. **7.10:** Table 7.10b (link count per organisation) is **kept**. A first pass deleted it under the old Note 1.12; Amendment A1 (17 Nov 2026) now allows organisation-level link counts and a "most connected" ranking, so it is restored with one added caveat (counts describe public co-hosting only, not size or importance). PERTH-07: check it against A1's conditions.
 2. **Appendix C (left-side):** deleted. Former C-L1 to C-L4 and C-L10 to C-L12 watched lawful groups rather than issues (Note 1.18); C-L4 also duplicated C3. Former C-L5 to C-L9 are issue indicators and are handed to PERTH-04 below.
 3. **People:** unsuccessful 2025 candidates (council and federal) are no longer named in 7.1, 7.2 or 7.9; ward results now read "a WA Socialists-aligned candidate". The note naming a person who did not stand in Balga is deleted. Names were also removed from the CR-003 change notes.
 4. **7.9:** eleven office-holder rows marked unverified were removed (listed below for PERTH-07).
