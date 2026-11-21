@@ -16,8 +16,9 @@ Errors (block a pull request):
   PRIVACY    An email address or personal phone number appears in study text.
   PAST-ED    Study text mentions an earlier edition or draft of this study, or cites one
              ([S020], [S021]). This is the first public release (Amendment A3, 22 Nov 2026).
-  BOT-NAME   Study text names a drafting bot (PERTH-01 to PERTH-09). The published
-             edition uses role descriptions or "the study team" (Amendment A3, 22 Nov 2026).
+  BOT        Study text mentions the drafting bots: a bot code (PERTH-01 to PERTH-09), a bot
+             role ("the Editor", "Fact-Checker", "Area Profile Analyst" ...) or "bots". The
+             published edition does not mention them (Amendment A3, 22 Nov 2026).
 
 Warnings (shown, never block):
   URL        A cited source has no web address in the source log.
@@ -80,8 +81,14 @@ PAST_ED = re.compile(
     r"\b\d{1,2} Nov(?:ember)?(?: 2026)? draft\b|\binherited\b|\bnot a reprint\b",
     re.IGNORECASE,
 )
-BOT_NAME = re.compile(r"\bPERTH-0[1-9]\b")  # not "Grok": that is also Curtin's student magazine
-DRAFT_HEADER = re.compile(r"^\*\*Version 1\.2-draft-")  # working-file header line, removed at assembly
+# Bot codes, bot role titles and "bots". Version strings (1.2-draft-PERTH-0N) are working metadata, dropped at release.
+# "Grok" is not flagged: Section 7 cites Grok, Curtin's student magazine.
+BOT = re.compile(
+    r"(?<!draft-)\bPERTH-0[1-9]\b|\bEditor\b|[Ff]act-[Cc]hecker|\bSource Librarian\b|\bEngagement Planner\b|\bVisual Producer\b|"
+    r"\b(?:Area Profile|Gap|Right-Side Network|Left-Side Landscape|Economic and Cultural) Analyst\b|\bbots?\b"
+)
+# Published appendices kept by the fact-check (Appendices E and I) get the A3 checks too.
+PUBLISHED_07 = re.compile(r"^07-fact-check/appendix-[^/]*\.md$")
 PAST_ED_SOURCES = {"020", "021"}  # files of earlier editions of this study
 # Working files that may record history: they are not part of the published edition.
 # HANDOFF blocks at the end of a draft are skipped too (they are removed at assembly).
@@ -179,25 +186,14 @@ def check_file(path, sources, out):
                         url_warned.add(sid)
                         out.add("warning", "URL", relpath, n, f"{sid} has no web address in the source log ({(row.get('url') or 'blank').strip()}).")
 
+    if folder in STUDY_DIRS or PUBLISHED_07.match(relpath):
+        check_release(relpath, lines, out)
+
     if folder not in STUDY_DIRS:
         return
 
     left = left_ranges(relpath, lines)
-    past_ed = not PAST_ED_EXEMPT.search(relpath)
     for n, line in enumerate(lines, 1):
-        if past_ed and HANDOFF_START.match(line):
-            past_ed = False
-        if past_ed:
-            b = BOT_NAME.search(line)
-            if b and not DRAFT_HEADER.match(line):
-                out.add("error", "BOT-NAME", relpath, n, f"Names a drafting bot (\"{b.group(0)}\"). Use the role or \"the study team\"; keep bot codes in HANDOFF blocks and working files (Amendment A3).")
-            m = PAST_ED.search(line)
-            if m:
-                out.add("error", "PAST-ED", relpath, n, f"Mentions an earlier edition or draft (\"{m.group(0)}\"). State the current fact only; verify or remove inherited claims (Amendment A3).")
-            for group in BRACKET.findall(line):
-                if PAST_ED_SOURCES & set(SID.findall(group)):
-                    out.add("error", "PAST-ED", relpath, n, "Cites an earlier edition of this study ([S020]/[S021]). Cite the original public source, or remove the claim (Amendment A3).")
-                    break
         if EMAIL.search(line):
             out.add("error", "PRIVACY", relpath, n, "Email address in study text. Use the organisation's website instead.")
         if PHONE.search(line):
@@ -213,6 +209,26 @@ def check_file(path, sources, out):
         m = S7_ADVICE.search(line)
         if m and not S7_DISCLAIMER.search(line):
             out.add("error", "S7-ADVICE", relpath, n, f"Recommendation or targeting language in Section 7 (\"{m.group(0)}\"). Section 7 is descriptive only.")
+
+
+def check_release(relpath, lines, out):
+    """Amendment A3 (first public release): no earlier editions or drafts, no S020/S021, no mention of the bots.
+    Working files are exempt, and so is everything from a HANDOFF block to the end of a file."""
+    if PAST_ED_EXEMPT.search(relpath):
+        return
+    for n, line in enumerate(lines, 1):
+        if HANDOFF_START.match(line):
+            return
+        b = BOT.search(line)
+        if b:
+            out.add("error", "BOT", relpath, n, f"Mentions the drafting bots (\"{b.group(0)}\"). Use the passive voice or \"the study\"; keep bot codes and roles in HANDOFF blocks and working files (Amendment A3).")
+        m = PAST_ED.search(line)
+        if m:
+            out.add("error", "PAST-ED", relpath, n, f"Mentions an earlier edition or draft (\"{m.group(0)}\"). State the current fact only; verify or remove inherited claims (Amendment A3).")
+        for group in BRACKET.findall(line):
+            if PAST_ED_SOURCES & set(SID.findall(group)):
+                out.add("error", "PAST-ED", relpath, n, "Cites an earlier edition of this study ([S020]/[S021]). Cite the original public source, or remove the claim (Amendment A3).")
+                break
 
 
 def collect(paths, all_files):

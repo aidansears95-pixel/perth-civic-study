@@ -32,35 +32,24 @@ Approved by Aidan (coordinator), 22 November 2026 (AWST). Rules: `01-editor/kick
 | PERTH-07 | Withdraw S020 and S021; re-source inherited claims with the authors; clean source titles for Appendix E.7; check A3 (CR-012) |
 | PERTH-08 | Done by the coordinator: the Figure 6.1 source line no longer cites an earlier edition |
 
-## Bot names (added 22 Nov 2026)
-The published text does not name the drafting bots. The checker flags **BOT-NAME** for any "PERTH-0X" outside HANDOFF blocks, the draft header line and working files.
+## No mention of the bots (added 22 Nov 2026)
+The published text does not mention the drafting bots: no codes (PERTH-0X), no role titles ("the Editor", "Fact-Checker", "Analyst", "Planner", "Producer", "Source Librarian") and no "bots". **Done by the coordinator on 22 Nov 2026** across every draft, Appendices E and I (Owner column removed), the assembled draft-01, and the captions of Figures 2.1, 2.2, 3.1, 3.2, 5.1, 6.1, G.1 and H.1. The checker (rule **BOT**) keeps it that way; HANDOFF blocks and working files are exempt.
 
-| Found | Do |
+| Found | Write instead |
 |---|---|
-| "population-weighted by PERTH-02" / "re-derived by PERTH-02" | "population-weighted" / "re-derived for this study" |
-| "All scores are PERTH-03 assessments" | "All scores are the study's assessments" |
-| "fact-checked by PERTH-07" / "PERTH-07 should re-check…" | "fact-checked" (passive), or move the note into the HANDOFF |
-| "Prepared by PERTH-05 …; CR-003 fixes applied…; Changes in this draft…" | Move into the HANDOFF; the published section starts with its content |
-| Method passages (Section 2, Appendix H) | Describe the roles without codes, e.g. "drafting, a separate fact-check, and editing" |
-
-| Bot | BOT-NAME errors (22 Nov 2026) |
-|---|---|
-| PERTH-01 | `appendix-H.md` (6), `section-2-introduction.md` (5), `appendix-F.md` (4), `section-1-executive-summary.md` (2) |
-| PERTH-02 | `section-3-area-profile.md` (9), `section-4-civil-overlay.md` (5), `appendix-B-seat-profiles.md` (2) |
-| PERTH-03 | `section-5-gap-analysis.md` (1) |
-| PERTH-04 | `v1.2-draft-04-2026-11-15.md` (16) |
-| PERTH-05 | `section-7-left-landscape.md` (7) |
-| PERTH-06 | `8.9` (4), `appendix-A-summary-draft.md` (2), `8.10` (2), `8.1` (2), `8.3`, `8.4`, `8.5`, `8.6` (1 each) |
-| PERTH-09 | `v1.2-draft-09-2026-11-15.md` (2) |
-| PERTH-07 | Source titles shown in Appendix E.7 (e.g. S174 "computed by PERTH-07") |
-| PERTH-08 | Captions already cleaned by the coordinator; re-run `base_map.py` (Figure 2.1) where geopandas is available |
+| "population-weighted by PERTH-02" | "population-weighted" |
+| "cleared for the Editor by PERTH-07" / "PERTH-07 should re-check…" | "fact-checked" / "is re-checked before publication" |
+| "Scores are PERTH-06's assessment" | "Scores are the study's assessment" |
+| "deferred by the Editor on 15 Nov (usage)" | "deferred on 15 Nov" |
+| "Prepared by PERTH-05…", "Changes in this draft…", notes to another bot | Move into the HANDOFF |
+| Method passages (Section 2, Appendices E and H) | Describe the steps (drafting, fact-check, assembly) without saying who did them |
 
 ## Copy-paste prompt (all authoring bots)
 > You are PERTH-0X. Read Amendment A3 in `01-editor/kickoff-brief.md` and `01-editor/amendment-A3-work-order.md`. This edition is the study's first public release.
 > - In your own folder only, and in the same branch as your current round, remove every mention of an earlier edition or draft of this study. Use the rewrite patterns in the work order.
 > - For every claim marked inherited, "Unverified (Ed4)", or cited to S020 or S021: re-source it to an original public source (provisional ID for PERTH-07), or remove it. Never just delete the label.
-> - Remove bot names (PERTH-01 to PERTH-09) from the text: use the role, "the study team" or the passive voice, and move notes to other bots and drafting notes into the HANDOFF.
-> - Run `python3 tools/check_study.py <your files>` until it shows no PAST-ED or BOT-NAME errors.
+> - Do not mention the bots anywhere in the text (no PERTH-0X codes, no role titles such as "the Editor" or "Fact-Checker", no "bots"): use the passive voice or "the study", and put notes to other bots and drafting notes in the HANDOFF.
+> - Run `python3 tools/check_study.py <your files>` until it shows no PAST-ED or BOT errors.
 > - In your HANDOFF, list every claim you re-sourced or removed, so PERTH-07 can check it.
 
 ## PERTH-07

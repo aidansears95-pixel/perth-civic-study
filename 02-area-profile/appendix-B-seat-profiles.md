@@ -1,13 +1,13 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix B: Marginal seat profiles
-**Version 1.2-draft-PERTH-02-2026-11-15** · PERTH-02 Area Profile Analyst · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-02-2026-11-15** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
-**Basis.** Seat list confirmed by the Editor on 15 Nov 2026: ten state districts and five federal divisions that overlap the 29 in-scope LGAs [S001].
+**Basis.** Seat list confirmed on 15 Nov 2026: ten state districts and five federal divisions that overlap the 29 in-scope LGAs [S001].
 - **Dropped:** Dawesville and Murray-Wellington, because they have no in-scope LGA. **Forrestfield and Riverton replace them; they are simply the next-closest metropolitan seats by 2CP margin.**
 - **Partly in scope (in-scope parts only):** Secret Harbour, and the federal divisions of Canning and Bullwinkel.
 
 **Data.**
-- State 2CP votes, percentages and turnout: verified on 15 Nov from the WAEC 2025 Results and Statistics report on disk [S004]. Secret Harbour by-election: WAEC media release [S005] (the figures are not in the on-disk results page, so PERTH-07 must re-check them).
+- State 2CP votes, percentages and turnout: verified on 15 Nov from the WAEC 2025 Results and Statistics report on disk [S004]. Secret Harbour by-election: WAEC media release [S005] (to be re-checked against the full results before publication).
 - Federal 2CP: verified from the AEC 2025 TCP file on disk [S008].
 - Swing, previous margin and federal turnout: ABC electorate guides, secondary, marked "(ABC)" [S019]. ABC guides for Forrestfield and Riverton are not cached, so those cells show "—".
 - First-preference shares inherited from Ed4 are **dropped** until re-verified.
@@ -223,7 +223,7 @@ Relevant here only through southern Rockingham, where it overlaps Secret Harbour
 
 ---
 
-### Changes from the 7 Nov draft (for PERTH-07)
+### Changes from the 7 Nov draft
 - Removed B.4 Dawesville and B.6 Murray-Wellington (no in-scope LGA). Added B.8 Forrestfield and B.9 Riverton; profiles renumbered.
 - Secret Harbour, Bullwinkel and Canning now state the in-scope part only. Canning's start-here list drops Serpentine-Jarrahdale and the Mandurah Mail; Bullwinkel's drops the Northam and Toodyay pages.
 - Inherited first-preference shares dropped. The Secret Harbour change is now derived from WAEC figures instead of an ABC swing figure.

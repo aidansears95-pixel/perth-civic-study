@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix E: Methods, Grading and Verification
-**Version 1.2** · PERTH-07 Fact-Checker and Source Librarian · issued Monday 16 November 2026 (AWST, UTC+8)
+**Version 1.2** · issued Monday 16 November 2026 (AWST, UTC+8)
 
 This appendix records the methods, source grading and verification practice used in Version 1.2. It expands the earlier working file (E-D1 and E-D2 only). Those decision IDs are retained, because Appendices F and H refer to them. No new research was undertaken for this issue; the text restates practice already recorded in CHECK REPORTs CR-001 to CR-008, their re-checks, the assembly re-check, and the master source log (`sources/source-log.csv`).
 
@@ -48,13 +48,13 @@ A section may carry mixed confidence. For example, Secret Harbour percentages, t
 
 **Source-log fields.** Each row in `sources/source-log.csv` carries: `id`, `title`, `publisher`, `url`, `date_published`, `date_accessed`, `reliability`, `credibility`, `used_in` and `added_by`.
 
-**S-number rules.** Only PERTH-07 assigns S-numbers and edits the source log. Authors must not edit the log. The log for this edition runs S001–S242.
+**S-number rules.** S-numbers are assigned centrally in one master source log. The log for this edition runs S001–S242.
 
 Duplicates are flagged rather than deleted: S220 is marked "DUPLICATE of S169 — do not cite; use [S169]"; S168 is the same ACNC dataset as S063 and either may be cited. Provisional IDs (for example P01-nn, P04-nn, P06-nn) are replaced by master S-IDs before publication. Citations in the study use only logged `[Snnn]` IDs; [S220] is not cited as a source.
 
 ## E.3 Verification workflow
 
-Specialists draft their sections and hand them to PERTH-07. PERTH-07 issues a CHECK REPORT. Findings are graded Critical, Major or Minor. The author applies the required fixes in that author's own files only (authors do not edit the source log). PERTH-07 then re-checks the changed lines, and only then does the section go to the Editor (PERTH-01). Assembly consistency is checked after reassembly. A final consistency pass was run on the reassembled draft (CR-008).
+Each section is checked after drafting, and the findings are graded Critical, Major or Minor. Required fixes are applied, the changed lines are re-checked, and only then is the section cleared for assembly. Assembly consistency is checked after reassembly. A final consistency pass was run on the reassembled draft (CR-008).
 
 Each CHECK REPORT records the commit checked, a verdict, priority or standing-standard tests, findings with required fixes, remaining open questions, and a HANDOFF. Later light checks (CR-005, CR-006, CR-007 and CR-008) tested consistency with already-cleared figures and did not re-derive every earlier number from primary returns. Reports and re-checks live in this folder.
 
@@ -86,18 +86,18 @@ Each CHECK REPORT tests the standing standards of the study. Public sources only
 
 ### E-D1. "Individuals, aggregated" (Section 6.10)
 
-- **Status:** Adopted by PERTH-01 Editor-in-Chief, 15 Nov 2026 (AWST). Proposed in CR-002 (finding F02).
+- **Status:** Adopted 15 Nov 2026 (AWST). Proposed in CR-002 (finding F02).
 - **Definition:** Itemised lines on the Liberal Party (W.A. Division) FY2024–25 AEC detailed-receipts return where the counterparty is a natural person or a trust. Trading names that are not clearly persons are excluded, and the excluded names are listed.
 - **Result under D1:** $591,985 (18 "Donation Received" lines, including one $20,000 family-trust line; $571,985 without the trust). It replaces the draft's $616,985, which had counted a company line recorded under the misspelt name "Austtralian Gypsum" ($25,000, spelling as in the AEC record) as an individual.
 - **Reproduction:** `07-fact-check/CR-002-funding-check.py`. The script prints totals only and no donor names.
-- **Presentation rule:** individual donors are never named (people rule). Section 6.10 states D1 in a footnote (PERTH-04).
+- **Presentation rule:** individual donors are never named (people rule). Section 6.10 states D1 in a footnote.
 
 ### E-D2. Naming corporate donors (Section 6.10)
 
-- **Status:** Adopted by PERTH-01, 15 Nov 2026 (AWST).
+- **Status:** Adopted 15 Nov 2026 (AWST).
 - **Rule:** Private investment companies that are disclosed donors on a public AEC return (e.g. Yandal Investments, Fry Holdings, Khaki Investments) may be named. Give only the entity name, the amount and the AEC source. Do not name, guess at or link to the people behind them, and draw no inference about motive. This rule serves KQ5 (how the network is funded).
 
-The Editor's decision on those three entities is as stated in E-D2: give only the entity name, the amount and the AEC source [S073]. Do not name, guess at or link to the people behind them, and draw no inference about motive.
+The decision on those three entities is as stated in E-D2: give only the entity name, the amount and the AEC source [S073]. Do not name, guess at or link to the people behind them, and draw no inference about motive.
 
 ### Other method decisions recorded in the CHECK REPORTs
 

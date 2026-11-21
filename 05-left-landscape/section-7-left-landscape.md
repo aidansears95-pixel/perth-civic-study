@@ -2,12 +2,12 @@
 
 **Greater Perth Civic Area Study and Engagement Plan**
 **Version 1.2-draft-PERTH-05-2026-11-16**
-Prepared by PERTH-05 Left-Side Landscape Analyst. Compiled 15 November 2026 (AWST, Perth). CR-003 fixes applied 16 November 2026 (AWST). Fix round 1 (guardrails, issue #2) applied 16 November 2026 (AWST). All dates are AWST. Position stated **as at 15 November 2026**.
+Compiled 15 November 2026 (AWST, Perth). CR-003 fixes applied 16 November 2026 (AWST). Fix round 1 (guardrails, issue #2) applied 16 November 2026 (AWST). All dates are AWST. Position stated **as at 15 November 2026**.
 Main Key Question: **KQ6**. Secondary tags (KQ2, KQ8 and others) are shown only where they genuinely apply.
 
-**Changes in this draft (fix round 1, guardrails).** Table 7.10b (link counts) kept under Amendment A1 to Note 1.12 (17 Nov 2026); PERTH-07 checks it against A1's conditions. Left-side indicators deleted; issue indicators handed to PERTH-04 for Appendix C.1 (Note 1.18). Unsuccessful 2025 candidates no longer named. Eleven office-holder rows that could not be confirmed on a current official page removed from 7.9, for PERTH-07 to restore once verified. Street addresses removed from 7.1, 7.4, 7.8 and Appendix D. See `HANDOFF-PERTH-05-fix-round-1.md`.
+**Changes in this draft (fix round 1, guardrails).** Table 7.10b (link counts) kept under Amendment A1 to Note 1.12 (17 Nov 2026); it is checked against A1's conditions. Left-side indicators deleted; issue indicators moved to Appendix C.1 (Note 1.18). Unsuccessful 2025 candidates no longer named. Eleven office-holder rows that could not be confirmed on a current official page removed from 7.9, to be restored once verified. Street addresses removed from 7.1, 7.4, 7.8 and Appendix D.
 
-**Changes in this draft (CR-003).** F01 applied (prospective Balga candidate removed; Northern-suburbs cell rewritten; 7.11 coverage now four of six, no N). F02 applied (ward percentages cited as FACT to [S009]; "low-turnout wards" dropped). F03 applied (7.11 Assessment label; Reader band is not source confidence; FOPWA and Invasion Day reach-4 caveat). F04 applied (7.14 retitled). F05 partly applied (Wikipedia no longer treated as the primary cite for the Secret Harbour Greens primary; the figure was not re-derived from [S005] / CR-004 this pass). F06 applied (LC seats and AJP totals cited to [S022]; [S024] kept only as a finding aid for the contested left-of-Labor placement). F07 applied (Wainwright "national co-convenor" marked CLAIM). F08 applied (FOPWA office-holder descriptions dated; row since removed in fix round 1). F09 applied (Rikki Hendon cited to the UnionsWA "Our team" page [S231], logged by PERTH-07). F10 applied (WA Socialists secretary marked unverified; row since removed in fix round 1). F11 applied (unconfirmed 7.9 roles marked unverified). F12 applied (Curtin not placed wholly in Inner Perth). F13 applied (Appendix D wording). F14 applied (7.12 statutory rows labelled as recorded on the October extracts). F15 applied (no further text change beyond the F03 reach-4 caveat). F16 applied (Fremantle 0.95% dropped; 970 votes retained). Section 7 remains descriptive only: no recommendations, tactics or inferred motives.
+**Changes in this draft (CR-003).** F01 applied (prospective Balga candidate removed; Northern-suburbs cell rewritten; 7.11 coverage now four of six, no N). F02 applied (ward percentages cited as FACT to [S009]; "low-turnout wards" dropped). F03 applied (7.11 Assessment label; Reader band is not source confidence; FOPWA and Invasion Day reach-4 caveat). F04 applied (7.14 retitled). F05 partly applied (Wikipedia no longer treated as the primary cite for the Secret Harbour Greens primary; the figure was not re-derived from [S005] / CR-004 this pass). F06 applied (LC seats and AJP totals cited to [S022]; [S024] kept only as a finding aid for the contested left-of-Labor placement). F07 applied (Wainwright "national co-convenor" marked CLAIM). F08 applied (FOPWA office-holder descriptions dated; row since removed in fix round 1). F09 applied (Rikki Hendon cited to the UnionsWA "Our team" page [S231]). F10 applied (WA Socialists secretary marked unverified; row since removed in fix round 1). F11 applied (unconfirmed 7.9 roles marked unverified). F12 applied (Curtin not placed wholly in Inner Perth). F13 applied (Appendix D wording). F14 applied (7.12 statutory rows labelled as recorded on the October extracts). F15 applied (no further text change beyond the F03 reach-4 caveat). F16 applied (Fremantle 0.95% dropped; 970 votes retained). Section 7 remains descriptive only: no recommendations, tactics or inferred motives.
 
 > **Scope and method.** This section describes the public picture of organisations to the left of, or working alongside the left of, WA Labor in the 29-LGA Greater Perth study area. Serpentine-Jarrahdale and the Peel region are out of scope, and Peel-only items are dropped. It is descriptive only. It contains no recommendations, tactics, targeting, vulnerability analysis or inferred motives.
 >
@@ -190,9 +190,9 @@ The table lists public roles as stated in the sources. It has no biographies or 
 | Adam Woodage | State Secretary | ETU WA | [S041] |
 | Matt Roberts | Executive Director | Conservation Council of WA | [S038] |
 
-*Pending verification.* Eleven office-holder rows were removed in fix round 1 (16 Nov 2026) because their roles could not be confirmed on a current official page. PERTH-07 restores any row it verifies (issue #3). Unsuccessful 2025 candidates are not named.
+*Pending verification.* Eleven office-holder rows were removed in fix round 1 (16 Nov 2026) because their roles could not be confirmed on a current official page. Any row verified before publication is restored. Unsuccessful 2025 candidates are not named.
 
-*Not listed:* rank-and-file members, unsuccessful candidates, campus club officers (shown on Guild pages), people named only as defendants, political staffers, and anyone whose role would rest on a name match. Officer lists change often, so PERTH-07 should re-check them before publication.
+*Not listed:* rank-and-file members, unsuccessful candidates, campus club officers (shown on Guild pages), people named only as defendants, political staffers, and anyone whose role would rest on a name match. Officer lists change often, so they are re-checked before publication.
 
 ---
 
@@ -345,7 +345,7 @@ The table lists public roles as stated in the sources. It has no biographies or 
 | 46 | Hub/media | Red Flag | (as above) | — | — | SW |
 | 47 | Hub/media | Partisan | (as above) | — | — | SW |
 
-*Sources:* ratings come from [S157]. Issue and sub-region entries are drawn from the citations in 7.1–7.8 and 7.13. Ratings in square brackets are PERTH-05 assessments for nodes that Ed. 2 did not rate. Labor and Labor Left are context only and are not rated.
+*Sources:* ratings come from [S157]. Issue and sub-region entries are drawn from the citations in 7.1–7.8 and 7.13. Ratings in square brackets are the study's assessments for nodes that Ed. 2 did not rate. Labor and Labor Left are context only and are not rated.
 
 † Score 4 is carried from Ed. 2; the 2025–26 crowd counts in this draft are organiser-side or unverified.
 
@@ -529,7 +529,7 @@ Organisations only. Official websites only; no street addresses. No individual's
 | CARAD | carad.org.au |
 | Green Left; Partisan | greenleft.org.au; partisanmagazine.org |
 
-Websites are as published by each organisation. PERTH-07 should re-check reachability before publication.
+Websites are as published by each organisation. Reachability is re-checked before publication.
 
 ---
 

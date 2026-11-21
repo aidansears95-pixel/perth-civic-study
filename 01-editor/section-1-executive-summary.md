@@ -1,8 +1,8 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Section 1: Executive summary
-**Version 1.2-draft-PERTH-01-2026-11-16** · PERTH-01 Editor-in-Chief · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-01-2026-11-16** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
-**Conventions.** This summary answers Key Questions KQ1–KQ9 from the sections cleared for the Editor by PERTH-07. It introduces no new facts or sources. Citations are to the master log `sources/source-log.csv` ([S001]…). Reader confidence: High / Medium / Low. People are named only in their public roles. Section 7 is described, not used as a target list. No recommended action targets left-side groups.
+**Conventions.** This summary answers Key Questions KQ1–KQ9 from the fact-checked sections. It introduces no new facts or sources. Citations are to the master log `sources/source-log.csv` ([S001]…). Reader confidence: High / Medium / Low. People are named only in their public roles. Section 7 is described, not used as a target list. No recommended action targets left-side groups.
 
 ---
 
@@ -67,7 +67,7 @@ Three lines of effort carry the option: fix directly; build the base and institu
 
 ## 1.3 Open items
 
-Open, monitoring and resolved questions are listed in Appendix I, issued by PERTH-07 on 16 November 2026 (AWST). Source grades remain in the master source log (`sources/source-log.csv`).
+Open, monitoring and resolved questions are listed in Appendix I, issued on 16 November 2026 (AWST). Source grades remain in the master source log (`sources/source-log.csv`).
 
 The High-impact open items in that register are:
 
