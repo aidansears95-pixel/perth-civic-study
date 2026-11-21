@@ -54,7 +54,7 @@ for n, (fc, a, h, mk, lab) in enumerate(LEG):   # manual legend: symbols in Deja
     ax.add_patch(Rectangle((0.66, y), 0.03, 0.03, transform=ax.transAxes, fc=fc, alpha=a, hatch=h, ec=TEXT, lw=0.7))
     if mk: ax.text(0.697, y + 0.015, mk, transform=ax.transAxes, va="center", color=fc, fontsize=10, **SYM)
     ax.text(0.72, y + 0.015, lab, transform=ax.transAxes, va="center", fontsize=8.6)
-plt.tight_layout(rect=(0, 0.12, 1, 1))
-caption(fig, "Figure B.0.", "The 15 Appendix B seats (ten state districts, five federal divisions) ranked by two-candidate-preferred margin. Seat names (S) state, (F) federal.\nSecret Harbour, Bullwinkel and Canning are only partly in scope; vote counts for Secret Harbour are unverified (percentages verified). Listed because members have reason to respond, not as targets.",
+plt.tight_layout(rect=(0, 0.14, 1, 1))
+caption(fig, "Figure B.0.", "The 15 Appendix B seats (ten state districts, five federal divisions) ranked by two-candidate-preferred margin. Seat names (S) state, (F) federal.\nSecret Harbour, Bullwinkel and Canning are only partly in scope; vote counts for Secret Harbour are unverified (percentages verified).\nListed because members have reason to respond, not as targets. Margins computed from rounded 2CP %, so may differ by 0.01 from WAEC (e.g. Fremantle 0.85 v 0.84).",
         "WAEC 2025 State Election results [S004]; WAEC Secret Harbour by-election [S005]; AEC 2025 federal results [S008]; Appendix B Table B.0. KQ2.", y=0.012)
 save_all(fig, "fig-b-0-seats-2cp-margin")

@@ -52,11 +52,13 @@ def draw(ax, bounds, km, label_lgas):
             ax.text(p.x + ox, p.y + oy, str(k), fontsize=13, fontweight="bold", ha="center", va="center",
                     color=BG, bbox=dict(boxstyle="circle,pad=0.25", fc=TEXT, ec=BG, lw=1))
     x0, x1 = ax.get_xlim(); y0, y1 = ax.get_ylim(); bx, by = x0 + (x1-x0)*0.05, y0 + (y1-y0)*0.04
+    if km < 20:  # issue #6: detail-panel scale bar sits below the map frame, clear of the Fremantle label
+        by = y0 - (y1-y0)*0.045
     seg = km * 500
-    ax.add_patch(Rectangle((bx, by), seg, (y1-y0)*0.008, fc=TEXT, ec=TEXT))
-    ax.add_patch(Rectangle((bx+seg, by), seg, (y1-y0)*0.008, fc="white", ec=TEXT))
+    ax.add_patch(Rectangle((bx, by), seg, (y1-y0)*0.008, fc=TEXT, ec=TEXT, clip_on=False))
+    ax.add_patch(Rectangle((bx+seg, by), seg, (y1-y0)*0.008, fc="white", ec=TEXT, clip_on=False))
     for xx, t in [(bx, "0"), (bx+seg, f"{km//2}"), (bx+2*seg, f"{km} km")]:
-        ax.text(xx, by + (y1-y0)*0.02, t, fontsize=7, ha="center")
+        ax.text(xx, by + (y1-y0)*0.02, t, fontsize=7, ha="center", clip_on=False)
     ax.annotate("N", xy=(0.93, 0.96), xytext=(0.93, 0.86), xycoords="axes fraction", ha="center",
                 fontsize=10, fontweight="bold", arrowprops=dict(arrowstyle="-|>", color=TEXT, lw=1.5))
 

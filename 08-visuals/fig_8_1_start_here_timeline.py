@@ -34,8 +34,9 @@ for i, (lab, spans, ms) in enumerate(ROWS):
         ax.barh(y, (e - s).days, left=s, height=0.5, color=col if sh06 else CAPTION, alpha=0.85 if sh06 else 0.55,
                 hatch="" if sh06 else "", edgecolor=TEXT, lw=0.6, zorder=2)
         ax.text(e, y, MARKS["priority"] if sh06 else "◆", color=col, fontsize=9, va="center", ha="center", zorder=3, **SYM)
-        below = t.startswith("Mundaring")
-        ax.text(s + (e - s) / 2, y - 0.4 if below else y + 0.38, t, ha="center", va="top" if below else "baseline", fontsize=7.6, color=TEXT)
+        below = t.startswith("Canning")  # issue #6: alternate SH-03 labels above/below so they never touch
+        ax.text(s + (e - s) / 2, y - 0.4 if below else y + 0.38, t, ha="center", va="top" if below else "baseline", fontsize=7.6, color=TEXT,
+                bbox=dict(boxstyle="square,pad=0.1", fc=BG, ec="none"), zorder=4)
     for d, t in ms:
         ax.text(d, y, "◆", color=TEXT, fontsize=10, va="center", ha="center", zorder=3, **SYM)
         ax.text(d + (D(2027,1,9) - D(2027,1,1)), y, t, fontsize=7.8, va="center")
