@@ -74,7 +74,7 @@ PERTH-07 checks any left-side network graphic or table against these conditions 
 
 ## Amendment A2: Sector and venture scans in 8.7 and 8.8 (approved by Aidan, 21 Nov 2026)
 Sections 8.7 and 8.8 cover how a group holds money and uses venues, but not what members could start or build. Two new parts are added, owned by PERTH-09. Full work order and copy-paste prompts: `01-editor/amendment-A2-work-order.md`.
-- **8.7 Sector opportunity scan.** The business sectors in the 29 councils where members could start or grow a lawful business, to build the group's own capital and standing. Each sector is scored on a published rubric with sourced evidence, by sub-region (Table 8.7b). The part also covers the legal routes for member enterprise and pooled investment.
+- **8.7 Sector opportunity scan.** The business sectors in the 29 councils where members could start or grow a lawful business, to build the group's own capital and standing. The scan describes where opportunities lie; it does not profile members or their skills. Each sector is scored on a published rubric with sourced evidence, by sub-region (Table 8.7b). The part also covers the legal routes for member enterprise and pooled investment.
 - **8.8 Cultural ventures scan.** The cultural ventures the group could build itself, such as a local newsletter or magazine, a music series, a podcast, publishing, an arts prize, a trades guild or a yearly anchor event. Each venture is scored the same way (Table 8.8b) and set out as a sequence from cheap first steps to long-term assets.
 
 Conditions:

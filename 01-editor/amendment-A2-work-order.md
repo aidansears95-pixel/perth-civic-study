@@ -4,6 +4,8 @@ Approved by Aidan (coordinator), 21 November 2026 (AWST). Summary and conditions
 
 **Why.** Sections 8.7 and 8.8 explain how a group incorporates, holds money, wins grants and books rooms. They do not say which sectors members could build businesses in, or which cultural ventures the group could build itself. A2 adds both, so the study can feed the group's business incubator, leadership work and artistic patronage.
 
+**Scope.** The scans describe where opportunities lie in Greater Perth. They do not profile the group's members or their skills (coordinator decision, 22 November 2026).
+
 **Target edition.** Draft-03. A2 must not hold up PERTH-01's draft-02 reassembly (issue #7).
 
 **Suggested dates.** The coordinator may change these.
@@ -15,8 +17,6 @@ Approved by Aidan (coordinator), 21 November 2026 (AWST). Summary and conditions
 | Figures 8.7 and 8.8 | PERTH-08 | 9 Dec 2026 |
 | CHECK REPORT | PERTH-07 | 12 Dec 2026 |
 | Intake into 8.2 and 8.9; assembly | PERTH-06, PERTH-01 | for draft-03 |
-
-**Open input from the coordinator.** The "Member fit" score needs a short skills profile of the group: rough counts of tradespeople, university students and graduates (with fields), FIFO and mining workers, small-business owners, and anyone with media, music or arts experience. Until it is supplied, score Member fit as **TBC**, leave it out of the total, and rank on the other five criteria.
 
 ---
 
@@ -41,14 +41,13 @@ Score each criterion 1–5, using the anchors below. Values between anchors are 
 |---|---|---|---|
 | **Demand** | WA- or Perth-specific shortage or growth evidence from the last 12 months (e.g. a JSA shortage rating for WA, a State strategy priority, a committed major project) | National evidence only, or evidence older than 12 months | No evidence of unmet demand, or the sector is shrinking |
 | **Ease of entry** | Under about $20,000 to start, first revenue within 3 months, no licence beyond an ABN | $20,000–$150,000, or a licence or accreditation that takes up to 12 months | Over $150,000, or multi-year accreditation, or a security clearance |
-| **Member fit** (TBC until the profile is supplied) | Several members already hold the qualification or experience | The skills can be learned within a year | No member has a relevant background |
 | **Network value** | Daily contact with many households, or regular contact with councils, peak bodies and decision-makers | Regular contact with other businesses | Little local contact |
 | **Durability** | Builds owned assets or recurring contracts | Repeat customers | One-off jobs, easily copied |
 | **Policy resilience** | Private demand; little reliance on government funding or subsidy | Some reliance | Mostly government-funded or subsidy-dependent |
 
-The total is out of 30 (out of 25 while Member fit is TBC). Break ties on Demand, then Ease of entry. The dollar thresholds are rubric anchors set by the coordinator; they are not findings.
+The total is out of 25. Break ties on Demand, then Ease of entry. The dollar thresholds are rubric anchors set by the coordinator; they are not findings.
 
-**Table 8.7b columns:** Sector | Evidence of demand (sourced) | Demand | Ease | Fit | Network | Durability | Resilience | Total | Best sub-region(s) | Way in | Gap and node cross-ref | Confidence | Advice flag
+**Table 8.7b columns:** Sector | Evidence of demand (sourced) | Demand | Ease | Network | Durability | Resilience | Total | Best sub-region(s) | Way in | Gap and node cross-ref | Confidence | Advice flag
 
 ### Starting list to test (the coordinator's hypotheses, not findings)
 1. Housing trades, maintenance, renovation and small builders.
@@ -137,7 +136,7 @@ Only PERTH-07 assigns S-numbers. Use provisional IDs (P02-nn, P09-nn) and list t
 ### PERTH-09 Economic and Cultural Analyst
 > You are PERTH-09. Read `01-editor/kickoff-brief.md` (Amendment A2 and its conditions) and `01-editor/amendment-A2-work-order.md` in full. Work on branch `perth-09/a2-sector-venture-scan`, only in `09-economic-cultural/`. Save the draft as `v1.2-draft-09-[date].md`, keeping the existing 8.7 and 8.8 text and adding the new parts in the places the work order gives.
 > 1. Write **Member enterprise and investment pathways** (8.7) and the **Cultural ventures scan** (8.8, Table 8.8b and the venture sequence) now. These do not need PERTH-02's data.
-> 2. When PERTH-02's HANDOFF arrives, write the **Sector opportunity scan** (8.7, Table 8.7b). Score every sector with the rubric, and put the evidence and source in each row. Score Member fit TBC unless the coordinator has supplied the skills profile in the A2 issue.
+> 2. When PERTH-02's HANDOFF arrives, write the **Sector opportunity scan** (8.7, Table 8.7b). Score every sector with the rubric, and put the evidence and source in each row.
 > 3. Test the starting lists; do not adopt them as findings. Add or drop items with reasons. Give competing explanations where the evidence is mixed.
 > 4. Sectors and venture types only: no named private business or private individual. No boycott, blacklist or venture aimed at any group. Not investment, legal or tax advice; flag every legal point in section 4 of the work order with its official source.
 > 5. End each new part with "What this means for organisers" and up to four start-here candidates (lawful, public-process, achievable from December 2026, and none targeting any group).
@@ -145,7 +144,7 @@ Only PERTH-07 assigns S-numbers. Use provisional IDs (P02-nn, P09-nn) and list t
 
 ### PERTH-08 Visual Producer
 > You are PERTH-08. After PERTH-09's HANDOFF, draw two figures in `08-visuals/` on branch `perth-08/a2-figures`. Follow the round-3 print rules: `figsize=(PRINT_WIDTH_IN, …)`, no `[print]` warnings, and the Classic Formal palette with neutral fills.
-> - **Figure 8.7 Sector opportunity matrix.** x = Ease of entry (1–5), y = Demand (1–5), circle area = Network value, each sector labelled with its total. Note under the figure whether Member fit is TBC.
+> - **Figure 8.7 Sector opportunity matrix.** x = Ease of entry (1–5), y = Demand (1–5), circle area = Network value, each sector labelled with its total.
 > - **Figure 8.8 Cultural venture sequence.** Three columns (0–6 months, 6–18 months, 2–5 years), one box per venture with its Table 8.8b total and the gap it serves.
 > Parse the values from PERTH-09's tables at run time, and assert the totals. Update `08-visuals/README.md`. Open a pull request that references the A2 issue for PERTH-08.
 
