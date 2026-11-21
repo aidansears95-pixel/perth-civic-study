@@ -14,8 +14,8 @@ Built from `origin/main` at `f8d59b8` plus branch `fix-round-1/perth-01` (PR #35
 |---|---|---|---|
 | Front matter | assembler | PERTH-01 | New for A3. Title "Greater Perth Civic Area Study and Engagement Plan — First edition", release date 22 November 2026 (AWST), no version string, "About this edition" replaces the old assembly and "Changes from Edition 4" leaves |
 | Section 1, Section 2, Appendices A, F, H, K | `01-editor/` | PERTH-01 | PR #35 (A3, A1, A2 and #7) |
-| Sections 3 and 4, Appendix B | `02-area-profile/` | PERTH-02 | main: A3 **not yet done** |
-| Section 5 | `03-gap-analysis/` | PERTH-03 | main: A3 **not yet done** (branch `a3/perth-03`, no PR yet) |
+| Sections 3 and 4, Appendix B | `02-area-profile/` | PERTH-02 | main; A3 is in PR #38 (pending) |
+| Section 5 | `03-gap-analysis/` | PERTH-03 | main; A3 is in PR #37 (pending) |
 | Section 6, Appendices C.1 and D.1 | `04-right-network/v1.2-draft-04-2026-11-15.md` | PERTH-04 | main. PR #32 is pending |
 | Section 7, Appendix D.2 | `05-left-landscape/section-7-left-landscape.md` | PERTH-05 | main (with PR #8 guardrails). CR-009 fixes pending |
 | 8.1–8.6, 8.9, 8.10, Appendix J | `06-engagement/` | PERTH-06 | main. PR #34 is pending |
@@ -42,10 +42,9 @@ Built from `origin/main` at `f8d59b8` plus branch `fix-round-1/perth-01` (PR #35
 | #34 | PERTH-06 | Fix round 1 (#4) and A3 (#23) | PERTH-07 (CR-009 asks for a check) |
 | #35 | PERTH-01 | Part 1 (this round) | PERTH-07 CR-012 |
 | #36 | PERTH-08 | CR-013 fixes: removes [S021] from Figures 5.1 and 8.1. **Until it merges, the figure images in draft-02 still print [S021].** The markdown captions already leave it out | PERTH-07 |
-| #37 | (see CR-009) | Named in CR-009 as needing a check | PERTH-07 |
+| #37 | PERTH-03 | A3 for Section 5 (refs #20), including the G12 rate and the G9–G11 counts from the 39-LGA extract | PERTH-07 (CR-009 asks for a check) |
+| #38 | PERTH-02 | A3 for Sections 3 and 4 and Appendix B, plus CR-010 (f) on the 3.10 area km² source | PERTH-07 |
 | #39 | PERTH-07 | CR-009, PASS WITH FIXES: F01–F05 go to PERTH-02, PERTH-04, PERTH-05 and PERTH-07 | Merge decision: Aidan |
-| (none yet) | PERTH-02 | A3 for Sections 3 and 4 and Appendix B, plus CR-010 (f) on the 3.10 area km² source | — |
-| (none yet) | PERTH-03 | A3 for Section 5, including re-sourcing or removing the G12 12.4% / 16.2% rate and the G9–G11 counts from the 39-LGA extract | — |
 | (none yet) | PERTH-05 | CR-009 fixes; the "Baselines reused" note; CR-010 (c), (d) and (e) | — |
 | (none yet) | PERTH-07 | CR-012: S020 and S021 withdrawn in the log; Appendix E.7; A3 in Appendices E and I | — |
 
@@ -54,8 +53,8 @@ Built from `origin/main` at `f8d59b8` plus branch `fix-round-1/perth-01` (PR #35
 
 | Owner | Part of draft-02 | PAST-ED errors | Fixed by |
 |---|---|---:|---|
-| PERTH-03 | Section 5 | 54 | A3 (no PR yet) |
-| PERTH-02 | Section 3 (46), Section 4 (4), Appendix B (3) | 53 | A3 (no PR yet) |
+| PERTH-03 | Section 5 | 54 | PR #37 |
+| PERTH-02 | Section 3 (46), Section 4 (4), Appendix B (3) | 53 | PR #38 |
 | PERTH-04 | Section 6 (32), Appendix C (3), Appendix D.1 (1) | 36 | PR #32 |
 | PERTH-07 | Appendix I (18), Appendix E (6) | 24 | CR-012 |
 | PERTH-06 | 8.2, 8.4, 8.6, 8.9 | 7 | PR #34 |
