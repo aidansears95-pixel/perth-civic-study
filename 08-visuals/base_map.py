@@ -80,7 +80,7 @@ hand.append(Patch(fc="#ECEAE4", ec="white", label="Out of scope (context only, i
 fig.legend(handles=hand, loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 0.075))
 plt.tight_layout(rect=(0, 0.15, 1, 1))
 caption(fig, "Figure 2.1.", "The six approved sub-regions of Greater Perth (29 LGAs, each whole in one sub-region). Small inner, western and adjoining LGAs are labelled in the detail panel. MGA2020 Zone 50; generalised to about 60 m.",
-        "ABS, ASGS Edition 3 Local Government Areas 2024 [S242]; sub-regions as approved 15 Nov 2026; base map by PERTH-08.")
+        "ABS, ASGS Edition 3 Local Government Areas 2024 [S242]; sub-regions as approved 15 Nov 2026.")
 fig.savefig("fig-2-1-subregions-base.png"); fig.savefig("fig-2-1-subregions-base.svg")
 ImageOps.grayscale(Image.open("fig-2-1-subregions-base.png")).save("fig-2-1-subregions-base-greyscale.png")
 print(s.groupby("sub").name.apply(list))

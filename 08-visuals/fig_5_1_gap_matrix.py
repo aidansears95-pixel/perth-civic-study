@@ -47,6 +47,6 @@ for mk, col, lab in [(MARKS["priority"], PRIORITY, "Top five (ranks 1–5; start
     fig.text(lx/10+0.055, 0.115, lab, fontsize=8.6)
     lx += 3.4
 plt.tight_layout(rect=(0, 0.14, 1, 1))
-caption(fig, "Figure 5.1.", "Gap matrix: the 19 gaps by Depth against Breadth (each scored 1–5). Total /25 adds Feasibility, Values fit and inverted Coverage.\nAll scores are PERTH-03 assessments; ties ordered by Depth, then confidence, then Values fit. Shaded: both 4 or more. No gap scores 1 on either axis, so 1 is not shown.",
+caption(fig, "Figure 5.1.", "Gap matrix: the 19 gaps by Depth against Breadth (each scored 1–5). Total /25 adds Feasibility, Values fit and inverted Coverage.\nAll scores are the study's assessments; ties ordered by Depth, then confidence, then Values fit. Shaded: both 4 or more. No gap scores 1 on either axis, so 1 is not shown.",
         "Section 5.4 scoring table; evidence for ranked gaps [S009][S010][S237][S175][S012][S013][S021][S180][S236][S014][S015][S184]. KQ1, KQ3, KQ9.", y=0.012)
 save_all(fig, "fig-5-1-gap-matrix")

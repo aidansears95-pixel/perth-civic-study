@@ -48,9 +48,7 @@ key = wrap_to("Cell: subsections tagged with the KQ / numbered subsections in th
               "subsection is marked as answering the question; it is not a measure of depth. Section 1.1 answers each question in one "
               "paragraph; Figure H.1 is the audit view of the same count.", 6.3, W - 0.3)
 fig.text(0.02, 0.285, key, fontsize=6.3, color=CAPTION, va="top")
-fig.text(0.02, 0.165, wrap_to("Figure 2.2.  Where to find the answer to each Key Question, Sections 3–8 (as at 16 November 2026; Section 7 "
-         "as updated 16 November 2026, fix round 1). Questions shortened from Section 2.1 (approved 15 November 2026). Counted by "
-         "PERTH-08 from the KQ tags in the text. KQ1–KQ9.", 7.4, W - 0.3), fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.012, wrap_to("Source: this study: KQ tags in Sections 3–8 of the cleared draft (final/…-2026-11-16.md) and Section 7 "
-         "(05-left-landscape, PR #8). No external source.", 6.4, W - 0.3), fontsize=6.4, color=CAPTION, va="bottom")
+fig.text(0.02, 0.16, wrap_to("Figure 2.2.  Where to find the answer to each Key Question, Sections 3–8, as at 16 November 2026. Questions "
+         "shortened from Section 2.1 (approved 15 November 2026). Counted from the KQ tags in the text. KQ1–KQ9.", 7.4, W - 0.3), fontsize=7.4, style="italic", color=CAPTION, va="top")
+fig.text(0.02, 0.085, wrap_to("Source: this study's KQ tags in Sections 3–8. No external source.", 6.4, W - 0.3), fontsize=6.4, color=CAPTION, va="top")
 save_all(fig, "fig-2-2-kq-guide")

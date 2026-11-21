@@ -16,6 +16,8 @@ Errors (block a pull request):
   PRIVACY    An email address or personal phone number appears in study text.
   PAST-ED    Study text mentions an earlier edition or draft of this study, or cites one
              ([S020], [S021]). This is the first public release (Amendment A3, 22 Nov 2026).
+  BOT-NAME   Study text names a drafting bot (PERTH-01 to PERTH-09). The published
+             edition uses role descriptions or "the study team" (Amendment A3, 22 Nov 2026).
 
 Warnings (shown, never block):
   URL        A cited source has no web address in the source log.
@@ -78,6 +80,8 @@ PAST_ED = re.compile(
     r"\b\d{1,2} Nov(?:ember)?(?: 2026)? draft\b|\binherited\b|\bnot a reprint\b",
     re.IGNORECASE,
 )
+BOT_NAME = re.compile(r"\bPERTH-0[1-9]\b")  # not "Grok": that is also Curtin's student magazine
+DRAFT_HEADER = re.compile(r"^\*\*Version 1\.2-draft-")  # working-file header line, removed at assembly
 PAST_ED_SOURCES = {"020", "021"}  # files of earlier editions of this study
 # Working files that may record history: they are not part of the published edition.
 # HANDOFF blocks at the end of a draft are skipped too (they are removed at assembly).
@@ -184,6 +188,9 @@ def check_file(path, sources, out):
         if past_ed and HANDOFF_START.match(line):
             past_ed = False
         if past_ed:
+            b = BOT_NAME.search(line)
+            if b and not DRAFT_HEADER.match(line):
+                out.add("error", "BOT-NAME", relpath, n, f"Names a drafting bot (\"{b.group(0)}\"). Use the role or \"the study team\"; keep bot codes in HANDOFF blocks and working files (Amendment A3).")
             m = PAST_ED.search(line)
             if m:
                 out.add("error", "PAST-ED", relpath, n, f"Mentions an earlier edition or draft (\"{m.group(0)}\"). State the current fact only; verify or remove inherited claims (Amendment A3).")
