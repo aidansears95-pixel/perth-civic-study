@@ -93,7 +93,8 @@ This edition is the study's **first public release**. The published text does no
 - **Sources.** S020 and S021 are cited nowhere in the published edition. PERTH-07 marks them withdrawn in the log and leaves them out of Appendix E.7. Unpublished internal compilations are replaced by their original public sources (issue #3).
 - **Title and version.** The published edition is the "First edition", dated at release, with release tag `v1.0`. Working files keep their `Version 1.2-draft-…` lines; PERTH-01 leaves version strings and bot drafting notes out of the published text.
 - **Appendices F and H** describe this edition only. Drop the letter-mapping history, "Changes from Edition 4" and the standing errata list.
+- **No bot names (added 22 Nov 2026).** The published text does not name the drafting bots (PERTH-01 to PERTH-09). Use the role ("the study's fact-check", "the study team") or the passive voice. Bot codes stay in HANDOFF blocks, draft header lines and working files. Notes addressed to another bot ("PERTH-07 should re-check…") and drafting notes ("Changes in this draft…", "fix round 1", check-report codes) move into the HANDOFF.
 - **Working files are exempt:** READMEs, HANDOFF blocks and files, check reports, this brief and its amendments, assembly notes, and hand-over files addressed to another bot. They are not published.
-- **The study checks enforce this (rule PAST-ED).** A pull request that changes a draft fails while that draft still mentions an earlier edition or cites S020 or S021.
+- **The study checks enforce this (rules PAST-ED and BOT-NAME).** A pull request that changes a draft fails while that draft still mentions an earlier edition, cites S020 or S021, or names a drafting bot outside its HANDOFF and header line.
 
 Do the A3 changes in the same branch as each bot's current round (fix round 1 or A2). The goal is that draft-02 is already clean.

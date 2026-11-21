@@ -83,7 +83,7 @@ fig.text(0.02, 0.125, wrap_to("Figure 3.2.  The six sub-regions at a glance: pop
          "contests and turnout, and documented Liberal presence, exactly as in the sub-region cards (3.10.1–3.10.6), Table 4.1 and "
          "Section 6.8. Census 2021 figures stand until the June 2027 release. Study area 2,284,706 residents (Table 2.1). "
          "Descriptive only. KQ1, KQ2, KQ5, KQ8.", 7.4, W - 0.3), fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.01, wrap_to("Source: Section 3.10 cards: ABS ERP 2024–25 [S002]; ABS Census 2021 by LGA, population-weighted by PERTH-02 [S003]; "
+fig.text(0.02, 0.01, wrap_to("Source: Section 3.10 cards: ABS ERP 2024–25 [S002]; ABS Census 2021 by LGA, population-weighted [S003]; "
          "WAEC 2025 local government report, Appendices 2 and 9 [S009]; Table 4.1 OpenStreetMap extract 15 Nov 2026 [S167]; "
          "Section 6.8 [S073][S186][S198][S026][S196].", 6.3, W - 0.3), fontsize=6.3, color=CAPTION, va="bottom")
 save_all(fig, "fig-3-2-subregion-glance")

@@ -22,6 +22,6 @@ ax.set_xlabel("Residents born overseas, Census 2021 (% of residents)")
 ax.xaxis.grid(True, color=RULE, lw=0.6); ax.set_axisbelow(True)
 ax.set_title("Born-overseas share ranges from 30.7% (Western suburbs) to 43.6% (South-eastern suburbs)", loc="left", fontsize=11)
 plt.tight_layout(rect=(0, 0.13, 1, 1))
-caption(fig, "Figure 3.1.", "Residents born overseas by sub-region, Census 2021, population-weighted from ABS LGA data by PERTH-02.\nDashed line: 29-council study area (36.6%). Bar fills and hatching match Figure 2.1. Census 2021 figures stand until the June 2027 release.",
+caption(fig, "Figure 3.1.", "Residents born overseas by sub-region, Census 2021, population-weighted from ABS LGA data.\nDashed line: 29-council study area (36.6%). Bar fills and hatching match Figure 2.1. Census 2021 figures stand until the June 2027 release.",
         "ABS Census 2021 by LGA [S003]; Section 3.4 and sub-region cards 3.10.1–3.10.6. KQ1, KQ6, KQ8.", y=0.015)
 save_all(fig, "fig-3-1-born-overseas")
