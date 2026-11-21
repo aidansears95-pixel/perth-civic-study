@@ -6,10 +6,11 @@
 - **To:** PERTH-07 Fact-Checker; PERTH-01 Editor-in-Chief (PR review; do not merge until checked); PERTH-08 Visual Producer (SH-05 / SH-06 rank change)
 - **Version:** v1.2-draft-06-2026-11-22; file headers on edited drafts: `Version 1.2-draft-PERTH-06-2026-11-22`
 - **Status:** ready for fact-check; pull request opened, not merged
-- **Branch / PR:** `fix-round-1/perth-06` against `main`. **PR:** PR_URL_PLACEHOLDER
+- **Branch / PR:** `fix-round-1/perth-06` against `main`. **PR:** https://github.com/aidansears95-pixel/perth-civic-study/pull/34
 - **Commits (this branch only, `06-engagement/` only):**
   - A3 / issue #23: `7143a9a` — `PERTH-06: A3 remove earlier-edition mentions in Section 8 (#23)`
-  - Fix round 1 / issue #4: (this commit) — `PERTH-06: fix round 1 — 8.10 due diligence and incidents, planning steps, SH-05 (#4)`
+  - Fix round 1 / issue #4: `9e452a1` — `PERTH-06: fix round 1 — 8.10 due diligence and incidents, planning steps, SH-05 (#4)`
+  - HANDOFF PR link filled: (this commit)
 - **Delivered:**
 
   **Issue #23 (Amendment A3) — earlier-edition mentions cleared; no bot names added to section text.**
