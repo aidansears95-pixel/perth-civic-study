@@ -8,7 +8,7 @@ Related files in this folder are the CHECK REPORTs and re-checks, `CR-assembly-r
 
 ## E.1 Purpose and scope
 
-The study area is the 29 local government areas (LGAs) of Greater Perth, grouped in six sub-regions. Peel, Mandurah and Serpentine-Jarrahdale are out of scope. Only public sources are used. Census figures are labelled Census 2021. Edition 4 is a finding aid, not evidence: items that rest only on [S021] are flagged and are not treated as verified study-area facts.
+The study area is the 29 local government areas (LGAs) of Greater Perth, grouped in six sub-regions. Peel, Mandurah and Serpentine-Jarrahdale are out of scope. Only public sources are used. Census figures are labelled Census 2021. Items that have not been verified against an original public source are flagged and are not treated as verified study-area facts.
 
 Study-area boundaries follow the ABS ASGS Edition 3 Local Government Areas 2024 digital boundary files [S242].
 
@@ -40,15 +40,15 @@ Sources are graded on the Admiralty scale: reliability A–F and credibility 1�
 | 5 | Improbable |
 | 6 | Truth cannot be judged |
 
-A combined grade is written as a letter and a number (for example A1, B3). Official and statutory pages used in this edition are typically A1 or A2. Internal compilations cannot, on their own, establish the reliability of the underlying evidence (CR-001, on [S020] and [S021]).
+A combined grade is written as a letter and a number (for example A1, B3). Official and statutory pages used in this edition are typically A1 or A2. Internal compilations cannot, on their own, establish the reliability of the underlying evidence (CR-001).
 
-**Claim confidence.** High, Medium and Low are applied to claims, not to sources. High is used where a figure has been independently confirmed or re-derived from a primary official source. Medium is used where a claim is consistent with the sources but has not been fully re-derived, rests on a secondary report, or is a labelled Assessment. Low is used for inherited, unverified or otherwise flagged items, including Edition 4-only leftovers.
+**Claim confidence.** High, Medium and Low are applied to claims, not to sources. High is used where a figure has been independently confirmed or re-derived from a primary official source. Medium is used where a claim is consistent with the sources but has not been fully re-derived, rests on a secondary report, or is a labelled Assessment. Low is used for unverified or otherwise flagged items, including claims not yet confirmed on an original public source.
 
 A section may carry mixed confidence. For example, Secret Harbour percentages, turnout and the 9 September 2026 declaration are treated as holding on [S005], while the vote counts remain unverified and Medium or Low (OQ-01).
 
-**Source-log fields.** Each row in `sources/source-log.csv` carries: `id`, `title`, `publisher`, `url`, `date_published`, `date_accessed`, `reliability`, `credibility`, `used_in` and `added_by`.
+**Source-log fields.** Each row in `sources/source-log.csv` carries: `id`, `title`, `publisher`, `url`, `date_published`, `date_accessed`, `reliability`, `credibility`, `used_in`, `added_by` and `notes`.
 
-**S-number rules.** S-numbers are assigned centrally in one master source log. The log for this edition runs S001–S242.
+**S-number rules.** S-numbers are assigned centrally in one master source log. The log for this edition runs S001–S243.
 
 Duplicates are flagged rather than deleted: S220 is marked "DUPLICATE of S169 — do not cite; use [S169]"; S168 is the same ACNC dataset as S063 and either may be cited. Provisional IDs (for example P01-nn, P04-nn, P06-nn) are replaced by master S-IDs before publication. Citations in the study use only logged `[Snnn]` IDs; [S220] is not cited as a source.
 
@@ -104,7 +104,7 @@ The decision on those three entities is as stated in E-D2: give only the entity 
 - **s 5.28 threshold (CR-007; applied `6176ad2`).** Official consolidation 07-at0-01 of the *Local Government Act 1995* (WA), currency start 26 June 2026 [S184]. Exact wording of s 5.28(1): a special meeting of the electors of a district is to be held on the request of not less than (a) 300 electors or 5% of the number of electors — whichever is the lesser number; or (b) one-third of the number of council members. The meeting is to be held not more than 35 days after the request is received. The Local Government Amendment and Repeal Bill 2026 (Bill No. 79), as introduced, does not amend s 5.28.
 - **Bill stage (CR-007, CR-008).** The official status of Bill No. 79 is taken from the Parliament of Western Australia Progress of Bills page [S237]. As at 16 November 2026 the bill was introduced, and had its first and second readings, on 14 October 2026; its status is Legislative Assembly Second Reading, not agreed. [S011] and "29 Oct" are not used for the bill stage. Later stages are monitored as OQ-20 in Appendix I.
 - **Top-five scoring (CR-007 challenge review).** SH-01 to SH-05 are retained as the published top five. SH-06 is kept as a December 2026 time-critical companion, to be done regardless of rank. The published formula weights Impact ×3 (Score = 3×I + F + T + C + R). That weighting is sensitive: with equal weights, SH-06 ranks first; with Impact ×2, it ties for first. Impact ×3 is retained, and the sensitivity is disclosed in Section 8.9.
-- **G12 volunteering rate (CR-005, CR-007).** The G12 rate for ages 25–34 remains a 39-LGA Edition 4 figure, cited to [S021], and must not be quoted as a 29-council fact. G6 and G14, also inherited, are confirmed on [S236]. The withdrawn 39-LGA ACNC counts are not restored as study-area figures (OQ-16).
+- **G12 volunteering rate (CR-005, CR-007).** The G12 rate for ages 25–34 remains a 39-LGA figure, not a 29-council re-derivation, and must not be quoted as a 29-council fact. G6 and G14 are confirmed on [S236]. The withdrawn 39-LGA ACNC counts are not restored as study-area figures (OQ-16).
 - **Office-holder "as at" dates (assembly re-check; `2123550`).** Section 6 office-holder tables and 6.11 state "as at 15 Nov 2026 (verified, CR-002)". The officers were not re-verified on 16 November 2026, so a later 16 November label was not adopted.
 
 ## E.6 Limitations and open questions
@@ -116,3 +116,11 @@ The High-impact open items at issue of this appendix are: OQ-01 (Secret Harbour 
 Remaining method limitations include items still flagged Low or unverified in the cleared sections, area-based (not elector-weighted) district-to-LGA overlaps (OQ-03), and source-log housekeeping still open in Appendix I (including OQ-31 and the S041 dated-page recites, OQ-32).
 
 This issue of Appendix E resolves OQ-61 in that register. OQ-19 (further figures) is unchanged.
+
+## E.7 Source list
+
+The published sources for this edition are S001–S243 as recorded in the master source log (`sources/source-log.csv`), except S020 and S021, which are withdrawn and are not cited. Those two rows are kept in the log and are not renumbered. A `notes` field records the withdrawal and other log housekeeping.
+
+Titles used in the published edition omit any edition history of this study. Titles of other works that use an edition number of their own are unchanged: for example *Structured Analytic Techniques for Intelligence Analysis*, 3rd ed. [S241], and the ABS ASGS Edition 3 boundary files [S242] and Commonwealth Electoral Divisions [S174]. S016 is a media report replaced by [S015].
+
+Internal compilations and files without a public web address cannot, on their own, establish a claim (see E.2). S220 is a duplicate of S169 and is not cited; S168 is the same ACNC dataset as S063.
