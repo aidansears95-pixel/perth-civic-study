@@ -51,32 +51,74 @@ deg = dict(G.degree())
 for r in rows:  # every count must equal Table 7.10b
     assert deg[sh(r["org"])] == r["tot"], (r["org"], deg[sh(r["org"])], r["tot"])
     assert sum(1 for p in r["partners"] if p.endswith("(S)")) == r["st"], r["org"]
-for p in ["The Greens (WA)", "Socialist Alliance WA", "WA Labor"]: G.nodes[p]["party"] = True
+    assert sum(1 for p in r["partners"] if not p.endswith("(S)")) == r["co"], r["org"]
+PARTIES = {"The Greens (WA)", "Socialist Alliance WA", "WA Labor"}
+for p in PARTIES: G.nodes[p]["party"] = True
 G.nodes["WA Labor"]["ref"] = True
-print(G.number_of_nodes(), "nodes;", G.number_of_edges(), "edges;",
+print(G.number_of_nodes(), "organisations;", G.number_of_edges(), "distinct links;",
       {k: sum(1 for *_, d in G.edges(data=True) if d["kind"] == k) for k in ["formal", "money", "indirect", "rivalry"]})
 with open("data/fig-7-1-edges.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow(["org_a", "org_b", "tie_type", "label"])
     for u, v, d in sorted(G.edges(data=True)): w.writerow([u, v, d["kind"], d["label"]])
 
-pos = layout(G)
-fig = plt.figure(figsize=(13.5, 9.6))
-ax = fig.add_axes([0.03, 0.30, 0.64, 0.64]); sb = fig.add_axes([0.70, 0.30, 0.27, 0.64])
-draw_network(ax, G, pos)
-sidebar(sb, G, "Link count by organisation (Table 7.10b)",
-        "Distinct linked organisations per node, exactly as in Table 7.10b (co-hosts plus structural ties). Bar scale is shared "
-        "with Figure 6.1 (maximum 14). Counts describe public co-hosting and documented ties only; they are not a measure of "
-        "size, influence or importance. One shared event (E7, 6 Oct) links all eight of its co-hosts.")
-fig.text(0.03, 0.965, "Documented left-side links are mostly shared public events in Jul–Nov 2026, with separate small clusters "
-         "of structural ties", fontsize=11)
-legend(fig, {"formal", "money", "indirect"}, y=0.135)
-fig.text(0.03, 0.118, "† Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades).  ‡ Grandparents for Climate Action / Voices for Climate.  "
-         "Not drawn, as in 7.10 (not counted there): promotion-only links (UnionsWA, CPA-WA, Red Flag), venue-only links,\nand the "
-         "documented divergence between MUA WA and Stop AUKUS WA. Organisations only; individuals are named only in public roles in the text "
-         "and are not nodes. Inclusion is not a label (Section 7 scope note).", fontsize=7.6, color=CAPTION)
-caption(fig, "Figure 7.1.", "Left-side connection network, organisation level, as at 15 November 2026 (AWST): co-hosted public events "
-        "(Table 7.10a, E1–E11, Jul–Nov 2026) and structural ties listed in Section 7.10; link counts as in Table 7.10b.\nDescriptive only, "
-        "from public sources; drawn with the same method, styling and sidebar scale as Figure 6.1. KQ6.",
-        "Section 7.10, Tables 7.10a and 7.10b [S035][S081][S049][S109][S042][S075][S034][S116][S033][S099][S032][S043][S113]; "
-        "structural ties [S089][S149][S044][S088][S030][S156][S123][S127][S087][S073].", y=0.012)
-save_all(fig, "fig-7-1-left-network")
+# ---- Table 7.10a: co-hosted events, drawn as organisation-to-event lines (round 3) ----
+j0 = next(i for i, l in enumerate(txt) if l.startswith("**Table 7.10a"))
+EV_NAME = {"Greens (WA)": "The Greens (WA)", "IPAN": "IPAN (WA)", "CPA-WA": "CPA – Perth Branch", "XR WA": "Extinction Rebellion WA",
+           "Voices for Climate Collective": "Grandparents for Climate Action / Voices for Climate"}
+def host(h):
+    h = h.strip()
+    if h.lower().startswith("peace networks"): return "Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades)"
+    h = re.sub(r"\s*\((?:teachers'|healthcare) group\)|\s*\(promoted by [^)]*\)", "", h).strip()
+    return EV_NAME.get(h, h)
+events = []
+for l in txt[j0 + 1:]:
+    if l.startswith("| #") or l.startswith("|---"): continue
+    if not l.startswith("|"):
+        if events: break
+        continue
+    c = [x.strip() for x in l.strip("|").split("|")]
+    events.append(dict(id=c[0], date=c[1], hosts=[host(h) for h in c[3].split(";")]))
+assert len(events) == 12, len(events)
+# the event lists must reproduce every co-host partner set in Table 7.10b
+co = {r["org"]: set() for r in rows}
+for e in events:
+    for a in e["hosts"]:
+        assert a in co, ("host not in Table 7.10b", a)
+        co[a] |= set(e["hosts"]) - {a}
+for r in rows:
+    assert co[r["org"]] == {p for p in r["partners"] if not p.endswith("(S)")}, r["org"]
+D = nx.Graph()
+for n, d in G.nodes(data=True): D.add_node(n, **d)
+for u, v, d in G.edges(data=True):
+    if d["kind"] != "indirect": D.add_edge(u, v, **d)
+for e in events:
+    D.add_node(e["id"], kind="event", label=f'{e["id"]} {e["date"]}')
+    for h in e["hosts"]: D.add_edge(sh(h), e["id"], kind="indirect", label="")
+print(D.number_of_nodes() - len(events), "organisations and", len(events), "events drawn;", D.number_of_edges(), "lines")
+with open("data/fig-7-1-event-hosts.csv", "w", newline="") as f:  # what the squares and their lines show
+    w = csv.writer(f); w.writerow(["event", "date_2026", "host_organisation"])
+    for e in events:
+        for h in e["hosts"]: w.writerow([e["id"], e["date"], h])
+
+network_figure(D, G, "fig-7-1-left-network", parties=PARTIES,
+    title="Most documented left-side links come from twelve shared public events (Jul–Nov 2026);\n"
+          "structural ties form separate small clusters",
+    side_title="Link count by organisation, by tie type (Table 7.10b)",
+    side_note="Distinct linked organisations per organisation, exactly as in Table 7.10b (co-host partners plus structural ties; "
+              "the one structural tie that is a disclosed gift, ETU WA to The Greens (WA), is shown as money). Bar scale is shared "
+              "with Figure 6.1 (maximum 14). Counts describe public co-hosting and documented ties only; they are not a measure of "
+              "size, influence or importance. One event (E7, 6 Oct) gives each of its eight co-hosts seven co-host partners.",
+    used={"formal", "money", "indirect"},
+    footnote="† Peace networks (MAPW, Reject AUKUS Rockingham, Tender Comrades).  ‡ Grandparents for Climate Action / Voices for Climate.  "
+             "Squares are the co-hosted events in Table 7.10a (E1–E11 and E6b, 2026). Not drawn, as in 7.10 (not counted there): "
+             "promotion-only links (UnionsWA, CPA-WA, Red Flag), venue-only links, and the documented divergence between MUA WA and "
+             "Stop AUKUS WA. Organisations only; individuals are named only in public roles in the text and are not nodes. "
+             "Inclusion is not a label (Section 7 scope note).",
+    cap_label="Figure 7.1.",
+    cap_text="Left-side connection network, organisation level, as at 15 November 2026 (AWST): co-hosted public events "
+             "(Table 7.10a, E1–E11 and E6b, Jul–Nov 2026) and structural ties listed in Section 7.10; link counts as in Table 7.10b. "
+             "Section 6 did not record co-hosted events, so link counts are not comparable between Figures 6.1 and 7.1. "
+             "Descriptive only, from public sources. Same method, styling and sidebar scale as Figure 6.1. KQ6.",
+    cap_source="Section 7.10, Tables 7.10a and 7.10b [S035][S081][S049][S109][S042][S075][S034][S116][S033][S099][S032][S043][S113]; "
+               "structural ties [S089][S149][S044][S088][S030][S156][S123][S127][S087][S073].",
+    net_h=4.75)
