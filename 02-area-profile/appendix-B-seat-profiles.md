@@ -10,7 +10,7 @@
 - State 2CP votes, percentages and turnout: verified on 15 Nov from the WAEC 2025 Results and Statistics report on disk [S004]. Secret Harbour by-election: WAEC media release [S005] (to be re-checked against the full results before publication).
 - Federal 2CP: verified from the AEC 2025 TCP file on disk [S008].
 - Swing, previous margin and federal turnout: ABC electorate guides, secondary, marked "(ABC)" [S019]. ABC guides for Forrestfield and Riverton are not cached, so those cells show "—".
-- First-preference shares inherited from Ed4 are **dropped** until re-verified.
+- First-preference shares are not reported here.
 - Sub-region numbers follow Section 3.
 
 People are named only in their public roles as members or candidates.
@@ -106,7 +106,7 @@ Infill rezoning and council governance are the live issues; POST is the key pape
 |---|---|---|---|---|---|
 | Kim Giddens (ALP) | Giddens 14,700 (53.30%) v NITIN, Vashisht LIB 12,881 (46.70%) [S004] | 1,819 | 3.4 to LIB (ABC) | ALP 6.7 (ABC) | 90.50% [S004] |
 
-**Name note:** WAEC lists the Liberal candidate as "NITIN, Vashisht" (surname first). ABC and Ed4 print "Nitin Vashisht". **Open:** confirm the name order.
+**Name note:** WAEC lists the Liberal candidate as "NITIN, Vashisht" (surname first). The ABC guide prints "Nitin Vashisht" [S019]. **Open:** confirm the name order.
 **Geography:** Swan River to South Street, between North Lake Road, the Canning River and the Kwinana Freeway (Applecross, Ardross, Mount Pleasant, Booragoon), in the City of Melville [S019].
 **Leverage note:** brief the member and the Liberal challenger on Applecross density. KQ2.
 ### What this means for organisers
@@ -156,7 +156,7 @@ A high-turnout (91.8%), multicultural, owner-occupier seat. Community and faith 
 |---|---|---|---|---|---|
 | Luke Herdegen (ON) | Herdegen 15,851 (57.19%) v Georgia Tree ALP 11,864 (42.81%) [S005]; counts from the WAEC by-election results page, not yet re-accessed; unverified (percentages verified) | 3,987 (unverified) | ALP 2CP down 18.73 points on 2025 (derived: 61.54 → 42.81) | Paul Papalia ALP 17,011 (61.54%) v Mark Jones LIB 10,630 (38.46%) [S004] | 78.98% (2025: 83.84%) [S005][S004] |
 
-**What the numbers say:** One Nation's first Legislative Assembly seat [S006]. By-election turnout fell about five points on 2025 [S004][S005]. Ed4's "6,381 votes / 19.8% / 84.5%" row is not the by-election result (already corrected in the 7 Nov draft). KQ2, KQ5.
+**What the numbers say:** One Nation's first Legislative Assembly seat [S006]. By-election turnout fell about five points on 2025 [S004][S005]. KQ2, KQ5.
 **Leverage note:** every party is watching. Local groups with practical proposals (commuting, family services, youth) will get attention from the member and from Labor and Liberal challengers alike.
 ### What this means for organisers
 A first-term member from a new party has every reason to build local ties fast: offer evidence, not loyalty. Work only in the Rockingham part of the seat for this study. KQ2, KQ9.
@@ -223,12 +223,6 @@ Relevant here only through southern Rockingham, where it overlaps Secret Harbour
 
 ---
 
-### Changes from the 7 Nov draft
-- Removed B.4 Dawesville and B.6 Murray-Wellington (no in-scope LGA). Added B.8 Forrestfield and B.9 Riverton; profiles renumbered.
-- Secret Harbour, Bullwinkel and Canning now state the in-scope part only. Canning's start-here list drops Serpentine-Jarrahdale and the Mandurah Mail; Bullwinkel's drops the Northam and Toodyay pages.
-- Inherited first-preference shares dropped. The Secret Harbour change is now derived from WAEC figures instead of an ABC swing figure.
-- All state and federal 2CP votes and percentages above were re-checked on 15 Nov against the WAEC report [S004] and the AEC TCP file [S008] on disk. Secret Harbour by-election figures rest on [S005] alone.
-
 ### Open questions (Appendix B)
 1. Re-check Secret Harbour by-election figures against the WAEC results page or count feed (not on disk) (KQ2).
 2. Obtain ABC (or WAEC) previous margins and swings for Forrestfield and Riverton (KQ2).
@@ -260,3 +254,9 @@ Relevant here only through southern Rockingham, where it overlaps Secret Harbour
 - **Source numbered by PERTH-07:** S230 = City of Wanneroo public library list (https://wanneroo.spydus.com/ and City of Wanneroo libraries page), accessed 15 Nov 2026 by PERTH-07.
 - **Key Questions:** KQ2, KQ8.
 - **Legitimate-use test:** passed.
+
+## HANDOFF (CR-010 / Amendment A3)
+- **From:** PERTH-02 Area Profile Analyst
+- **To:** PERTH-07 Fact-Checker; copy PERTH-01 Editor-in-Chief
+- **Branch:** fix-round-1/perth-02
+- **Status:** Earlier-edition mentions removed from Appendix B. Full claim list is in the pull request and in the Section 3 HANDOFF.
