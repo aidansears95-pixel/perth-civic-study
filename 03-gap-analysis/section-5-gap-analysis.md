@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Section 5: Gap analysis — "crowns in the gutter"
-**Version 1.2-draft-PERTH-03-2026-11-16** · PERTH-03 Gap Analyst · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-03-2026-11-16** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
 **Conventions.** Citations are to the master log `sources/source-log.csv` ([S001]…). Facts and assessments are labelled. Reader confidence: High / Medium / Low. Every finding carries the Key Question(s) it answers. Named people appear only in public roles. Non-partisan bodies are marked † and must not be used for party work (see §5.8).
 
@@ -354,7 +354,7 @@ Service first, politics elsewhere. If a role would require you to hide a party i
 
 ---
 
-### Figures changed for the new scope (summary for PERTH-07)
+### Figures changed for the new scope
 
 | Item | 7 Nov draft / Ed4 | Now (15 Nov 2026) | Source |
 |---|---|---|---|
@@ -377,7 +377,7 @@ Service first, politics elsewhere. If a role would require you to hide a party i
 
 ### Open questions (Section 5)
 
-1. **ACNC charity, P&C, shed and thin-board counts by sub-region.** Deferred by the Editor on 15 November 2026 (usage); this pass did not download the register. Method if reopened: [S168] plus an ABS postcode-to-LGA correspondence, then a cut by charity type (member association versus trust) (G9, G10, G11). KQ3, KQ5.
+1. **ACNC charity, P&C, shed and thin-board counts by sub-region.** Deferred on 15 November 2026; this pass did not download the register. Method if reopened: [S168] plus an ABS postcode-to-LGA correspondence, then a cut by charity type (member association versus trust) (G9, G10, G11). KQ3, KQ5.
 2. Re-derive volunteering (including ages 25–34), age 65+ and mortgaged shares for the 29 LGAs from Census 2021 GCP tables (G12, G10, cost-of-living row). KQ1, KQ3.
 3. Sample council minutes for electors' meeting and question-time attendance across the 29 councils (G3). KQ3, KQ7.
 4. Confirm the demersal inquiry's reporting date and terms of reference, and re-access [S177][S178] before publication (G13). KQ1, KQ3.

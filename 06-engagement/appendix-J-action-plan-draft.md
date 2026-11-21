@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix J: Action plan and RACI tracker (DRAFT)
-**Version 1.2-draft-PERTH-06-2026-11-16** · PERTH-06 Engagement Planner · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-06-2026-11-16** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
 **Conventions.** As for Section 8.1. Main tag: KQ9 (also KQ4, KQ7). IDs are from Section 8.9 (SH-nn), Section 8.4 (action IDs) and Section 8.5 (measures P1–P11, E1–E10). Roles are generic (Section 8.4.1): CTC core team convenor; PL patch lead; REL research and evidence lead; COT compliance officer and treasurer; SAF safety lead; COM communications lead; VOL volunteer coordinator; DS data steward. Status column is for the team to update.
 

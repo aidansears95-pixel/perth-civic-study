@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Section 2: Introduction and purpose
-**Version 1.2-draft-PERTH-01-2026-11-16** · PERTH-01 Editor-in-Chief · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-01-2026-11-16** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
 **Conventions.** Citations are to the master log `sources/source-log.csv` ([S001]…). Facts and assessments are labelled. Reader confidence: High / Medium / Low. Every finding carries the Key Question(s) it answers (KQ1–KQ9). Subsection numbering follows the Master Brief (Notes for Compilers, 24 October 2026), with Key Questions placed first in 2.1 as approved on 15 November 2026.
 
@@ -32,7 +32,7 @@
 - Describe the right-wing civic landscape and, descriptively only, the left, so organisers can build lawful, issue-by-issue coalitions where stated positions overlap (KQ5, KQ6).
 - Set out a lawful, practical plan to build an independent local base, with measures and a review cycle (KQ9).
 
-The executive summary (Section 1) and the one-page summary (Appendix A) are written last, once the evidence sections have been fact-checked. In this edition they were written on 16 November 2026 (AWST), after PERTH-07 had cleared Sections 3–8.
+The executive summary (Section 1) and the one-page summary (Appendix A) are written last, once the evidence sections have been fact-checked. In this edition they were written on 16 November 2026 (AWST), after Sections 3–8 had been fact-checked.
 
 ### What this means for organisers
 Read this section for the questions, the audience and the rules. Use the Key Question tags in later sections to jump to the evidence for the problem you are working on. Do not treat later recommendations as a party programme, or Section 7 as a target list.
@@ -77,7 +77,7 @@ Table 2.1. Approved sub-regions and estimated resident population, 30 June 2025 
 | 6 | Fremantle and southern coast | Fremantle, East Fremantle, Melville, Cockburn, Kwinana, Rockingham (6) | 518,768 | 22.7% | 2.8% |
 | | **Study area** | **29** | **2,284,706** | 100% | **2.3%** |
 
-Source: ABS estimated resident population by LGA, summed to the six sub-regions by PERTH-02 and cleared in Section 3 [S002]. Growth = (sub-region ERP 2025 − ERP 2024) ÷ ERP 2024. This replaces Edition 4's 39-LGA total of 2,495,326. The 29 councils are 93.1% of the ABS Greater Perth statistical area (2,452,765); that statistical area is drawn wider than the 29 councils, so the two figures must not be swapped [S002]. Confidence: High. KQ1, KQ8.
+Source: ABS estimated resident population by LGA, summed to the six sub-regions in Section 3 [S002]. Growth = (sub-region ERP 2025 − ERP 2024) ÷ ERP 2024. This replaces Edition 4's 39-LGA total of 2,495,326. The 29 councils are 93.1% of the ABS Greater Perth statistical area (2,452,765); that statistical area is drawn wider than the 29 councils, so the two figures must not be swapped [S002]. Confidence: High. KQ1, KQ8.
 
 **Two grouping differences from WALGA zones (fact).** The 29 councils are the members of WALGA's five metropolitan zones [S001]. Three of those zones map one-for-one onto study sub-regions: North Metropolitan is the Northern suburbs; East Metropolitan is the Eastern suburbs and Hills; and South Metropolitan is Fremantle and southern coast. Two groupings differ from the Directory:
 
@@ -88,7 +88,7 @@ Do not reassign councils to match the zones, or to match Edition 4's inner-city 
 
 **Close-seat scope note (fact).** Dawesville and Murray-Wellington were among Edition 4's closest state districts, but neither overlaps an in-scope LGA (Dawesville is wholly in the City of Mandurah; Murray-Wellington covers Murray, Waroona and Harvey) [S004][S019]. They are dropped from Table 3.1 and from Appendix B. In their place the area profile and Appendix B include Forrestfield (ALP 54.10% 2CP) and Riverton (ALP 54.23% 2CP), the next-closest metropolitan districts by 2CP; both sit outside the 3.5-point band used for the closest seats [S004]. Riverton is the South-eastern sub-region's only profiled state district. Secret Harbour, the federal Division of Canning, and Bullwinkel remain only for their in-scope parts. Confidence: High. KQ2.
 
-**Figure 2.1.** The six approved sub-regions of Greater Perth (29 LGAs, each whole in one sub-region), with an inner-and-western detail panel. Small inner, western and adjoining LGAs are labelled in the detail panel. Drawn in MGA2020 Zone 50 from ABS ASGS Edition 3 Local Government Areas 2024 boundaries, generalised to about 60 m, with scale bars, a north arrow, and hatching so the map can be read without colour. Serpentine-Jarrahdale and Peel appear only as unlabelled out-of-scope context. Source: [S242]; sub-regions as approved 15 November 2026; base map by PERTH-08.
+**Figure 2.1.** The six approved sub-regions of Greater Perth (29 LGAs, each whole in one sub-region), with an inner-and-western detail panel. Small inner, western and adjoining LGAs are labelled in the detail panel. Drawn in MGA2020 Zone 50 from ABS ASGS Edition 3 Local Government Areas 2024 boundaries, generalised to about 60 m, with scale bars, a north arrow, and hatching so the map can be read without colour. Serpentine-Jarrahdale and Peel appear only as unlabelled out-of-scope context. Source: [S242]; sub-regions as approved 15 November 2026.
 
 One-page cards for each sub-region are in 3.10. Seat profiles are in Appendix B.
 
@@ -100,7 +100,7 @@ Work by the six sub-regions in Table 2.1, not by WALGA zones and not by the old 
 ## 2.4 Methodology, limits and update cadence
 **Tags: KQ4, KQ7, KQ9**
 
-- **Public sources only.** Statutory registers (ABS, AEC, WAEC, ACNC, ASX, Landgate), official party and organisation pages, mainstream media, and partisan outlets where nothing better exists. No private data, no infiltration, and no use of non-public material. Every citation uses a master source ID ([S001]…). Only the Fact-Checker (PERTH-07) assigns master S-numbers; authors flag provisional IDs (for example P01-nn) for numbering. Reliability is graded A–F and claim credibility 1–6 in the master source log (`sources/source-log.csv`).
+- **Public sources only.** Statutory registers (ABS, AEC, WAEC, ACNC, ASX, Landgate), official party and organisation pages, mainstream media, and partisan outlets where nothing better exists. No private data, no infiltration, and no use of non-public material. Every citation uses a master source ID ([S001]…). Reliability is graded A–F and claim credibility 1–6 in the master source log (`sources/source-log.csv`).
 - **Assessment versus fact.** Text marked *assessment* (or *inference*) is the compiler's judgement from the cited material. Facts are labelled as such, or are plainly empirical claims with a source.
 - **Confidence.** Key judgements carry a reader label: High (statutory or multiple independent sources), Medium (single good source or derived), or Low (self-reported, partisan, inherited and not re-checked, or a thin evidence base). Source-by-source Admiralty grades sit in the source log, not in the body text.
 - **People rule.** People are named only in public roles (MPs, office-bearers, official spokespeople). No private individuals, home addresses, family details or personal contacts. Individual donors are aggregated and not named; family trusts are treated as individuals (Appendix E, E-D1). Private investment companies that appear as disclosed donors on a public AEC return may be named by entity, amount and source only, with no link to the people behind them (Appendix E, E-D2).
@@ -116,7 +116,7 @@ Competing explanations are not collapsed into one story. In the gap analysis (Se
 ## 2.5 Document conventions, cross-reference guide, and visual style notes
 **Tags: KQ9**
 
-**How to read the visuals.** Colour is never the only signal. Priority items are burgundy and carry ▲. Strengths are forest green and carry ●. Medium items are ochre and carry ◐. In diagrams, solid lines are documented links, bold lines are disclosed money, dashed lines are indirect links, and red dashed lines are rivalry. The one-page style reference is Appendix G (PERTH-08).
+**How to read the visuals.** Colour is never the only signal. Priority items are burgundy and carry ▲. Strengths are forest green and carry ●. Medium items are ochre and carry ◐. In diagrams, solid lines are documented links, bold lines are disclosed money, dashed lines are indirect links, and red dashed lines are rivalry. The one-page style reference is Appendix G.
 
 **Callout boxes:** ◆ Key finding · ➜ So what for organisers ("What this means for organisers") · ⚠ Limitation · ✱ Red team.
 

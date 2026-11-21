@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix A: One-page summary
-**Version 1.2-draft-PERTH-01-2026-11-16** · finalised by PERTH-01 from PERTH-06's draft · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-01-2026-11-16** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
 *Consistency edits only. Figures are taken from the cleared sections. No new facts.*
 

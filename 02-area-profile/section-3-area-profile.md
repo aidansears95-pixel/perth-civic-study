@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Section 3: Area profile (PMESII-PT)
-**Version 1.2-draft-PERTH-02-2026-11-15** · PERTH-02 Area Profile Analyst · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-02-2026-11-15** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
 **Conventions.** Citations are to the master log `sources/source-log.csv` ([S001]…). Facts and assessments are labelled. Reader confidence: High / Medium / Low. Every finding carries the Key Question(s) it answers (KQ1–KQ9). "Inherited (Ed4)" means carried from Edition 4 [S021] and not re-checked this pass. Census figures are 2021 and stay that way until the first Census 2026 release (June 2027). Per-LGA working table: `02-area-profile/data/section3-lga-subregion-table.csv`.
 
@@ -18,7 +18,7 @@ Table 3.0. Study-area population by sub-region, estimated resident population, 3
 | 6 | Fremantle and southern coast | Fremantle, East Fremantle, Melville, Cockburn, Kwinana, Rockingham (6) | 518,768 | 22.7% | 2.8% |
 | | **Study area** | **29** | **2,284,706** | 100% | **2.3%** |
 
-Source: ABS ERP by LGA, summed by PERTH-02 [S002]. Growth = (sub-region ERP 2025 − ERP 2024) ÷ ERP 2024.
+Source: ABS ERP by LGA, summed to sub-regions [S002]. Growth = (sub-region ERP 2025 − ERP 2024) ÷ ERP 2024.
 
 > **Key finding (fact).** The 29 councils had 2,284,706 residents at 30 June 2025, up 52,074 (2.3%) in a year [S002]. That is 93.1% of the ABS Greater Perth statistical area (2,452,765, +2.4%, fastest-growing capital) [S002]. Greater Perth's statistical area is drawn wider than the 29 councils, so the two figures must not be swapped. Growth is fastest in Kwinana (4.6%), Swan (4.0%), Wanneroo (3.2%), Rockingham (3.2%) and Armadale (3.1%) [S002]. Replaces Ed4's 39-LGA total of 2,495,326. Confidence: High. KQ1, KQ8.
 
@@ -46,11 +46,11 @@ Table 3.1 Closest in-scope state districts, 2025, plus the 2026 by-election (WAE
 
 **Forrestfield and Riverton replace Dawesville and Murray-Wellington, which overlap no in-scope LGA. After Kingsley, they are the next-closest metropolitan districts by 2CP (both Labor-held), and Riverton gives Sub-region 5 a seat on the list; both sit outside the 3.5-point band.**
 
-Notes: (a) LGA overlaps were checked by PERTH-07 against the 2023-distribution district boundaries (Landgate LGATE-069) intersected with LGA boundaries, by land area [S173, Landgate SLIP]; they are not elector-weighted. Carine district (LIB, 7.56% margin [S004]) is not in the table; it spans western Stirling and southern Joondalup (Duncraig, Marmion, Sorrento) per PERTH-07 CR-002. (b) **Dropped as out of scope:** Dawesville (ALP 51.28%; wholly in the City of Mandurah) and Murray-Wellington (LIB 51.67%; Murray, Waroona, Harvey). Neither overlaps an in-scope LGA, so both are context only [S004][S019]. (c) WAEC's margin table prints Fremantle as 0.84% even though its 2CP is 50.85% [S004]. Confidence: High for results and LGA overlaps. KQ2. (d) Jonathan Huston has sat as an Independent since 25 June 2026 (see Section 6); the 2025 result is shown as elected.
+Notes: (a) LGA overlaps were checked against the 2023-distribution district boundaries (Landgate LGATE-069) intersected with LGA boundaries, by land area [S173, Landgate SLIP]; they are not elector-weighted. Carine district (LIB, 7.56% margin [S004]) is not in the table; it spans western Stirling and southern Joondalup (Duncraig, Marmion, Sorrento). (b) **Dropped as out of scope:** Dawesville (ALP 51.28%; wholly in the City of Mandurah) and Murray-Wellington (LIB 51.67%; Murray, Waroona, Harvey). Neither overlaps an in-scope LGA, so both are context only [S004][S019]. (c) WAEC's margin table prints Fremantle as 0.84% even though its 2CP is 50.85% [S004]. Confidence: High for results and LGA overlaps. KQ2. (d) Jonathan Huston has sat as an Independent since 25 June 2026 (see Section 6); the 2025 result is shown as elected.
 
 **Legislative Council (fact, as elected 8 Mar 2025).** 37 members: Labor 16, Liberal 10, Greens 4, Nationals 2, One Nation 2, Australian Christians 1, Legalise Cannabis 1, Animal Justice 1 [S004, p.169]. Changes since the election are not checked here. Confidence: High. KQ2, KQ5.
 
-**Party registration (fact, changed since 7 Nov).** An application for "One Nation WA" (abbreviation "One Nation") was advertised 6 Oct 2026, with statements closing 6 Nov 2026. WAEC now records the outcome as **"Name changed – 10 November 2026"**, and the Commission has no advertised applications open [S007]. Assessment: the registered Pauline Hanson's One Nation party (registered 28 Aug 2024 [S007]) now appears as One Nation WA. PERTH-05/09 should confirm how it will appear on 2029 ballots. Confidence: High (fact) / Medium (reading). KQ5, KQ7.
+**Party registration (fact, changed since 7 Nov).** An application for "One Nation WA" (abbreviation "One Nation") was advertised 6 Oct 2026, with statements closing 6 Nov 2026. WAEC now records the outcome as **"Name changed – 10 November 2026"**, and the Commission has no advertised applications open [S007]. Assessment: the registered Pauline Hanson's One Nation party (registered 28 Aug 2024 [S007]) now appears as One Nation WA. How it will appear on 2029 ballots is not yet confirmed. Confidence: High (fact) / Medium (reading). KQ5, KQ7.
 
 **Federal (fact, AEC 2025 final).** In-scope close contests: Fremantle, ALP 50.69% v independent (1,400 votes); Bullwinkel, ALP 50.51% v LIB (1,066); Moore, ALP gain at 52.89%; Curtin, independent Kate Chaney at 53.27% v LIB [S008]. Canning (Andrew Hastie, LIB, 56.55% TPP) overlaps the study area only through the southern City of Rockingham suburbs of Secret Harbour, Golden Bay, Singleton and Karnup (Port Kennedy is in Brand); most of the division (Mandurah, Murray, Waroona and most of Serpentine-Jarrahdale) is outside scope [S008][S174]. Bullwinkel spans Sub-regions 4 and 5: nearly all of Kalamunda and Mundaring, part of Swan, the Armadale hills (Roleystone, Bedfordale, most of Kelmscott) and Gosnells' Martin and Orange Grove, plus the Avon Valley outside scope [S174][S019]. Curtin covers all six Western-suburbs councils and Subiaco; West Perth is in the Division of Perth [S174]. **Naming trap:** the federal Division of Canning does not cover the City of Canning (Sub-region 5). Confidence: High. KQ2.
 
@@ -91,7 +91,7 @@ Housing cost is the most widely felt pressure. Renters, mortgage-belt families i
 - Swan, Rockingham Kwinana, Joondalup and Wanneroo chambers of commerce, on small-business cost issues.
 
 ## 3.4 Social: demographics, faith, ancestry and volunteering
-**Re-derived for the 29 councils (fact, Census 2021, population-weighted by PERTH-02 from ABS LGA data) [S003]:** 36.6% born overseas; Christian 41.8%; secular, other spiritual beliefs or no religion 41.9%. Born-overseas share is highest in Sub-region 5, South-eastern (43.6%), and lowest in Sub-region 2, Western (30.7%). Sub-region 2 is the most Christian (46.0%); Sub-regions 1 and 6 are the most secular (45.8% each). Confidence: High (ABS) / Medium (weighting is derived). KQ1, KQ6, KQ8.
+**Re-derived for the 29 councils (fact, Census 2021, population-weighted from ABS LGA data) [S003]:** 36.6% born overseas; Christian 41.8%; secular, other spiritual beliefs or no religion 41.9%. Born-overseas share is highest in Sub-region 5, South-eastern (43.6%), and lowest in Sub-region 2, Western (30.7%). Sub-region 2 is the most Christian (46.0%); Sub-regions 1 and 6 are the most secular (45.8% each). Confidence: High (ABS) / Medium (weighting is derived). KQ1, KQ6, KQ8.
 
 **Unverified (Ed4 only), 39-LGA basis, not re-derived (Confidence: Low):** Catholic 19.4%, Anglican 9.9%, Islam 2.9%, Hinduism 2.3%; ancestry English 37.2%, Australian 28.2%; 16.2% of people aged 15+ volunteered, lowest among 25–34 year-olds (12.4%) [S021]. **Open:** re-run volunteering, age 65+, mortgage and denomination shares for the 29 LGAs from Census GCP tables. KQ3.
 
@@ -196,7 +196,7 @@ ASCOPE turns the profile into a checklist. For any issue, name the place, the ro
 **Start-here candidates:** council facility-hire pages (Structures); ACNC Charity Register (Organisations); WAEC and AEC member lists (People).
 
 ## 3.10 Sub-region cards
-**Fact rows:** ERP and growth from [S002]; born overseas, Christian and ADF "ever served" are Census 2021 shares population-weighted by PERTH-02 from [S003]; council contest figures, turnout and last-winner votes are from the WAEC 2025 local government report, Appendices 2 and 9 [S009]. **Not re-derived (shown as "—"):** age 65+, volunteering, mortgaged and venue counts. Ed4's five-region card values are **not** reused. Gap codes (G#) follow Ed4 [S021] and are assessments only (Low confidence). Column labels marked (2021) are Census 2021.
+**Fact rows:** ERP and growth from [S002]; born overseas, Christian and ADF "ever served" are Census 2021 shares population-weighted from [S003]; council contest figures, turnout and last-winner votes are from the WAEC 2025 local government report, Appendices 2 and 9 [S009]. **Not re-derived (shown as "—"):** age 65+, volunteering, mortgaged and venue counts. Ed4's five-region card values are **not** reused. Gap codes (G#) follow Ed4 [S021] and are assessments only (Low confidence). Column labels marked (2021) are Census 2021.
 
 ### 3.10.1 Inner Perth / CBD: Perth, Vincent, Subiaco, South Perth, Victoria Park
 | ERP 2025 | Growth | Area km² | Born overseas (2021) | Christian (2021) | Ever ADF (2021) | 2025 council contests (uncontested) | Turnout range |
@@ -289,7 +289,7 @@ This sub-region has two three-way or new-party contests (Fremantle, Secret Harbo
 
 ---
 
-### Figures changed for the new scope (summary for PERTH-07)
+### Figures changed for the new scope
 | Item | 7 Nov draft / Ed4 | Now (15 Nov) | Source |
 |---|---|---|---|
 | Study area | 39 LGAs, 5 sub-regions | 29 LGAs, 6 approved sub-regions | [S001] |
@@ -310,13 +310,13 @@ This sub-region has two three-way or new-party contests (Fremantle, Secret Harbo
 
 ### Open questions (Section 3)
 1. Re-derive per sub-region from Census 2021 GCP tables: age 65+, volunteering, mortgaged, denominations and industry mix (KQ1, KQ3, KQ8).
-2. ACNC charity counts by sub-region: deferred by the Editor on 15 Nov (usage); may reopen for PERTH-03 (see Section 4) (KQ3, KQ5).
-3. Table 3.1 overlaps are area-based; elector-weighted check when boundaries.wa.gov.au is back (PERTH-07 OQ-1), including the Claremont sliver in Nedlands. Curtin/West Perth conflict between the ABC guide and ABS CED (PERTH-07 OQ-2) (KQ2).
+2. ACNC charity counts by sub-region: deferred on 15 Nov; may be reopened (see Section 4) (KQ3, KQ5).
+3. Table 3.1 overlaps are area-based; elector-weighted check when boundaries.wa.gov.au is back (OQ-1), including the Claremont sliver in Nedlands. Curtin/West Perth conflict between the ABC guide and ABS CED (OQ-2) (KQ2).
 4. Secret Harbour by-election vote counts (15,851 / 11,864) remain unverified: one fetch of the WAEC results page on 15 Nov failed (404 on the guessed URL; the results app is not machine-readable) (KQ2).
 5. Re-source the remaining "Unverified (Ed4 only)" items (DFES, industry, denominations, volunteering, METRONET dates, demersal closure, SGH stake, media leans, gap codes) to primary sources or drop them (KQ1, KQ3, KQ8).
 6. Re-check 2027 electors'-meeting dates for the 29 councils and log their sources (KQ7, KQ9).
 7. Confirm what WAEC's "Name changed" outcome means for One Nation's 2029 ballot name (KQ5, KQ7).
-8. Resolved: master S-numbers S173 (Landgate SLIP), S174 (ABS ASGS 2025 CED) and S175 (WALGA, 15 Oct 2026) assigned by PERTH-07 (83708ec).
+8. Resolved: master S-numbers S173 (Landgate SLIP), S174 (ABS ASGS 2025 CED) and S175 (WALGA, 15 Oct 2026) assigned.
 
 ---
 
