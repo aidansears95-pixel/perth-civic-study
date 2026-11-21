@@ -71,3 +71,17 @@ Note 1.12 previously barred link counts, rankings and centrality for left-side g
 - No group is framed as a node to disrupt, isolate or counter.
 
 PERTH-07 checks any left-side network graphic or table against these conditions before it reaches the Editor. Any wording in Sections 2 and 7 and Appendices F and H that cites the old Note 1.12 limit is updated in fix round 1.
+
+## Amendment A2: Sector and venture scans in 8.7 and 8.8 (approved by Aidan, 21 Nov 2026)
+Sections 8.7 and 8.8 cover how a group holds money and uses venues, but not what members could start or build. Two new parts are added, owned by PERTH-09. Full work order and copy-paste prompts: `01-editor/amendment-A2-work-order.md`.
+- **8.7 Sector opportunity scan.** The business sectors in the 29 councils where members could start or grow a lawful business, to build the group's own capital and standing. Each sector is scored on a published rubric with sourced evidence, by sub-region (Table 8.7b). The part also covers the legal routes for member enterprise and pooled investment.
+- **8.8 Cultural ventures scan.** The cultural ventures the group could build itself, such as a local newsletter or magazine, a music series, a podcast, publishing, an arts prize, a trades guild or a yearly anchor event. Each venture is scored the same way (Table 8.8b) and set out as a sequence from cheap first steps to long-term assets.
+
+Conditions:
+- Sectors and venture types only. No named private business or private individual is recommended, assessed or targeted.
+- Every score is backed by a public source, or marked Low confidence and "assessment".
+- No venture or business may target left-side groups: no boycott or blacklist of any business or person for their politics, and no venture framed as countering a named group (Note 1.18 is unchanged).
+- Conditions of the market only, not investment, legal or tax advice. Legal points (business structure, pooled investment, electoral authorisation, associated entities, employment law, licences, defamation) are flagged for professional advice, with the official source cited.
+- Party or candidate work is kept off the books of any business, charity or club.
+
+Running order for A2: PERTH-02 (industry and business-count data) and PERTH-09 (legal and venture parts) start in parallel. PERTH-09 finishes the sector scores once PERTH-02 hands over. Then PERTH-08 draws the figures and PERTH-07 checks. PERTH-06 takes the cleared start-here candidates into 8.2 and 8.9, and PERTH-01 assembles.
