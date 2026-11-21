@@ -14,6 +14,8 @@ Errors (block a pull request):
   S7-ADVICE  Section 7 uses recommendation or targeting language, or frames a group
              as a node to disrupt, isolate or counter (Note 1.12 Amendment A1).
   PRIVACY    An email address or personal phone number appears in study text.
+  PAST-ED    Study text mentions an earlier edition or draft of this study, or cites one
+             ([S020], [S021]). This is the first public release (Amendment A3, 22 Nov 2026).
 
 Warnings (shown, never block):
   URL        A cited source has no web address in the source log.
@@ -69,6 +71,18 @@ S7_DISCLAIMER = re.compile(
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PHONE = re.compile(r"(?<!\d)(?:\(0[2-8]\)\s?\d{4}\s?\d{4}|0[2-8]\s?\d{4}\s?\d{4}|04\d{2}\s?\d{3}\s?\d{3}|\+61\s?4\d{2}\s?\d{3}\s?\d{3})(?!\d)")
 UNVERIFIED = re.compile(r"\bunverified\b", re.IGNORECASE)
+# Amendment A3: the first public release carries no mention of earlier editions or drafts.
+# ASGS Edition 3 is an ABS standard, not an edition of this study.
+PAST_ED = re.compile(
+    r"(?<!ASGS )\bEdition [1-4]\b|\bEd ?4\b|\b(?:previous|earlier|past|prior|older) (?:editions?|drafts?)\b|"
+    r"\b\d{1,2} Nov(?:ember)?(?: 2026)? draft\b|\binherited\b|\bnot a reprint\b",
+    re.IGNORECASE,
+)
+PAST_ED_SOURCES = {"020", "021"}  # files of earlier editions of this study
+# Working files that may record history: they are not part of the published edition.
+# HANDOFF blocks at the end of a draft are skipped too (they are removed at assembly).
+PAST_ED_EXEMPT = re.compile(r"(?:^|/)(?:README|HANDOFF[^/]*|kickoff-brief|amendment-[^/]*|assembly-notes|CR-[^/]*|[^/]*for-PERTH-[^/]*)\.md$", re.IGNORECASE)
+HANDOFF_START = re.compile(r"^(?:#{1,3}\s+|\*\*)HANDOFF\b")
 
 
 def rel(path):
@@ -165,7 +179,18 @@ def check_file(path, sources, out):
         return
 
     left = left_ranges(relpath, lines)
+    past_ed = not PAST_ED_EXEMPT.search(relpath)
     for n, line in enumerate(lines, 1):
+        if past_ed and HANDOFF_START.match(line):
+            past_ed = False
+        if past_ed:
+            m = PAST_ED.search(line)
+            if m:
+                out.add("error", "PAST-ED", relpath, n, f"Mentions an earlier edition or draft (\"{m.group(0)}\"). State the current fact only; verify or remove inherited claims (Amendment A3).")
+            for group in BRACKET.findall(line):
+                if PAST_ED_SOURCES & set(SID.findall(group)):
+                    out.add("error", "PAST-ED", relpath, n, "Cites an earlier edition of this study ([S020]/[S021]). Cite the original public source, or remove the claim (Amendment A3).")
+                    break
         if EMAIL.search(line):
             out.add("error", "PRIVACY", relpath, n, "Email address in study text. Use the organisation's website instead.")
         if PHONE.search(line):

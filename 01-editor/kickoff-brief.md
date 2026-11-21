@@ -85,3 +85,15 @@ Conditions:
 - Party or candidate work is kept off the books of any business, charity or club.
 
 Running order for A2: PERTH-02 (industry and business-count data) and PERTH-09 (legal and venture parts) start in parallel. PERTH-09 finishes the sector scores once PERTH-02 hands over. Then PERTH-08 draws the figures and PERTH-07 checks. PERTH-06 takes the cleared start-here candidates into 8.2 and 8.9, and PERTH-01 assembles.
+
+## Amendment A3: First public release (approved by Aidan, 22 Nov 2026)
+This edition is the study's **first public release**. The published text does not mention any earlier edition or draft of this study. Work order and per-bot prompts: `01-editor/amendment-A3-work-order.md`.
+- **State the current fact only.** Delete "Edition 1–4", "Ed4", "the 7 November draft", "not a reprint", "replaces Edition 4's…", "not comparable with Edition 4's…" and "Changes from Edition 4". Methods carried over (for example the Values fit definition) are stated as this study's own.
+- **Inherited claims are verified or removed, never just relabelled.** A claim marked "inherited", "Unverified (Ed4)" or cited to S020 or S021 (files of earlier editions) keeps its place only if it is re-sourced to an original public source and cited. Where a figure cannot be re-derived for the 29 councils, say that it is not available, or remove it.
+- **Sources.** S020 and S021 are cited nowhere in the published edition. PERTH-07 marks them withdrawn in the log and leaves them out of Appendix E.7. Unpublished internal compilations are replaced by their original public sources (issue #3).
+- **Title and version.** The published edition is the "First edition", dated at release, with release tag `v1.0`. Working files keep their `Version 1.2-draft-…` lines; PERTH-01 leaves version strings and bot drafting notes out of the published text.
+- **Appendices F and H** describe this edition only. Drop the letter-mapping history, "Changes from Edition 4" and the standing errata list.
+- **Working files are exempt:** READMEs, HANDOFF blocks and files, check reports, this brief and its amendments, assembly notes, and hand-over files addressed to another bot. They are not published.
+- **The study checks enforce this (rule PAST-ED).** A pull request that changes a draft fails while that draft still mentions an earlier edition or cites S020 or S021.
+
+Do the A3 changes in the same branch as each bot's current round (fix round 1 or A2). The goal is that draft-02 is already clean.
