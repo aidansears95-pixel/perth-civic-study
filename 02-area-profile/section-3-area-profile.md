@@ -27,7 +27,7 @@ Source: ABS ERP by LGA, summed to sub-regions [S002]. Growth = (sub-region ERP 2
 ## 3.1 Political: where decision-makers respond most
 Seats and margins are shown because a member holding a seat by a few hundred votes has strong reasons to listen to an organised local group, whatever their party. They are not campaign targets.
 
-**State (fact).** Labor won the March 2025 election with 46 of 59 Assembly seats, Liberal 7, Nationals 6 [S004]. Kalamunda, decided by 82 votes, was the closest district in WA [S004]. On 29 Aug 2026 Luke Herdegen (One Nation) won the Secret Harbour by-election, 57.19% to Labor's Georgia Tree 42.81% after preferences (15,851 to 11,864 votes: from the WAEC by-election results page, not yet re-accessed; unverified), on 78.98% turnout; the result was declared 9 Sep 2026 [S005]. He is One Nation's first member of the Legislative Assembly (secondary) [S006]. Confidence: Medium, matching Appendix B, while the vote counts remain unverified pending [S005]. KQ2.
+**State (fact).** Labor won the March 2025 election with 46 of 59 Assembly seats, Liberal 7, Nationals 6 [S004]. Kalamunda, decided by 82 votes, was the closest district in WA [S004]. On 29 Aug 2026 Luke Herdegen (One Nation) won the Secret Harbour by-election, 57.19% to Labor's Georgia Tree 42.81% after preferences, on 78.98% turnout; the result was declared 9 Sep 2026 [S005]. He is One Nation's first member of the Legislative Assembly (secondary) [S006]. Confidence: High (percentages, turnout and declaration date hold on [S005]). KQ2.
 
 Table 3.1 Closest in-scope state districts, 2025, plus the 2026 by-election (WAEC two-candidate-preferred) [S004][S005]
 
@@ -42,7 +42,7 @@ Table 3.1 Closest in-scope state districts, 2025, plus the 2026 by-election (WAE
 | Kingsley | Joondalup (part), Stirling (Hamersley), Wanneroo (small part of Woodvale) | 3 | Jessica Stojkovski | ALP | 53.46 | 1,914 | 90.99% |
 | Forrestfield (added) | Kalamunda (part: Forrestfield, High Wycombe, Maida Vale, Gooseberry Hill, Wattle Grove), Mundaring (Helena Valley), Swan (Bushmead, part of Hazelmere) | 4 | Stephen Price | ALP | 54.10 | 2,228 | 86.54% |
 | Riverton (added) | Canning (part), Melville (part: Bull Creek, part of Brentwood) | 5, 6 | Jags Krishnan | ALP | 54.23 | 2,350 | 91.80% |
-| Secret Harbour (by-election 29 Aug 2026) | Rockingham (Karnup, Port Kennedy, Secret Harbour, Golden Bay, Singleton); **partly outside scope**: the district also includes Madora Bay and Lakelands in the City of Mandurah | 6 | Luke Herdegen | ON | 57.19 | 3,987 | 78.98% |
+| Secret Harbour (by-election 29 Aug 2026) | Rockingham (Karnup, Port Kennedy, Secret Harbour, Golden Bay, Singleton); **partly outside scope**: the district also includes Madora Bay and Lakelands in the City of Mandurah | 6 | Luke Herdegen | ON | 57.19 | — | 78.98% |
 
 **Forrestfield and Riverton replace Dawesville and Murray-Wellington, which overlap no in-scope LGA. After Kingsley, they are the next-closest metropolitan districts by 2CP (both Labor-held), and Riverton gives Sub-region 5 a seat on the list; both sit outside the 3.5-point band.**
 
@@ -196,7 +196,7 @@ ASCOPE turns the profile into a checklist. For any issue, name the place, the ro
 **Start-here candidates:** council facility-hire pages (Structures); ACNC Charity Register (Organisations); WAEC and AEC member lists (People).
 
 ## 3.10 Sub-region cards
-**Fact rows:** ERP, growth and Area km² from [S002] (area is the sum of LGA areas in that release); born overseas, Christian and ADF "ever served" are Census 2021 shares population-weighted from [S003]; council contest figures, turnout and last-winner votes are from the WAEC 2025 local government report, Appendices 2 and 9 [S009]. **Not re-derived (shown as "—"):** age 65+, volunteering, mortgaged and venue counts. Gap codes (G#) follow Section 5 and are assessments only. Column labels marked (2021) are Census 2021.
+**Fact rows:** ERP and growth from [S002]. Area km² figures are LGA areas from the ABS Regional population 2024–25 release [S002], summed to each sub-region and rounded to one decimal place. Born overseas, Christian and ADF "ever served" are Census 2021 shares population-weighted from [S003]; council contest figures, turnout and last-winner votes are from the WAEC 2025 local government report, Appendices 2 and 9 [S009]. **Not re-derived (shown as "—"):** age 65+, volunteering, mortgaged and venue counts. Gap codes (G#) follow Section 5 and are assessments only. Column labels marked (2021) are Census 2021.
 
 ### 3.10.1 Inner Perth / CBD: Perth, Vincent, Subiaco, South Perth, Victoria Park
 | ERP 2025 | Growth | Area km² | Born overseas (2021) | Christian (2021) | Ever ADF (2021) | 2025 council contests (uncontested) | Turnout range |
@@ -293,10 +293,9 @@ This sub-region has two three-way or new-party contests (Fremantle, Secret Harbo
 1. Re-derive per sub-region from Census 2021 GCP tables: age 65+, volunteering, mortgaged, denominations and industry mix (KQ1, KQ3, KQ8).
 2. ACNC charity counts by sub-region: deferred on 15 Nov; may be reopened (see Section 4) (KQ3, KQ5).
 3. Table 3.1 overlaps are area-based; elector-weighted check when boundaries.wa.gov.au is back (OQ-1), including the Claremont sliver in Nedlands. Curtin/West Perth conflict between the ABC guide and ABS CED (OQ-2) (KQ2).
-4. Secret Harbour by-election vote counts (15,851 / 11,864) remain unverified: one fetch of the WAEC results page on 15 Nov failed (404 on the guessed URL; the results app is not machine-readable) (KQ2).
-5. Confirm METRONET Midland and Karnup project status from metronet.wa.gov.au (KQ1, KQ8).
-6. Re-check 2027 electors'-meeting dates for the 29 councils and log their sources (KQ7, KQ9).
-7. Confirm what WAEC's "Name changed" outcome means for One Nation's 2029 ballot name (KQ5, KQ7).
+4. Confirm METRONET Midland and Karnup project status from metronet.wa.gov.au (KQ1, KQ8).
+5. Re-check 2027 electors'-meeting dates for the 29 councils and log their sources (KQ7, KQ9).
+6. Confirm what WAEC's "Name changed" outcome means for One Nation's 2029 ballot name (KQ5, KQ7).
 
 ---
 
@@ -316,7 +315,8 @@ This sub-region has two three-way or new-party contests (Fremantle, Secret Harbo
 - **From:** PERTH-02 Area Profile Analyst
 - **To:** PERTH-07 Fact-Checker (re-check changed lines); copy PERTH-01 Editor-in-Chief
 - **Branch:** fix-round-1/perth-02
-- **Status:** CR-010 (f) Area km² sourced to [S002]; Amendment A3 earlier-edition mentions removed from section-3, section-4 and appendix-B. Ready for re-check. Do not merge until cleared.
-- **Provisional IDs:** none. New citations use existing log IDs only ([S002], [S177], [S236], [S195], [S210], [S014]).
+- **Status:** CR-010 (f) Area km² sourced to [S002] with the prescribed source note; Amendment A3 earlier-edition mentions removed; CR-009 F05 applied (Secret Harbour raw 2CP counts dropped). Ready for re-check. Do not merge until cleared.
+- **Provisional IDs:** none. New citations use existing log IDs only ([S002], [S177], [S236], [S195], [S210], [S014], [S005]).
 - **Re-sourced claims:** listed in the pull request body.
 - **Removed claims:** listed in the pull request body.
+- **CR-009 F05:** [S005] confirms 57.19% / 42.81%, turnout 78.98% and the 9 Sep 2026 declaration, but does not print 15,851 / 11,864. Those raw counts and the derived 3,987 vote gap have been dropped from published text. Confidence for the [S005] figures is High. The related open item is closed by removal.
