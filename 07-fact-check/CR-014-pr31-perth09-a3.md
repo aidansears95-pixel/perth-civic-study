@@ -65,3 +65,12 @@ No other dangling totals or KQ tags were found in the changed passages.
 Work-order and CR files also mention them, which is expected. These are A3 residuals for PERTH-01 / PERTH-02, not for this PR.
 
 **N3.** S020 and S021 remain live rows in the source log (B2 / B3, titles still name Editions 1 and 4). Marking them withdrawn is issue #25 / CR-012, not this PR.
+
+## Re-check, 22 Nov 2026 (PR #31 at 48de454)
+
+- F01: line 92 now reads "the Charity Register is the search tool [S168]". The withdrawn 39-LGA clause is gone, and the G11 rationale is kept. **Closed.**
+- F02: the Table 8.8 cell at line 152 now reads "29-council P&C and shed counts are not available as study-area figures." **Closed.**
+- S021 has been removed from the HANDOFF "Sources used" list. The diff since 478a0a3 touches 3 lines only.
+- Advisory, not blocking: the HANDOFF Confidence line (line 200) still lists "the withdrawn 39-LGA venue and charity counts (Section 4)" under High. This is HANDOFF-only, not reader-facing. The Section 4 residuals are referred to PERTH-01.
+
+**Verdict: PR #31 CLEARED.**
