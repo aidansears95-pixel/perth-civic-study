@@ -225,33 +225,33 @@ The 19 roles are tied to place: isolation is a growth-corridor venue problem, fi
 ## 5.4 Scoring
 **Tags: KQ1, KQ3, KQ9**
 
-Scale (unchanged from Edition 4): Depth 1 = minor inconvenience, 5 = function failing; Breadth 1 = one locality, 5 = whole study area; Feasibility 1 = needs government or large funds, 5 = one volunteer can start this month; Values fit 1 = little overlap, 5 = core shared priority (self-reliance, local control, family, safety); Coverage (inverted) 1 = well covered, 5 = largely unmet.
+Scale: Depth 1 = minor inconvenience, 5 = function failing; Breadth 1 = one locality, 5 = whole study area; Feasibility 1 = needs government or large funds, 5 = one volunteer can start this month; Values fit 1 = little overlap, 5 = core shared priority (self-reliance, local control, family, safety); Coverage (inverted) 1 = well covered, 5 = largely unmet.
 
 All scores are **assessments**. Ties are ordered by Depth, then by confidence, then by Values fit.
 
-| Rank | ID | Gap | Depth | Breadth | Feas. | Values | Cov. (inv.) | Total /25 | Change this pass | Confidence |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | G1 | Uncontested council seats | 5 | 4 | 3 | 4 | 4 | 20 | = ; confidence raised (29-LGA WAEC counts) | High — [S009] |
-| 2 | G16 | LG reform bill | 3 | 5 | 5 | 4 | 3 | 20 | = | High — bill stage [S010][S237][S175] |
-| 3 | G19 | Housing and renters' forum | 5 | 5 | 2 | 4 | 3 | 19 | = ; evidence updated (rents and listings) | Medium — REIWA [S012][S013]; local coverage unmapped |
-| 4 | G12 | Volunteers aged 25–34 | 4 | 5 | 3 | 3 | 4 | 19 | = ; rate still not re-derived | Medium — inherited 39-LGA rate [S021] |
-| 5 | G18 | Local community-safety voice | 4 | 4 | 3 | 5 | 3 | 19 | = ; Mandurah dropped from Where | Low — rates carried from 7 Nov extract [S180]; coverage unmapped |
-| 6 | G11 | Thin charity boards | 4 | 5 | 4 | 3 | 3 | 19 | Coverage 4→3 (39-LGA counts withdrawn) | Low — no 29-council extract; function retained |
-| 7 | G2 | Low-turnout council races | 4 | 4 | 3 | 4 | 3 | 18 | = ; turnout range re-sourced | High — [S009] |
-| 8 | G14 | Bushfire mitigation on State land | 4 | 2 | 4 | 5 | 3 | 18 | = ; Peel dropped from Where; Breadth still 2 | Medium — WALGA position [S236] |
-| 9 | G15 | Local news coverage | 3 | 5 | 3 | 3 | 4 | 18 | = ; ownership updated | Medium — [S014][S015]; coverage unmeasured |
-| 10 | G3 | Electors' meetings and question time | 2 | 4 | 5 | 3 | 4 | 18 | = | Medium — attendance unmeasured |
-| 11 | G13 | Fishing-community voice | 4 | 2 | 4 | 5 | 2 | 17 | = ; Where restated to Sub-regions 3 and 6 | Medium — closure inherited [S021]; inquiry re-accessed 15 Nov [S177][S178] |
-| 12 | G6 | Volunteer bushfire brigades | 5 | 3 | 3 | 4 | 2 | 17 | = ; Peel dropped; Hills and fringe retained | Medium — brigade ageing confirmed [S236]; station counts [S167] |
-| 13 | G5 | Residents' and ratepayers' associations | 3 | 3 | 4 | 4 | 3 | 17 | = ; Where restated | Medium |
-| 14 | G9 | School boards and P&Cs | 3 | 4 | 4 | 3 | 3 | 17 | = ; 234-body count withdrawn | Low — function retained, counts withdrawn |
-| 15 | G8 | Rotary, Lions and service clubs | 2 | 4 | 5 | 3 | 3 | 17 | = | Medium — ABC item unverified [S021] |
-| 16 | G7 | RSL sub-branches | 3 | 2 | 4 | 4 | 3 | 16 | = ; Where restated to Sub-region 6 and Kalamunda | Medium — ADF shares [S003]; renewal unverified |
-| 17 | G10 | Men's sheds | 2 | 3 | 5 | 3 | 3 | 16 | = ; 39-shed count withdrawn | Low — function retained, counts withdrawn |
-| 18 | G4 | Council advisory groups | 2 | 3 | 4 | 2 | 3 | 14 | = | Low |
-| 19 | G17 | State infrastructure siting voice | 3 | 2 | 3 | 3 | 2 | 13 | = ; Nedlands member label corrected | Medium — campaign documented, re-accessed 15 Nov |
+| Rank | ID | Gap | Depth | Breadth | Feas. | Values | Cov. (inv.) | Total /25 | Confidence |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | G1 | Uncontested council seats | 5 | 4 | 3 | 4 | 4 | 20 | High — [S009] |
+| 2 | G16 | LG reform bill | 3 | 5 | 5 | 4 | 3 | 20 | High — bill stage [S010][S237][S175] |
+| 3 | G19 | Housing and renters' forum | 5 | 5 | 2 | 4 | 3 | 19 | Medium — REIWA [S012][S013]; local coverage unmapped |
+| 4 | G12 | Volunteers aged 25–34 | 4 | 5 | 3 | 3 | 4 | 19 | High — Census 2021 G23, 29 councils [P03-01] |
+| 5 | G18 | Local community-safety voice | 4 | 4 | 3 | 5 | 3 | 19 | Low — rates as extracted 7 Nov 2026 [S180]; coverage unmapped |
+| 6 | G11 | Thin charity boards | 4 | 5 | 4 | 3 | 3 | 19 | Low — no 29-council counts; function retained |
+| 7 | G2 | Low-turnout council races | 4 | 4 | 3 | 4 | 3 | 18 | High — [S009] |
+| 8 | G14 | Bushfire mitigation on State land | 4 | 2 | 4 | 5 | 3 | 18 | Medium — WALGA position [S236] |
+| 9 | G15 | Local news coverage | 3 | 5 | 3 | 3 | 4 | 18 | Medium — [S014][S015][P03-11]; coverage unmeasured |
+| 10 | G3 | Electors' meetings and question time | 2 | 4 | 5 | 3 | 4 | 18 | Medium — attendance unmeasured |
+| 11 | G13 | Fishing-community voice | 4 | 2 | 4 | 5 | 2 | 17 | Medium — closure [P03-02]; inquiry re-accessed 15 Nov [S177][S178] |
+| 12 | G6 | Volunteer bushfire brigades | 5 | 3 | 3 | 4 | 2 | 17 | Medium — brigade ageing confirmed [S236]; station counts [S167] |
+| 13 | G5 | Residents' and ratepayers' associations | 3 | 3 | 4 | 4 | 3 | 17 | Medium — Melville electors' meeting [P03-10]; new-estate gap assessed |
+| 14 | G9 | School boards and P&Cs | 3 | 4 | 4 | 3 | 3 | 17 | Low — function retained, counts not available |
+| 15 | G8 | Rotary, Lions and service clubs | 2 | 4 | 5 | 3 | 3 | 17 | Medium — national report [P03-03]; no WA club data |
+| 16 | G10 | Men's sheds | 2 | 3 | 5 | 3 | 3 | 16 | Low — function retained, counts not available |
+| 17 | G7 | RSL sub-branches | 3 | 2 | 4 | 4 | 2 | 15 | Medium — ADF shares [S003]; RSL WA membership and format [P03-04][P03-05] |
+| 18 | G4 | Council advisory groups | 2 | 3 | 4 | 2 | 3 | 14 | Low — one documented council [P03-09] |
+| 19 | G17 | State infrastructure siting voice | 3 | 2 | 3 | 3 | 2 | 13 | Medium — campaign documented, re-accessed 15 Nov |
 
-*G16 Depth remains 3 (amalgamation and election-cycle changes are structural) and Values 4 (local control); Coverage remains 3 because WALGA now actively contests the bill. G13 coverage remains 2 (Ministerial Advisory Committee and parliamentary inquiry). G11 is the only score changed this pass: Coverage is lowered from 4 to 3 because the 39-LGA board counts are withdrawn and the scale of the gap in the 29 councils is unmeasured. That drops G11 from a three-way tie at 20 to a four-way tie at 19, ordered after G19 (higher Depth), G12 (higher confidence) and G18 (equal Depth and confidence, higher Values fit).*
+*G16 Depth is 3 (amalgamation and election-cycle changes are structural) and Values 4 (local control); Coverage is 3 because WALGA actively contests the bill. G13 Coverage is 2 (Ministerial Advisory Committee and parliamentary inquiry). G11 Coverage is 3, not higher, because the scale of the gap in the 29 councils is unmeasured. G7 Coverage is 2 because RSL WA reports growing WA service membership and is itself addressing the sub-branch format problem through its online sub-branch [P03-04][P03-05]. The four gaps tied at 19 are ordered G19 (higher Depth), G12 (higher confidence), G18 (equal Depth and confidence, higher Values fit), G11.*
 
 ### What this means for organisers
 Use the ranking to choose a first role, not to ignore everything below the line. A Low-confidence gap (G11, G18, G9, G10) can still be the right local starting point if it is the one your neighbours already feel. Revisit G11 when 29-council ACNC counts exist.
@@ -264,9 +264,9 @@ Use the ranking to choose a first role, not to ignore everything below the line.
 1. **G1 Uncontested council seats (20).** The deepest failure in the catalogue: where no-one stands, residents lose the vote entirely. In the 29 councils, 11 of 102 elections were uncontested in 2025 and 15 of 149 positions were filled unopposed, with the densest cluster in the Western suburbs and further vacancies in Subiaco, Canning, Armadale, Wanneroo, Mundaring and Fremantle [S009]. The reform bill's backfill rule eases the symptom but not the cause. With the 16 October 2027 elections eleven months away, candidate-information work now has a clear deadline. Assessment, high confidence on the election facts.
 2. **G16 Local government reform bill (20).** The bill is live in Parliament and will reshape elections, vacancies and boundaries; the public debate is currently between the Minister and WALGA, with little documented resident voice [S010][S237][S175][S176]. A briefing and letters to every local MP, of every party, are cheap and well-timed. High confidence on the facts; the "low understanding" judgement is an assessment.
 3. **G19 Housing and renters' forum (19).** The most widely felt problem: rents at record highs ($750 / $700 a week) and vacancy at 1.7% [S012][S013]. Feasibility is low for outsiders on supply itself, but a local forum can carry renters' and young families' experience into council planning, alongside the statewide Make Renting Fair WA coalition rather than instead of it. Medium confidence; local tenant-advocacy coverage is not yet mapped.
-4. **G12 Volunteers aged 25–34 (19).** The age group most absent from volunteering, on the inherited Edition 4 rate, is also the one most needed by brigades, clubs and boards. Peer invitation is cheap and testable. Medium confidence, because the 12.4% / 16.2% rate has not been re-derived for the 29 councils.
-5. **G18 Local community-safety voice (19).** Official data extracted on 7 November show recorded offence rates in the Perth and Cannington districts about 2.5 times Joondalup's [S180]. Safety is a core values-fit issue, and residents can work alongside police and council plans in Inner Perth / CBD, the South-eastern suburbs and the Fremantle district. Low confidence on coverage until Neighbourhood Watch and council committees are mapped. Mandurah is not an in-scope starting place.
-6. **G11 Thin charity boards (19).** Taking a treasurer or secretary seat is one person's decision and builds trust quickly, and it remains the main Direct route into resource skills (§5.6). It falls from a tie at 20 because the 39-LGA counts are withdrawn; the function is retained, the scale in the 29 councils is unmeasured. Low confidence until a 29-council extract exists.
+4. **G12 Volunteers aged 25–34 (19).** The age group least likely to volunteer in the 29 councils (11.6% against 15.2% of all people aged 15+, Census 2021 [P03-01]) is also the one most needed by brigades, clubs and boards. Peer invitation is cheap and testable. High confidence on the rate; the remedy is an assessment.
+5. **G18 Local community-safety voice (19).** Official data extracted on 7 November 2026 show recorded offence rates in the Perth and Cannington districts about 2.5 times Joondalup's [S180]. Safety is a core values-fit issue, and residents can work alongside police and council plans in Inner Perth / CBD, the South-eastern suburbs and the Fremantle district. Low confidence on coverage until Neighbourhood Watch and council committees are mapped. Mandurah is not an in-scope starting place.
+6. **G11 Thin charity boards (19).** Taking a treasurer or secretary seat is one person's decision and builds trust quickly, and it remains the main Direct route into resource skills (§5.6). Its Coverage score is held at 3 because the scale of the gap in the 29 councils is unmeasured; the function is retained. Low confidence until a 29-council extract exists.
 7. **G2 Low-turnout council races (18).** Turnout between 24.2% and 39.8% gives small, organised blocs disproportionate weight, especially in Cambridge and the Northern suburbs [S009]. Structural reform (WAEC-run elections) is years away, so local turnout work matters for 2027. High confidence.
 8. **G14 Bushfire mitigation on State land (18).** A documented safety need in the Eastern suburbs and Hills and the Armadale hills, with the season starting in December 2026. Narrow geography but strong values fit; council motions and MP letters are proven routes. Medium confidence. Peel is not in scope.
 9. **G15 Local news coverage (18).** Without council reporting, G1–G3 and G16 remain invisible. A council-meeting newsletter is within reach of one writer, and independent locals (POST, Herald, Echo, Yanchep News) are the first places to offer copy. Medium confidence.
@@ -282,7 +282,7 @@ If you can do only one thing before Christmas 2026 (AWST), prepare a non-partisa
 ## 5.6 Function coverage view
 **Tags: KQ3, KQ5, KQ9**
 
-● = main function built by the role; ○ = little or none (assessment). The six headings below are the Edition 4 gap-role set used in the 7 November draft (People, Resources, Coordination, Communication, Local presence, Events). Section 6.9 v1.2 uses a slightly different vocabulary for the *right-side network* (Local presence, Resources, Convening, Communication, Volunteers / service, Parliamentary voice). Shared dimensions — Resources, Communication, Local presence — can be compared directly. "People" in this table is closest to 6.9's "Volunteers / service"; "Coordination" is closest to "Convening"; "Events" has no direct 6.9 equivalent (6.9 uses "Parliamentary voice" instead).
+● = main function built by the role; ○ = little or none (assessment). The six headings below are the study's gap-role set (People, Resources, Coordination, Communication, Local presence, Events). Section 6.9 v1.2 uses a slightly different vocabulary for the *right-side network* (Local presence, Resources, Convening, Communication, Volunteers / service, Parliamentary voice). Shared dimensions — Resources, Communication, Local presence — can be compared directly. "People" in this table is closest to 6.9's "Volunteers / service"; "Coordination" is closest to "Convening"; "Events" has no direct 6.9 equivalent (6.9 uses "Parliamentary voice" instead).
 
 | ID | Gap | People | Resources | Coordination | Communication | Local presence | Events |
 |---|---|---|---|---|---|---|---|
@@ -307,7 +307,7 @@ If you can do only one thing before Christmas 2026 (AWST), prepare a non-partisa
 | G19 | Housing and renters' forum | ● | ○ | ● | ● | ● | ● |
 | | **Count (of 19)** | **14** | **3** | **13** | **12** | **14** | **10** |
 
-**Reading (assessment).** Resources are systematically missing: only 3 of 19 roles (brigades, service clubs, charity boards) build money, equipment or grant capacity. Communication is better covered than in Edition 4 because G17–G19 are voice functions. Local presence and people remain the strongest. Implication: outsiders need their own resource base — an incorporated association able to hold funds and apply for grants — alongside any gap role; and G11 (treasurer roles) is still the main route into resource skills, even though its *count* is unmeasured for the 29 councils.
+**Reading (assessment).** Resources are systematically missing: only 3 of 19 roles (brigades, service clubs, charity boards) build money, equipment or grant capacity. Communication is relatively well covered because G17–G19 are voice functions. Local presence and people remain the strongest. Implication: outsiders need their own resource base — an incorporated association able to hold funds and apply for grants — alongside any gap role; and G11 (treasurer roles) is still the main route into resource skills, even though its *count* is unmeasured for the 29 councils.
 
 Compared with the right side's profile in Section 6.9 v1.2 (strong resources and communication, thin local presence in the growth corridors — Wanneroo, Swan, Armadale, Gosnells, Cockburn, Kwinana, and most of Joondalup and the inner southern coast), the gap roles are complementary, not duplicative. Filling G5, G6, G12, G18 and G19 in those corridors is how an independent organiser acquires the local presence that 6.8 and 6.9 mark as Thin. Secret Harbour is recorded in Section 6 as a One Nation foothold, not as a reason to treat Sub-region 6 as already covered.
 
@@ -325,11 +325,11 @@ All actions are legal, public-process and achievable in November–December 2026
 |---|---|---|---|---|---|
 | 1 | G1 Uncontested seats | Using the WAEC 2025 Local Government Elections report [S009], list the elections in your sub-region that were uncontested or had one more candidate than vacancies. Book a council or library room and hold a one-hour, non-partisan "How to stand for council in 2027" session using WAEC and DLGSC public candidate guidance; invite all residents. Priority councils: Peppermint Grove, Nedlands, Cambridge, Mosman Park, Subiaco, Canning, Armadale, Wanneroo, Mundaring and Fremantle. | Medium (one-off ~8 hrs, then 2 hrs/wk) | Western suburbs first, then the other named councils | Both |
 | 2 | G16 LG reform bill | Download the bill and explanatory memorandum from the Parliament of WA bill page [S010]; write a one-page plain-English summary (election cycle, backfill, amalgamation provisions, and the 2031 start for all-up cycles [S175]); send a short letter to your MLA and region MLCs of every party, and to any Independent, and invite them to a 45-minute residents' briefing. | Low (≈4 hrs one-off) | All | Pressure |
-| 3 | G19 Housing forum | Check your council's current local planning strategy or scheme-amendment consultations; attend the next council meeting and lodge a public question on rental supply in the LGA; convene a first renters-and-residents meeting at a community hall to collect experience for planning submissions. Work alongside Make Renting Fair WA [S037][S121] on tenancy process, and state plainly any disagreement on rent caps. Use current REIWA figures ($750 / $700; vacancy 1.7%; 2,144 listings) [S012][S013], not the superseded 7 November percentages. | Medium (2–4 hrs/wk) | Growth corridors (Wanneroo, Swan, Armadale, Kwinana, Rockingham) and infill precincts (Nedlands, Melville, Inner Perth / CBD) first | Both |
+| 3 | G19 Housing forum | Check your council's current local planning strategy or scheme-amendment consultations; attend the next council meeting and lodge a public question on rental supply in the LGA; convene a first renters-and-residents meeting at a community hall to collect experience for planning submissions. Work alongside Make Renting Fair WA [S037][S121] on tenancy process, and state plainly any disagreement on rent caps. Use current REIWA figures ($750 / $700; vacancy 1.7%; 2,144 listings) [S012][S013]. | Medium (2–4 hrs/wk) | Growth corridors (Wanneroo, Swan, Armadale, Kwinana, Rockingham) and infill precincts (Nedlands, Melville, Inner Perth / CBD) first | Both |
 | 4 | G12 Volunteers 25–34 | Partner with one existing club, brigade or shed and run a short "bring a mate" session (single two-hour task, family-friendly, weekend). Each organiser personally invites three people aged 25–34; record how many return. Bushfire-season preparation (Dec 2026–Mar 2027) is a natural hook in the Eastern suburbs and Hills and the Armadale hills. | Low (≈4 hrs one-off) | Northern, South-eastern, and Fremantle and southern coast corridors; Hills and fringe for the brigade variant | Direct |
 | 5 | G18 Local community-safety voice | Ask the council for its current community-safety plan and any Neighbourhood Watch or safety-committee contacts. Walk one park or path with neighbours, note lighting and sight-lines, and lodge a short, sourced note with the council and the local police district office, using the police caveat that precinct rates are not neighbourhood rates [S179][S180]. Do not treat Mandurah as in-scope. | Medium (2–3 hrs to start) | Inner Perth / CBD, South-eastern suburbs (Cannington and Armadale districts), Fremantle district | Both |
 
-**Just outside the top five, still a strong first action:** G11 — search the ACNC register for member-based charities in your postcode (P&Cs, sheds, sporting and community associations) and, through each body's published contact point, offer to serve as treasurer, secretary or minute-taker, or register skills with Volunteering WA. Low effort, Direct, any suburb. Do not cite the withdrawn 39-LGA board counts as if they described the 29 councils.
+**Just outside the top five, still a strong first action:** G11 — search the ACNC register for member-based charities in your postcode (P&Cs, sheds, sporting and community associations) and, through each body's published contact point, offer to serve as treasurer, secretary or minute-taker, or register skills with Volunteering WA. Low effort, Direct, any suburb. Do not cite board counts from other geographies as if they described the 29 councils.
 
 ### What this means for organisers
 Pick one row and finish it. A completed candidate session, a one-page bill briefing, a first housing meeting, a recorded "bring a mate" test, or a short safety walk with a written note to council will do more than a plan to do all five. Keep party work off the premises of any body marked †.
@@ -352,31 +352,10 @@ Service first, politics elsewhere. If a role would require you to hide a party i
 
 ---
 
-### Figures changed for the new scope
-
-| Item | 7 Nov draft / Ed4 | Now (15 Nov 2026) | Source |
-|---|---|---|---|
-| Study area | 39 LGAs, 5 sub-regions (incl. Peel) | 29 LGAs, 6 approved sub-regions | [S001]; kick-off brief |
-| Uncontested 2025 contests | 16 of 120 | 11 of 102 elections; 15 of 149 positions unopposed | [S009] |
-| Council turnout | Statewide 29.7%; study-area median 28.9%; 28% of races won with under 1,000 votes | Statewide 29.6% (postal 29.7%); range 24.2% (Cambridge) to 39.8% (Fremantle); last-winner medians 415–3,093; lowest winning vote 233 (East Fremantle) | [S009] |
-| Housing / rents | $750/wk, +7.3% y/y; vacancy 1.7%; under 2,000 listings | $750 houses / $700 units (Oct 2026, unchanged on the month); vacancy 1.7% (end Sep); 2,144 listings (end Oct). The +7.3% and "under 2,000" figures are superseded | [S012][S013] |
-| Venues (isolation / G5, G10) | Northern 2.7 per 10k (old definitions, 39 LGAs) | Northern 2.8 non-pitch venues per 10,000 (new OSM definitions, 29 LGAs; not comparable with Ed4) | [S167][S002] |
-| ACNC counts (G9, G10, G11) | 4,004 charities; 1,290 with ≤3 responsible persons; 234 P&Cs; 39 sheds | Withdrawn; not reused. Sub-region breakdown deferred | Section 4; [S168] |
-| Isolation / 65+ | Peel 25.2% aged 65+ | Figure dropped (out of scope). 65+ not re-derived for the 29 councils | — |
-| Fishing Where | Peel, Southern; MPs in Dawesville and Murray-Wellington | Northern coast and Fremantle and southern coast; those MPs out of scope | §3.7; [S021][S177][S178] |
-| Brigades / mitigation Where | Eastern, Peel | Eastern suburbs and Hills; Armadale hills; Wanneroo fringe | §3.2, §3.7; [S167] |
-| Community-safety Where | Incl. Mandurah / Peel | Mandurah district rate retained only as context; in-scope Where is Perth, Cannington, Armadale, Fremantle (and Midland secondary) | [S180] |
-| Nedlands member (G17) | "Liberal MLA for Nedlands" as rally supporter | Sitting member is an Independent since 25 June 2026; party label withdrawn | Section 6.1 |
-| Media ownership (G15) | SCMG / Community Newspaper Group notes | Seven Media Group from 10 Nov 2026 [S014][S015]; Tapt Media owns 6PR [S018] | §3.5 |
-| G11 score | 20 (tied 2nd) | 19 (6th); Coverage 4→3 | §5.4 |
-| Top 5 | G1, G11, G16, G19, G12 | G1, G16, G19, G12, G18 | §5.5, §5.7 |
-
----
-
 ### Open questions (Section 5)
 
 1. **ACNC charity, P&C, shed and thin-board counts by sub-region.** Deferred on 15 November 2026; this pass did not download the register. Method if reopened: [S168] plus an ABS postcode-to-LGA correspondence, then a cut by charity type (member association versus trust) (G9, G10, G11). KQ3, KQ5.
-2. Re-derive volunteering (including ages 25–34), age 65+ and mortgaged shares for the 29 LGAs from Census 2021 GCP tables (G12, G10, cost-of-living row). KQ1, KQ3.
+2. Derive age 65+ and mortgaged shares for the 29 LGAs from Census 2021 GCP tables (G10, cost-of-living row). The 25–34 volunteering rate is derived (G12) [P03-01]. KQ1, KQ3.
 3. Sample council minutes for electors' meeting and question-time attendance across the 29 councils (G3). KQ3, KQ7.
 4. Confirm the demersal inquiry's reporting date and terms of reference, and re-access [S177][S178] before publication (G13). KQ1, KQ3.
 5. Obtain DBCA prescribed-burn achievement versus target for the Swan region, 2025–26 (G14). KQ1, KQ3.
@@ -385,10 +364,7 @@ Service first, politics elsewhere. If a role would require you to hide a party i
 8. FY2025–26 versus 2024–25 crime trend not computed; re-download [S179][S180] before publication (G18). KQ1.
 9. Map tenant-advocacy bodies' local presence by sub-region (G19). Make Renting Fair WA is documented statewide [S037][S121]. KQ3.
 10. Should v1.2 adopt police-district crime rates as a standing indicator in Appendix C? Police districts do not match the six sub-regions. KQ9.
-11. Re-verify Edition 4-only items used here: ABC 29 January 2026 service-club membership, RSL WA renewal messaging, the March 2026 Peppermint Grove and Nedlands Coastal extraordinary elections, and DFES volunteer numbers [S021]. KQ3.
-12. Confirm whether the 12 November 2026 Matilda Bay Parliament House rally proceeded, and on what terms (G17). KQ1.
-
-**Resolved this pass (not carried forward as open questions):** sub-regions are the six approved groupings; the kick-off brief exists and does not change scoring weights; uncontested 2025 elections are now tabulated for the 29 councils [S009]; Section 6.9 v1.2 functions differ in vocabulary and are noted in §5.6.
+11. Confirm whether the 12 November 2026 Matilda Bay Parliament House rally proceeded, and on what terms (G17). KQ1.
 
 ---
 
