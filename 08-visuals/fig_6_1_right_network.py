@@ -48,6 +48,6 @@ network_figure(G, G, "fig-6-1-right-network", parties=set(PARTIES),
              "so link counts are not comparable between Figures 6.1 and 7.1. Descriptive only; a link is drawn only where a public "
              "source records it. Same method, styling and sidebar scale as Figure 7.1. KQ5.",
     cap_source="Section 6.6 link table; Section 6.10 (AEC FY2024–25 party, associated-entity and donor returns) [S073][S188][S196][S026][S185]; "
-               "redraw of Edition 4 Figure 6.1 by PERTH-08.",
+               "drawn by PERTH-08.",
     net_h=3.5)
 for n, k in sorted(dict(G.degree()).items(), key=lambda kv: -kv[1]): print(k, n)
