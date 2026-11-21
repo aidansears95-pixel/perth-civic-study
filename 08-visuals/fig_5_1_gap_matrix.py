@@ -31,14 +31,14 @@ for (d, b), gs in cells.items():
         else:            col, mk, w = CAPTION, "", "normal"
         if mk: ax.text(d-0.44, y, mk, color=col, fontsize=10, va="center", **SYM)
         ax.text(d-0.33, y, f"{gid} {name}", color=TEXT if rank <= 10 else CAPTION, fontsize=9, va="center", fontweight=w)
-        ax.text(d-0.33, y-0.15, f"rank {rank} · total {tot}/25", color=CAPTION, fontsize=7.8, va="center")
+        ax.text(d-0.33, y-0.15, f"rank {rank} · total {tot}/25", color=CAPTION, fontsize=8.6, va="center")
 ax.set_xlim(1.5, 5.5); ax.set_ylim(1.5, 5.5); ax.set_aspect("auto")
 ax.set_xticks(range(2, 6), ["2", "3", "4", "5\nfunction failing"])
 ax.set_yticks(range(2, 6), ["2", "3", "4", "5\nwhole\nstudy area"])
 ax.set_xlabel("Depth (how deeply felt)"); ax.set_ylabel("Breadth (how widely felt)")
 for sp in ("left", "bottom"): ax.spines[sp].set_visible(False)
 ax.tick_params(length=0)
-ax.text(5.48, 5.52, "deep and wide", ha="right", va="bottom", fontsize=8.5, color=CAPTION, style="italic")
+ax.text(5.48, 5.52, "deep and wide", ha="right", va="bottom", fontsize=8.8, color=CAPTION, style="italic")
 ax.set_title("Four of the top five gaps score 4 or more on both Depth and Breadth; G16 is study-wide but less deep", loc="left")
 lx = 0.5
 for mk, col, lab in [(MARKS["priority"], PRIORITY, "Top five (ranks 1–5; start-here actions in 5.7)"),

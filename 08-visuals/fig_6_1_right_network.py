@@ -29,27 +29,25 @@ for p in PARTIES: G.nodes[p]["party"] = True
 G.nodes["WA Labor"]["ref"] = True
 assert G.number_of_nodes() == 16 and G.number_of_edges() == 14, (G.number_of_nodes(), G.number_of_edges())
 
-pos = layout(G)
-OFF = {}
-fig = plt.figure(figsize=(13.5, 9.6))
-ax = fig.add_axes([0.03, 0.30, 0.64, 0.64]); sb = fig.add_axes([0.70, 0.30, 0.27, 0.64])
-draw_network(ax, G, pos, OFF)
-sidebar(sb, G, "Link count by organisation",
-        "Distinct linked organisations per node, counted from the Section 6.6 link table (all four tie types). "
-        "Bar scale is shared with Figure 7.1 (maximum 14). Counts describe documented public ties only; "
-        "they are not a measure of size, influence or importance.")
-fig.text(0.03, 0.965, "Documented right-side links cluster around the Liberal Party (WA) and its associated entities, "
-         "with a smaller shooting-sports money cluster", fontsize=11)
-legend(fig, {"formal", "money", "rivalry"}, y=0.135)
-fig.text(0.03, 0.118, "Not drawn: the documented rupture between the Liberal Party (WA) and the member for Nedlands "
-         "(Independent since 25 June 2026) [S190][S191], because both network figures show organisations only. "
-         "CCIWA, UDIA, Property Council, REIWA, Recfishwest, RSL, brigades\nand churches have no documented formal or money "
-         "link in the returns reviewed (6.6) and are omitted for that reason only. Bipartisan donors are not part of a command "
-         "structure (6.6, 6.10).", fontsize=7.6, color=CAPTION)
-caption(fig, "Figure 6.1.", "Right-side connection network, organisation level, as at 15 November 2026 (AWST): documented formal, disclosed-money "
-        "and rivalry links from Section 6.6, with FY2024–25 amounts from Section 6.10.\nDescriptive only; a link is drawn only where a public "
-        "source records it. Drawn with the same method, styling and sidebar scale as Figure 7.1. KQ5.",
-        "Section 6.6 link table; Section 6.10 (AEC FY2024–25 party, associated-entity and donor returns) [S073][S188][S196][S026][S185]; "
-        "redraw of Edition 4 Figure 6.1 by PERTH-08.", y=0.012)
-save_all(fig, "fig-6-1-right-network")
+network_figure(G, G, "fig-6-1-right-network", parties=set(PARTIES),
+    title="Documented right-side links cluster around the Liberal Party (WA) and its associated entities,\n"
+          "with a smaller shooting-sports money cluster",
+    side_title="Link count by organisation, by tie type",
+    side_note="Distinct linked organisations per organisation, counted from the Section 6.6 link table (all four tie types). "
+              "Bar scale is shared with Figure 7.1 (maximum 14). Counts describe documented public ties only; "
+              "they are not a measure of size, influence or importance.",
+    used={"formal", "money", "rivalry"},
+    footnote="Not drawn: the documented rupture between the Liberal Party (WA) and the member for Nedlands "
+             "(Independent since 25 June 2026) [S190][S191], because both network figures show organisations only. "
+             "CCIWA, UDIA, Property Council, REIWA, Recfishwest, RSL, brigades and churches have no documented formal or money "
+             "link in the returns reviewed (6.6) and are omitted for that reason only. Bipartisan donors are not part of a command "
+             "structure (6.6, 6.10).",
+    cap_label="Figure 6.1.",
+    cap_text="Right-side connection network, organisation level, as at 15 November 2026 (AWST): documented formal, disclosed-money "
+             "and rivalry links from Section 6.6, with FY2024–25 amounts from Section 6.10. Section 6 did not record co-hosted events, "
+             "so link counts are not comparable between Figures 6.1 and 7.1. Descriptive only; a link is drawn only where a public "
+             "source records it. Same method, styling and sidebar scale as Figure 7.1. KQ5.",
+    cap_source="Section 6.6 link table; Section 6.10 (AEC FY2024–25 party, associated-entity and donor returns) [S073][S188][S196][S026][S185]; "
+               "redraw of Edition 4 Figure 6.1 by PERTH-08.",
+    net_h=3.5)
 for n, k in sorted(dict(G.degree()).items(), key=lambda kv: -kv[1]): print(k, n)
