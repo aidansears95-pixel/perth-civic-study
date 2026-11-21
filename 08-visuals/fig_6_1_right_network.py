@@ -1,4 +1,6 @@
-"""Figure 6.1 - right-side connection network (organisation level), redraw invited in Section 6.6.
+"""Figure 6.1 - right-side connection network (organisation level).
+22 Nov 2026: adds WASA -> Shooters, Fishers and Farmers ($12,500) and WASA -> Australian Christians ($3,800) [S073]
+from Section 6.6 as updated in PR #32 (fix-round-1/perth-04, 7e729cd; not merged when drawn).
 Data: final draft Section 6.6 'Documented links re-checked or updated on 15 November 2026' (lines ~1303-1313),
 with amounts on money links from Section 6.10 (FY2024-25 AEC returns [S073]). No new data.
 Excluded by method (same as Figure 7.1): person nodes. The 6.6 row 'Liberal Party (WA) - Jonathan Huston MLA
@@ -8,7 +10,7 @@ from network_common import *
 
 G = nx.Graph()
 PARTIES = ["Liberal Party (WA)", "Nationals WA", "Shooters, Fishers and Farmers", "One Nation WA",
-           "One Nation (national)", "WA Labor"]
+           "One Nation (national)", "WA Labor", "Australian Christians"]
 def e(u, v, kind, label="", giver=None):
     G.add_edge(u, v, kind=kind, label=label, giver=giver or u)
 L = "Liberal Party (WA)"
@@ -20,6 +22,8 @@ e("AREEA", L, "money", "$60,000")
 e("Australian Capital Equity", L, "money", "$200,000")
 e("WA Shooting Association", L, "money", "$32,200")
 e("WA Shooting Association", "Nationals WA", "money", "$28,500")
+e("WA Shooting Association", "Shooters, Fishers and Farmers", "money", "$12,500")  # 6.6 as updated by PR #32 (CR-010 b) [S073]
+e("WA Shooting Association", "Australian Christians", "money", "$3,800")          # 6.6 as updated by PR #32 (CR-010 b) [S073]
 e("SSAA (WA)", "Nationals WA", "money", "$55,000")
 e("Federation of Hunting Clubs", "Shooters, Fishers and Farmers", "money", "$30,000")
 e("Australian Capital Equity", "WA Labor", "money", "$200,000")
@@ -27,7 +31,7 @@ e(L, "One Nation WA", "rivalry", "rivalry / competition")
 e("One Nation (national)", "One Nation WA", "formal", "national to state")
 for p in PARTIES: G.nodes[p]["party"] = True
 G.nodes["WA Labor"]["ref"] = True
-assert G.number_of_nodes() == 16 and G.number_of_edges() == 14, (G.number_of_nodes(), G.number_of_edges())
+assert G.number_of_nodes() == 17 and G.number_of_edges() == 16, (G.number_of_nodes(), G.number_of_edges())
 
 network_figure(G, G, "fig-6-1-right-network", parties=set(PARTIES),
     title="Documented right-side links cluster around the Liberal Party (WA) and its associated entities,\n"
