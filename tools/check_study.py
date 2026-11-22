@@ -92,7 +92,7 @@ PUBLISHED_07 = re.compile(r"^07-fact-check/appendix-[^/]*\.md$")
 PAST_ED_SOURCES = {"020", "021"}  # files of earlier editions of this study
 # Working files that may record history: they are not part of the published edition.
 # HANDOFF blocks at the end of a draft are skipped too (they are removed at assembly).
-PAST_ED_EXEMPT = re.compile(r"(?:^|/)(?:README|HANDOFF[^/]*|kickoff-brief|amendment-[^/]*|assembly-notes|CR-[^/]*|[^/]*for-PERTH-[^/]*)\.md$", re.IGNORECASE)
+PAST_ED_EXEMPT = re.compile(r"(?:^|/)(?:README|HANDOFF[^/]*|kickoff-brief|amendment-[^/]*|assembly-notes[^/]*|CR-[^/]*|[^/]*for-PERTH-[^/]*)\.md$", re.IGNORECASE)
 HANDOFF_START = re.compile(r"^(?:#{1,3}\s+|\*\*)HANDOFF\b")
 
 
