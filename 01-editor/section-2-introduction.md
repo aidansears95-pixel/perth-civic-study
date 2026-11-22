@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Section 2: Introduction and purpose
-**Version 1.2-draft-PERTH-01-2026-11-16** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-01-2026-11-22** · as at Sunday 22 November 2026 (AWST, UTC+8) · Classic Formal
 
 **Conventions.** Citations are to the master log `sources/source-log.csv` ([S001]…). Facts and assessments are labelled. Reader confidence: High / Medium / Low. Every finding carries the Key Question(s) it answers (KQ1–KQ9). Subsection numbering follows the Master Brief (Notes for Compilers, 24 October 2026), with Key Questions placed first in 2.1 as approved on 15 November 2026.
 
@@ -32,7 +32,7 @@
 - Describe the right-wing civic landscape and, descriptively only, the left, so organisers can build lawful, issue-by-issue coalitions where stated positions overlap (KQ5, KQ6).
 - Set out a lawful, practical plan to build an independent local base, with measures and a review cycle (KQ9).
 
-The executive summary (Section 1) and the one-page summary (Appendix A) are written last, once the evidence sections have been fact-checked. In this edition they were written on 16 November 2026 (AWST), after Sections 3–8 had been fact-checked.
+The executive summary (Section 1) and the one-page summary (Appendix A) are written last, once the evidence sections have been fact-checked. In this edition they were written after Sections 3–8 had been fact-checked.
 
 ### What this means for organisers
 Read this section for the questions, the audience and the rules. Use the Key Question tags in later sections to jump to the evidence for the problem you are working on. Do not treat later recommendations as a party programme, or Section 7 as a target list.
@@ -42,28 +42,28 @@ Read this section for the questions, the audience and the rules. Use the Key Que
 ## 2.2 Analytical frameworks and rationale
 **Tags: KQ1, KQ3, KQ5, KQ6, KQ9**
 
-The study uses a short set of public professional frameworks, stated here in plain language. The manuals themselves are public military and intelligence tradecraft references; they are used as checklists and quality controls, not as a claim to official status. They were not re-read for this edition (same standing limit as Edition 4). Confidence: Medium (framework identity and purpose); the findings that apply them are graded in the sections that use them.
+The study uses a short set of public professional frameworks, stated here in plain language. The manuals themselves are public military and intelligence tradecraft references; they are used as checklists and quality controls, not as a claim to official status. They were used as checklists and were not re-read in full for this edition. Confidence: Medium (framework identity and purpose); the findings that apply them are graded in the sections that use them.
 
 | Framework | Plain-language meaning | Where used |
 |---|---|---|
 | PMESII-PT | An area checklist: Political, Military (here: defence and emergency services), Economic, Social, Information, Infrastructure, Physical environment, Time [S238] | Section 3 |
 | ASCOPE | Civil considerations: Areas, Structures, Capabilities, Organisations, People, Events — where a community meets and who serves it [S239] | 3.9 and Section 4 |
 | Gap analysis | Unmet needs and unfilled roles ("crowns in the gutter"), each with evidence, competing explanations, and a score out of 25 | Section 5 |
-| Civil network mapping | Who links to whom, drawn as diagrams and matrices with a simple link count [S239] | Sections 6–7 |
+| Civil network mapping | Who links to whom among organisations, from public sources only, drawn as diagrams and matrices with a link count per organisation and a "most connected" ranking, the same way on both sides [S239] | Sections 6–7 (6.6, 7.10) |
 | Structured analytic techniques | Indicators, key-assumptions checks and a pre-mortem to test the plan [S240][S241] | 8.9 and Appendix H |
 
-**Rationale (assessment).** PMESII-PT stops the area profile from collapsing into election results alone. ASCOPE and the venue overlay (Section 4) show where organisers can actually meet people. Gap analysis ranks what is felt deeply and widely but poorly served. Network mapping, used analytically on the right and descriptively on the left, shows stakeholders and lawful overlap, not a chain of command. Structured techniques are reserved for testing the engagement plan, so recommendations are challenged before they are locked. Confidence: Medium.
+**Rationale (assessment).** PMESII-PT stops the area profile from collapsing into election results alone. ASCOPE and the venue overlay (Section 4) show where organisers can actually meet people. Gap analysis ranks what is felt deeply and widely but poorly served. Network mapping is applied the same way to both sides, at the organisation level and from public sources only; on the left it stays descriptive (Section 7). It shows stakeholders and lawful overlap, not a chain of command or a target. Structured techniques are reserved for testing the engagement plan, so recommendations are challenged before they are locked. Confidence: Medium.
 
-Methods definitions adopted during fact-check (including the 6.10 donor rules) are recorded in Appendix E. How this edition was compiled, the standing privacy rules, and what changed from Edition 4 are in Appendix H. Data-handling notes are in Appendix F. Visual style is in Appendix G.
+Methods definitions adopted during fact-check (including the 6.10 donor rules) are recorded in Appendix E. How this edition was compiled, the standing privacy rules and the lettering of the appendices are in Appendix H. Data-handling notes, including the conditions for connection mapping, are in Appendix F. Visual style is in Appendix G. Terms and abbreviations are defined in Appendix K.
 
 ---
 
 ## 2.3 Geographic scope and sub-regions
 **Tags: KQ1, KQ2, KQ8, KQ9**
 
-**Scope (fact).** Greater Perth, in this study, means the 29 local governments in WALGA's metropolitan zones, as listed in the Local Government Directory 2026 [S001]. Each LGA sits whole in exactly one of six sub-regions. No LGA is split, and suburbs are not treated as local governments. Serpentine-Jarrahdale and the Peel region (Mandurah, Murray, Waroona, Boddington) are **out of scope**, as are the five outer shires that appeared on Edition 4's wider map (Chittering, Gingin, Northam, Toodyay, York). Seats that cross the boundary are kept only where they overlap an in-scope LGA, and that is stated each time. Confidence: High. KQ1, KQ2.
+**Scope (fact).** Greater Perth, in this study, means the 29 local governments in WALGA's metropolitan zones, as listed in the Local Government Directory 2026 [S001]. Each LGA sits whole in exactly one of six sub-regions. No LGA is split, and suburbs are not treated as local governments. Serpentine-Jarrahdale and the Peel region (Mandurah, Murray, Waroona, Boddington) are **out of scope**, as are the outer shires of Chittering, Gingin, Northam, Toodyay and York. Seats that cross the boundary are kept only where they overlap an in-scope LGA, and that is stated each time. Confidence: High. KQ1, KQ2.
 
-The six sub-regions were approved by the coordinator on 15 November 2026 (AWST). They are a study grouping for organisers, not WALGA zones and not Edition 4's five-region Perth-and-Peel map.
+The six sub-regions were approved by the coordinator on 15 November 2026 (AWST). They are a study grouping for organisers, not WALGA zones.
 
 Table 2.1. Approved sub-regions and estimated resident population, 30 June 2025 [S002]
 
@@ -77,23 +77,23 @@ Table 2.1. Approved sub-regions and estimated resident population, 30 June 2025 
 | 6 | Fremantle and southern coast | Fremantle, East Fremantle, Melville, Cockburn, Kwinana, Rockingham (6) | 518,768 | 22.7% | 2.8% |
 | | **Study area** | **29** | **2,284,706** | 100% | **2.3%** |
 
-Source: ABS estimated resident population by LGA, summed to the six sub-regions in Section 3 [S002]. Growth = (sub-region ERP 2025 − ERP 2024) ÷ ERP 2024. This replaces Edition 4's 39-LGA total of 2,495,326. The 29 councils are 93.1% of the ABS Greater Perth statistical area (2,452,765); that statistical area is drawn wider than the 29 councils, so the two figures must not be swapped [S002]. Confidence: High. KQ1, KQ8.
+Source: ABS estimated resident population by LGA, summed to the six sub-regions in Section 3 [S002]. Growth = (sub-region ERP 2025 − ERP 2024) ÷ ERP 2024. The 29 councils are 93.1% of the ABS Greater Perth statistical area (2,452,765); that statistical area is drawn wider than the 29 councils, so the two figures must not be swapped [S002]. Confidence: High. KQ1, KQ8.
 
 **Two grouping differences from WALGA zones (fact).** The 29 councils are the members of WALGA's five metropolitan zones [S001]. Three of those zones map one-for-one onto study sub-regions: North Metropolitan is the Northern suburbs; East Metropolitan is the Eastern suburbs and Hills; and South Metropolitan is Fremantle and southern coast. Two groupings differ from the Directory:
 
 1. **South Perth and Victoria Park** sit in WALGA's South-East Metropolitan Zone (with Armadale, Canning and Gosnells) [S001], but in this study they sit in Inner Perth / CBD.
 2. **WALGA's Central Metropolitan Zone** (Cambridge, Claremont, Cottesloe, Mosman Park, Nedlands, Peppermint Grove, Perth, Subiaco, Vincent) [S001] is split: Perth, Vincent and Subiaco join Inner Perth / CBD, and the other six form the Western suburbs.
 
-Do not reassign councils to match the zones, or to match Edition 4's inner-city grouping, which folded Stirling, Canning, Melville, South Perth and Victoria Park into a 19-council inner belt. Confidence: High. KQ1.
+Do not reassign councils to match the zones, or fold Stirling, Canning, Melville, South Perth and Victoria Park into a wider inner belt. Confidence: High. KQ1.
 
-**Close-seat scope note (fact).** Dawesville and Murray-Wellington were among Edition 4's closest state districts, but neither overlaps an in-scope LGA (Dawesville is wholly in the City of Mandurah; Murray-Wellington covers Murray, Waroona and Harvey) [S004][S019]. They are dropped from Table 3.1 and from Appendix B. In their place the area profile and Appendix B include Forrestfield (ALP 54.10% 2CP) and Riverton (ALP 54.23% 2CP), the next-closest metropolitan districts by 2CP; both sit outside the 3.5-point band used for the closest seats [S004]. Riverton is the South-eastern sub-region's only profiled state district. Secret Harbour, the federal Division of Canning, and Bullwinkel remain only for their in-scope parts. Confidence: High. KQ2.
+**Close-seat scope note (fact).** Dawesville and Murray-Wellington are not profiled, because neither overlaps an in-scope LGA (Dawesville is wholly in the City of Mandurah; Murray-Wellington covers Murray, Waroona and Harvey) [S004][S019]. The area profile and Appendix B include Forrestfield (ALP 54.10% 2CP) and Riverton (ALP 54.23% 2CP), the next-closest metropolitan districts by 2CP; both sit outside the 3.5-point band used for the closest seats [S004]. Riverton is the South-eastern sub-region's only profiled state district. Secret Harbour, the federal Division of Canning, and Bullwinkel remain only for their in-scope parts. Confidence: High. KQ2.
 
 **Figure 2.1.** The six approved sub-regions of Greater Perth (29 LGAs, each whole in one sub-region), with an inner-and-western detail panel. Small inner, western and adjoining LGAs are labelled in the detail panel. Drawn in MGA2020 Zone 50 from ABS ASGS Edition 3 Local Government Areas 2024 boundaries, generalised to about 60 m, with scale bars, a north arrow, and hatching so the map can be read without colour. Serpentine-Jarrahdale and Peel appear only as unlabelled out-of-scope context. Source: [S242]; sub-regions as approved 15 November 2026.
 
 One-page cards for each sub-region are in 3.10. Seat profiles are in Appendix B.
 
 ### What this means for organisers
-Work by the six sub-regions in Table 2.1, not by WALGA zones and not by the old Perth-and-Peel map. If a seat, charity, venue or news item sits in Serpentine-Jarrahdale or Peel, treat it as context only unless an in-scope overlap is stated.
+Work by the six sub-regions in Table 2.1, not by WALGA zones and not by any wider Perth-and-Peel grouping. If a seat, charity, venue or news item sits in Serpentine-Jarrahdale or Peel, treat it as context only unless an in-scope overlap is stated.
 
 ---
 
@@ -102,12 +102,12 @@ Work by the six sub-regions in Table 2.1, not by WALGA zones and not by the old 
 
 - **Public sources only.** Statutory registers (ABS, AEC, WAEC, ACNC, ASX, Landgate), official party and organisation pages, mainstream media, and partisan outlets where nothing better exists. No private data, no infiltration, and no use of non-public material. Every citation uses a master source ID ([S001]…). Reliability is graded A–F and claim credibility 1–6 in the master source log (`sources/source-log.csv`).
 - **Assessment versus fact.** Text marked *assessment* (or *inference*) is the compiler's judgement from the cited material. Facts are labelled as such, or are plainly empirical claims with a source.
-- **Confidence.** Key judgements carry a reader label: High (statutory or multiple independent sources), Medium (single good source or derived), or Low (self-reported, partisan, inherited and not re-checked, or a thin evidence base). Source-by-source Admiralty grades sit in the source log, not in the body text.
+- **Confidence.** Key judgements carry a reader label: High (statutory or multiple independent sources), Medium (single good source or derived), or Low (self-reported, partisan, not re-checked, or a thin evidence base). Source-by-source Admiralty grades sit in the source log, not in the body text.
 - **People rule.** People are named only in public roles (MPs, office-bearers, official spokespeople). No private individuals, home addresses, family details or personal contacts. Individual donors are aggregated and not named; family trusts are treated as individuals (Appendix E, E-D1). Private investment companies that appear as disclosed donors on a public AEC return may be named by entity, amount and source only, with no link to the people behind them (Appendix E, E-D2).
-- **Section 7.** The left civic landscape is descriptive only. It may record where stated public positions overlap enough for lawful, issue-by-issue cooperation (KQ6). It carries no recommendations, tactics, inferred motives, or targeting. No action in Section 8 may target left-side groups. Every recommended action must pass the legitimate-use test: lawful public civic activity only.
+- **Section 7.** The left civic landscape is descriptive only. It may record where stated public positions overlap enough for lawful, issue-by-issue cooperation (KQ6). It carries no recommendations, tactics, inferred motives, or targeting. No action in Section 8 may target left-side groups. Organisation-level link counts and a "most connected" ranking, from public sources only, are given for both sides (Sections 6.6 and 7.10) under the conditions in Appendix F: no person-level centrality for private individuals, no group-watching indicators on lawful groups, and no group framed as a node to disrupt, isolate or counter. Every recommended action must pass the legitimate-use test: lawful public civic activity only.
 - **Key Question tags.** Every finding is tagged to one or more of KQ1–KQ9.
-- **Limits.** Census figures are from 2021 and stay that way until the first Census 2026 release (June 2027) [S003]. Disclosure records show only money above statutory thresholds; many national returns have no WA split (Section 6.10). OpenStreetMap is volunteer-mapped and incomplete; venue counts are a sample, not an inventory (Section 4) [S167]. Social media was not systematically reviewed. Office-holders change. ACNC charity counts have not been regenerated for the 29 councils and the Edition 4 39-LGA totals are withdrawn (Section 4). Several inherited Edition 4 items that were not re-checked are marked "Unverified (Ed4 only)" and Low or Medium confidence [S021].
-- **Cadence.** A full refresh follows the 2026 Census release (June 2027) and each election. The next ordinary local government elections are on 16 October 2027 [S009]. Short updates, where issued, carry current events and calendars; every calendar in this study is marked "as at" its date. This draft is current as at 16 November 2026 (AWST).
+- **Limits.** Census figures are from 2021 and stay that way until the first Census 2026 release (June 2027) [S003]. Disclosure records show only money above statutory thresholds; many national returns have no WA split (Section 6.10). OpenStreetMap is volunteer-mapped and incomplete; venue counts are a sample, not an inventory (Section 4) [S167]. Social media was not systematically reviewed. Office-holders change. ACNC charity counts have not been derived for the 29 councils, so no study-area charity total is given (Section 4; Appendix I, OQ-16). Figures that could not be traced to an original public source for the 29 councils were removed or are stated as not available. The sector and venture scans for 8.7 and 8.8 follow in a later release (Appendix F).
+- **Cadence.** A full refresh follows the 2026 Census release (June 2027) and each election. The next ordinary local government elections are on 16 October 2027 [S009]. Short updates, where issued, carry current events and calendars; every calendar in this study is marked "as at" its date. Unless a table gives its own "as at" date, the evidence in this edition is current as at 16 November 2026 (AWST).
 
 Competing explanations are not collapsed into one story. In the gap analysis (Section 5), at least two plausible accounts of why a gap exists are set out with the evidence that would distinguish them.
 
@@ -139,6 +139,7 @@ Competing explanations are not collapsed into one story. In the gap analysis (Se
 | Data-handling notes | Appendix F |
 | Visual style | Appendix G |
 | How this edition was compiled | Appendix H |
+| Terms and abbreviations | Appendix K |
 | Source grades and open questions | Master source log (`sources/source-log.csv`); Appendix I (open-questions register) |
 
 ---
@@ -146,11 +147,11 @@ Competing explanations are not collapsed into one story. In the gap analysis (Se
 ## HANDOFF
 - **From:** PERTH-01 Editor-in-Chief
 - **To:** PERTH-07 Fact-Checker
-- **Version:** Version 1.2-draft-PERTH-01-2026-11-16
-- **Status:** updated after S238–S242 assignment and Appendix I issue; accompanying reassembly
-- **Delivered:** `01-editor/section-2-introduction.md` (S238–S242 cites; Appendix I cross-reference locked; Figure 2.1 caption cites [S242])
+- **Version:** Version 1.2-draft-PERTH-01-2026-11-22
+- **Status:** fix round 1 and A3 (issues #7 and #26); A1 wording applied
+- **Delivered:** `01-editor/section-2-introduction.md`. Full list of re-sourced and removed claims: `01-editor/HANDOFF-PERTH-01-fix-round-1.md`
 - **Key Questions covered:** KQ1–KQ9 (framed); 2.3 also KQ1, KQ2, KQ8, KQ9
-- **Sources used:** S001, S002, S003, S004, S009, S019, S021, S167, S238, S239, S240, S241, S242. Master IDs assigned by PERTH-07 (`0ca1431`): **S238** US Army ATP 2-01.3 (PMESII-PT / civil considerations; was P01-01), **S239** US Army ATP 3-57.30 (civil network development and engagement; was P01-02), **S240** CIA, *A Tradecraft Primer: Structured Analytic Techniques* (2009; was P01-03), **S241** Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis*, 3rd ed., CQ Press, 2020 (was P01-04), **S242** ABS, ASGS Edition 3 Local Government Areas 2024 digital boundaries (Figure 2.1; was P01-05). The S001 URL is filled in the master log (`4b38862`). The Editor does not edit the log.
-- **Confidence:** High for scope, the 29-LGA list, WALGA zone memberships, ERP in Table 2.1, and the Forrestfield/Riverton scope note (cleared Sections 3 and 4 / Appendix B). Medium for the framework rationale (manuals not re-read this edition).
-- **Open questions:** (1) Closed: S238–S242 assigned (`0ca1431`); S001 URL filled (`4b38862`); Appendix I, OQ-64. (2) Closed: Appendix I confirms the 2.1 / 2.2 numbering and the F / H / I lettering (OQ-79). (3) Figure 2.1 caption now cites [S242]; Appendix I records OQ-60 as Resolved — `398bcec`. (4) Closed: Appendix I is issued (`822ee26`); Section 2.5 points source grades to `sources/source-log.csv` and open questions to Appendix I.
-- **Legitimate-use test:** passed. Public sources only; public roles only; Section 7 described as descriptive only; no action targets left-side groups.
+- **Sources used:** S001, S002, S003, S004, S009, S019, S167, S238, S239, S240, S241, S242. No S020 or S021. No new sources.
+- **Confidence:** unchanged from the cleared text; no new facts.
+- **Open questions:** see the HANDOFF file.
+- **Legitimate-use test:** passed. Public sources only; public roles only; Section 7 descriptive only; no action targets left-side groups.

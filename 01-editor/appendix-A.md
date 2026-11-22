@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix A: One-page summary
-**Version 1.2-draft-PERTH-01-2026-11-16** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-01-2026-11-22** · as at Sunday 22 November 2026 (AWST, UTC+8) · Classic Formal
 
 *Consistency edits only. Figures are taken from the cleared sections. No new facts.*
 
@@ -19,5 +19,6 @@
 | **Measures (§8.5)** | Roles held; associations incorporated; questions and submissions; decisions won per quarter; volunteers retained; contested council seats in 2027; briefings across at least three parties |
 | **Main risks (§8.6)** | Party capture; lobbying before building; ignoring the government of the day; misuse of service roles; burnout; privacy or authorisation breach |
 | **Hard rules** | No action targets, counters or monitors any group, person or party; Section 7 used only for clash avoidance and issue-by-issue overlap; service only in non-partisan bodies; public roles only; authorise all electoral material |
-| **Open items** | Listed in Appendix I. High-impact open items: OQ-01 Secret Harbour vote counts; OQ-13 G12 25–34 rate (still 39-LGA); OQ-16 ACNC 29-council counts deferred; OQ-28 Section 7.12 October extracts |
+| **Open items** | Listed in Appendix I. High-impact open items: OQ-01 Secret Harbour vote counts; OQ-13 G12 25–34 rate (not yet derived for the 29 councils); OQ-16 ACNC 29-council counts deferred; OQ-28 Section 7.12 October extracts |
+| **Terms** | Abbreviations and frameworks are defined in Appendix K |
 | **Confidence** | High for election, population and housing facts; Medium for gap scores, the ranked list and the plan; Low where 29-council charity and volunteering figures are not yet re-derived |

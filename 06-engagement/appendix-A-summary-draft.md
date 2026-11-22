@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix A: One-page summary (draft)
-**Version 1.2-draft-PERTH-06-2026-11-16** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-06-2026-11-22** · as at Sunday 22 November 2026 (AWST, UTC+8) · Classic Formal
 
 *Draft only. Appendix A is finalised last, after Section 1 and after Section 8 has been fact-checked. Figures are taken from cleared or checked sections and must be re-read against the final text.*
 
@@ -15,7 +15,7 @@
 | **Where presence is thin (KQ5)** | Wanneroo, Swan, Armadale, Gosnells, Cockburn, Kwinana, northern Joondalup (§6.8, §6.13) |
 | **Levers (KQ7)** | Public question time (s 5.24) and electors' meetings (ss 5.27–5.28; a special meeting on the request of 300 electors or 5%, whichever is the lesser, or one-third of council members, held within 35 days) [S184]; Your Say and planning submissions; letters to MPs of every party; parliamentary inquiries; incorporation [S221][S222]; Lotterywest and council grants [S219][S226] |
 | **Strategy (KQ4)** | Option A, base-first and corridor-led (§8.3): **fix directly**, **build the base and institutions**, **lawful pressure through civic levers**, all under **protect the network** (§8.2, §8.10) |
-| **Start here (KQ9, §8.9)** | 1 "Bring a mate" session · 2 Service at a brigade, RSL, shed or club · 3 "How to stand for council in 2027" session · 4 Incorporate a local association · 5 Safety walk and sourced note · 6 LG reform bill briefing to every MP (do in December 2026) |
+| **Start here (KQ9, §8.9)** | 1 "Bring a mate" session · 2 Service at a brigade, RSL, shed or club · 3 "How to stand for council in 2027" session · 4 Incorporate a local association · 5 LG reform bill briefing to every MP (do in December 2026) · 6 Safety walk and sourced note |
 | **Measures (§8.5)** | Roles held; associations incorporated; questions and submissions; decisions won per quarter; volunteers retained; contested council seats in 2027; briefings across at least three parties |
 | **Main risks (§8.6)** | Party capture; lobbying before building; ignoring the government of the day; misuse of service roles; burnout; privacy or authorisation breach |
 | **Hard rules** | No action targets, counters or monitors any group, person or party; Section 7 used only for clash avoidance and issue-by-issue overlap; service only in non-partisan bodies; public roles only; authorise all electoral material |

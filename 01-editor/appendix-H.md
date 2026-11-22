@@ -1,28 +1,35 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix H: Compiler methodology and notes
-**Version 1.2-draft-PERTH-01-2026-11-16** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-01-2026-11-22** · as at Sunday 22 November 2026 (AWST, UTC+8) · Classic Formal
 
-The Master Brief (Notes for Compilers, 24 October 2026) asked compilers to "place the one-page visual style reference and a brief compiler methodology summary in the appendices", without assigning those notes a letter. In the Edition 3 build that implemented the brief, and in Edition 4 as published, **Appendix H** is that compiler methodology summary (with Appendix G the visual style reference). The v1.2 running order keeps that lettering. This appendix is modelled on Edition 4 Appendix H and updated for Version 1.2. Detailed method definitions adopted in fact-check (including E-D1 and E-D2) live in Appendix E. The master source log remains `sources/source-log.csv`. Appendix I is the open-questions register, issued 16 November 2026 (AWST).
+This appendix says how this edition was compiled: its scope and reader, the order in which it was drafted, fact-checked and assembled, the method notes that apply across sections, and how the appendices are lettered. Method definitions adopted during fact-check (including E-D1 and E-D2) are in Appendix E. Data-handling notes are in Appendix F. The master source log is `sources/source-log.csv`. Appendix I is the open questions register.
 
 ---
 
 ## H.1 How this edition was compiled
 
-Version 1.2 is a new study on a tighter geography, not a reprint of Edition 4 (25 October 2026). Edition 4 covered 39 local government areas in five sub-regions, including Peel, Serpentine-Jarrahdale and five outer shires, with an area ERP of 2,495,326. Version 1.2 covers Greater Perth only: the 29 councils in WALGA's metropolitan zones [S001], grouped into six sub-regions approved by the coordinator on 15 November 2026 (AWST). Every Edition 4 total, rate or sub-region card that depends on geography has to be re-derived or withdrawn. Edition 4 remains a finding aid [S021] and is not itself a source of figures.
+**Scope and reader.** This is the first edition of the study. It covers Greater Perth only: the 29 councils in WALGA's metropolitan zones [S001], grouped into six sub-regions approved on 15 November 2026 (AWST), with 2,284,706 residents at 30 June 2025 [S002]. Every total, rate and sub-region card is derived on that geography. The reader is a right-wing community organiser working outside formal power, who may have relationships with any party but builds leverage from the community and from fixing problems. "Right-wing", not "centre-right", is the approved wording for the reader. Parties, MPs, councils and agencies are stakeholders and potential issue allies, not a home team. Close seats are included to show where decision-makers are most responsive to organised community pressure, not as campaign targets.
 
-The reader is unchanged in perspective from Edition 4: a right-wing community organiser working outside formal power, who may have relationships with any party but builds leverage from the community and from fixing problems. "Right-wing", not "centre-right", is the approved wording. Parties, MPs, councils and agencies are stakeholders and potential issue allies, not a home team. Close seats are included to show where decision-makers are most responsive to organised community pressure, not as campaign targets.
+**Running order.** The sub-regions and Key Questions KQ1–KQ9 were approved on 15 November 2026, and drafting followed in this order:
 
-**Running order (approved kick-off brief, 15 November 2026).** The coordinator approved the sub-regions and Key Questions KQ1–KQ9, then drafting began. The first wave covered the area profile (Sections 3 and 4, Appendix B), the right-side network (Section 6, with 6.14 after a 7.11/7.14 extract), the left landscape (Section 7, descriptive only), and the base map (Figure 2.1). The gap analysis (Section 5) followed the area profile. Economic and cultural subsections (8.7–8.8) and the engagement plan (8.1–8.6, 8.9–8.10, drafts of Appendices A and J) follow in turn. Every section is fact-checked for copy, numbers, the people rule, Section 7's descriptive-only rule, the analytical standard and the legitimate-use test before assembly. Section 2 and Appendices F and H are written first, and Section 1 and Appendix A last.
+1. **Drafting, first wave.** The area profile (Sections 3 and 4, Appendix B), the right-side landscape (Section 6), the left landscape (Section 7, descriptive only) and the base map (Figure 2.1). Section 6.14 was written after the Section 7.11 and 7.14 material was available.
+2. **Drafting, second wave.** The gap analysis (Section 5), once the area profile was available; then the economic and cultural subsections (8.7–8.8); then the engagement plan (8.1–8.6, 8.9, 8.10 and Appendices A and J).
+3. **Fact-check.** Every section, appendix and figure was fact-checked before assembly for copy, numbers, the people rule, Section 7's descriptive-only rule, the analytical standard and the legitimate-use test. Each check produced a written report; fixes were re-checked before the section was cleared.
+4. **Figures.** Figures were drawn in the Classic Formal style (Appendix G) from the cleared tables only, with no new research, and their captions and source IDs were checked against the text.
+5. **Automatic checks.** Before release, the text was run through the study's automatic checks: every citation has a row in the master source log; Section 7 and the left-side parts of Appendices C and D carry no street addresses, group-watching indicators or targeting language; and no email address or personal phone number appears in the text.
+6. **Assembly.** Section 2 and Appendices F and H were written first, and Section 1 and Appendix A last, after the evidence sections were cleared. The sections were then assembled into one document without adding facts. Working notes were left out of the published text.
 
 **Analytical standard applied to every section.** Public sources only. Fact is separated from assessment. People are named only in public roles. Findings are tagged to Key Questions. Sources are graded A–F (reliability) and 1–6 (credibility); readers see High, Medium or Low confidence. Competing explanations are not collapsed into one story. Recommended actions must be lawful public civic activity. No action may target left-side groups.
 
-**Status as at 16 November 2026 (AWST).** Every section, appendix and figure in this assembly was fact-checked and cleared before assembly. Section 1 and Appendix A were written last, after the evidence sections were cleared.
+**Sources.** Facts in this appendix and in Section 2 are drawn only from the cleared sections and the master source log. Every figure is cited to an original public source. A claim that could not be traced to an original public source for the 29 councils was removed, or the figure is stated as not available.
 
-**This appendix and Section 2** draw facts only from the cleared packages and the master source log. New manuals and the Figure 2.1 boundary file, previously flagged as P01-01–P01-05, are cited as [S238]–[S242], assigned in the master source log.
+**Structured techniques.** The pre-mortem and red-team challenge to Option A are in Section 8.6. The single ranked start-here list, including the Impact ×3 weighting and the SH-06 sensitivity disclosure, is in Section 8.9. The structured analytic techniques used for those steps are [S240] and [S241]; the manuals were used as checklists and were not re-read in full for this edition.
 
-The pre-mortem and red-team challenge to Option A are in Section 8.6 (cleared in CR-007). The single ranked start-here list, including the Impact ×3 weighting and the SH-06 sensitivity disclosure, is in Section 8.9 (also cleared in CR-007). Structured analytic techniques used for those steps are [S240] and [S241]; the manuals were not re-read this edition.
+**Connection mapping (method note).** The right-side and left-side landscapes are mapped the same way, at the organisation level and from public sources only: organisation-to-organisation links, a link count per organisation, and a "most connected" ranking (Sections 6.6 and 7.10; Figures 6.1 and 7.1). People appear only in their public roles, and no person-level centrality is calculated for private individuals. Section 7 stays descriptive, and no action in Section 8 or elsewhere targets left-side groups. No ongoing monitoring or group-watching indicators are kept on lawful groups, and no group is framed as a node to disrupt, isolate or counter. The two sides' link counts come from different kinds of record and are not comparable with each other (Appendix F).
 
-**Figures in this assembly (captions and source IDs checked 16 November 2026, AWST).** Figure 2.1, six approved sub-regions (Section 2.3) [S242]. Figure 3.1, born-overseas share by sub-region (Section 3.4) [S003]. Figure 5.1, gap matrix of the 19 gaps by Depth and Breadth (Section 5.4). Figure 6.2, right-side party coverage by sub-region (Section 6.8). Figure 8.1, timeline of the top-five start-here actions plus SH-06 (Section 8.9). Figure B.0, the 15 Appendix B seats by 2CP margin (Appendix B); margins come from rounded 2CP percentages. Figure G.1, Classic Formal visual style reference (Appendix G).
+**Sector and venture scans (method note; later release).** A sector opportunity scan (8.7) and a cultural ventures scan (8.8) are planned for a later release and are not in this edition. They will score business sectors and cultural venture types only, on a published rubric with sourced evidence, by sub-region, with the six sub-regions weighted equally. They will not profile members or their skills, will not score fit with members, and will not name, recommend or assess any private business or private individual. No business or venture may target left-side groups. Legal points are flagged for professional advice, with the official source cited. The rules are set out in Appendix F.
+
+**Figures in this edition.** Figure 2.1, the six sub-regions (Section 2.3) [S242]. Figure 2.2, where to find the answer to each Key Question (Section 2.1). Figure 3.1, born-overseas share by sub-region (Section 3.4) [S003]. Figure 3.2, each sub-region at a glance (Section 3.10). Figure 5.1, gap matrix of the 19 gaps by Depth and Breadth (Section 5.4). Figure 6.1, right-side connection network at the organisation level (Section 6.6). Figure 6.2, right-side party presence by sub-region (Section 6.8). Figure 6.3, right-side disclosed funding, FY2024–25 (Section 6.10) [S073]. Figure 7.1, left-side connection network at the organisation level, descriptive only (Section 7.10). Figure 7.2, left-side disclosed funding (Section 7.12). Figure 8.1, timeline of the top-five start-here actions plus SH-06 (Section 8.9). Figure B.0, the 15 Appendix B seats by 2CP margin (Appendix B); margins come from rounded 2CP percentages. Figure G.1, Classic Formal visual style reference (Appendix G). Figure H.1, Key Question coverage by evidence section (this appendix).
 
 ---
 
@@ -39,42 +46,42 @@ The pre-mortem and red-team challenge to Option A are in Section 8.6 (cleared in
 
 **Legitimate-use test.** Every recommended action must be lawful public civic activity: attending advertised meetings, making submissions, circulating petitions, booking venues through published processes, standing for unpaid civic roles, and briefings that go to office-holders of every party. Infiltration, private intelligence collection, harassment, and the targeting of left-side groups fail the test and are out of scope.
 
-**Assessment versus fact.** Compilers mark judgements as assessment. Gap scores, start-here rankings and "what this means for organisers" boxes are assessments even when they rest on High-confidence facts.
+**Assessment versus fact.** Judgements are marked as assessment. Gap scores, start-here rankings and "what this means for organisers" boxes are assessments even when they rest on High-confidence facts.
 
 **Time-sensitive material.** Event calendars and office-holder lists are marked "as at" a date. They go stale quickly and should be refreshed rather than treated as standing facts.
 
 ---
 
-## H.3 Changes from Edition 4, and standing errata
+## H.3 Appendices and lettering
 
-Version 1.2 is dated from the 15 November 2026 restart. Material changes already locked in the cleared sections include:
+The appendices of this edition are lettered as follows. Appendix I is the open questions register. The master source log (`sources/source-log.csv`) is a data file and does not carry an appendix letter.
 
-- **Geography.** 29 LGAs and six sub-regions replace 39 LGAs and five sub-regions. Inner Perth / CBD is five councils, not 19. Stirling, Canning and Melville are no longer in an inner belt. Peel and Serpentine-Jarrahdale are out of scope.
-- **Population.** Study-area ERP is 2,284,706 at 30 June 2025 [S002], not 2,495,326.
-- **Close seats.** Dawesville and Murray-Wellington are dropped; Forrestfield and Riverton are added (Section 3.1, Appendix B).
-- **Council contests.** 11 of 102 in-scope elections were uncontested in 2025 [S009], not Edition 4's 16 of 120 on the wider map.
-- **Venues.** New OSM extract: 1,691 mapped features, not comparable with Edition 4's 1,196 [S167]. Charity counts of 4,004 (39-LGA) are withdrawn.
-- **Gaps.** The catalogue remains 19 gaps, restated to the six sub-regions. The top three, as scored in the cleared Section 5, are uncontested council seats (G1, 20), the local government reform bill (G16, 20), and a housing and renters' forum (G19, 19). G11 (thin charity boards) is no longer in the top three, because the 39-LGA board counts were withdrawn.
-- **Right-side corrections already cleared in Section 6.** One Nation WA's name was registered on 10 November 2026 (*Government Gazette* No. 145, not 144) [S185]. The Liberal lower-house caucus is six MLAs, not seven; Jonathan Huston (Nedlands) sits as an Independent [S189][S190]. Aiden Depiazzi is confirmed as Liberal State President [S186]. Liberal (WA) "individuals, aggregated" under E-D1 is $591,985, not $616,985.
-- **Source numbering.** A single S-series is used throughout.
-- **Engagement plan, now cleared (CR-007).** Option A (base-first, corridor-led) is the recommended strategy (Section 8.3). The top-five start-here actions are SH-01 to SH-05 (Section 8.9). SH-06, the Local Government Amendment and Repeal Bill 2026 briefing, is kept as a December 2026 time-critical companion outside the top five; under equal weights it would rank first, and under an Impact ×2 weighting it would tie for first with SH-01 and SH-02. Bill No. 79 was introduced and had its first and second readings in the Legislative Assembly on 14 October 2026; its status is LA Second Reading (not agreed), with no Council or assent dates, as at 16 November 2026 [S237]. Appendix J is titled "Action plan and RACI tracker". Right-side nodes in Section 8 are cited by name and subsection, with no ID codes.
+| Appendix | Title |
+|---|---|
+| A | One-page summary |
+| B | Marginal seat profiles |
+| C | Indicators to watch (issue and institution indicators only) |
+| D | Organisations' published contact points |
+| E | Methods, grading and verification |
+| F | Data notes |
+| G | Visual style reference |
+| H | Compiler methodology and notes (this appendix) |
+| I | Open questions register |
+| J | Action plan and RACI tracker |
+| K | Glossary of frameworks and terms |
 
-**Standing errata from Edition 4, not to be reintroduced** (confirmed in CR-000 and still in force): the Kalamunda margin is 82 votes, not 78; Woodside and Chevron gifts to Liberal (WA) were $14,290 and $10,000 in the Edition 4 working (v1.2 uses the re-derived FY2024–25 AEC figures in Section 6.10, not those edition-4 cells, unless re-derived); the One Nation/Nationals first-preference comparison held in 7 of 15 listed seats on the old map and has not been re-stated for the new seat list; the North Coast Post was launched by POST Newspapers, not Seven West.
-
-A short "changes since last edition" leaf sits in the front matter of the assembled document and points to this subsection for the locked list.
-
----
+Section 2.1 leads with the Key Questions and Section 2.2 states the frameworks. Tables and figures are numbered by section (for example Table 3.1, Figure 6.1); figures in an appendix take the appendix letter (Figure B.0, G.1, H.1).
 
 ---
 
 ## HANDOFF
 - **From:** PERTH-01 Editor-in-Chief
 - **To:** PERTH-07 Fact-Checker
-- **Version:** Version 1.2-draft-PERTH-01-2026-11-16
-- **Status:** updated after S238–S242 assignment and Appendix I issue; accompanying reassembly
-- **Delivered:** `01-editor/appendix-H.md` (H.1 status updated; structured-technique cites locked to [S240] and [S241])
-- **Key Questions covered:** compiler rules supporting all of KQ1–KQ9; H.2 restates the KQ6 descriptive-only rule
-- **Sources used:** S001, S002, S009, S021, S167, S169, S185, S186, S189, S190, S237, S238, S239, S240, S241, S242. **S240** and **S241** are the structured analytic technique manuals (were P01-03 and P01-04; assigned `0ca1431`); the manuals were not re-read this edition. Section 5 gap ranks, Section 6 corrections, and the Section 8 recommendation and start-here list are taken from the cleared drafts, not re-derived here.
-- **Confidence:** High for the compilation history, the clearance status as recorded by PERTH-07, and restated statutory figures; Medium for the statement that the structured-technique manuals were not re-read.
-- **Open questions:** (1) Closed: Appendix I confirms the letter H for compiler methodology (OQ-79). (2) Closed: S238–S242 assigned (`0ca1431`). (3) Closed: Appendix I is issued (`822ee26`); the master source log remains `sources/source-log.csv` and does not carry an appendix letter.
-- **Legitimate-use test:** passed. The notes restate the people rule, the descriptive-only rule for Section 7, and the lawful-civic-activity test. No action targets left-side groups.
+- **Version:** Version 1.2-draft-PERTH-01-2026-11-22
+- **Status:** fix round 1 and A3 (issues #7 and #26); A1 wording applied
+- **Delivered:** `01-editor/appendix-H.md`. Full list of re-sourced and removed claims: `01-editor/HANDOFF-PERTH-01-fix-round-1.md`
+- **Key Questions covered:** compiler rules supporting KQ1–KQ9
+- **Sources used:** S001, S002, S003, S073, S169, S240, S241, S242. No S020 or S021. No new sources.
+- **Confidence:** unchanged from the cleared text; no new facts.
+- **Open questions:** see the HANDOFF file.
+- **Legitimate-use test:** passed. Public sources only; public roles only; Section 7 descriptive only; no action targets left-side groups.
