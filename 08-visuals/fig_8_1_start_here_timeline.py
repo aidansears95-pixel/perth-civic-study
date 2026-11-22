@@ -1,24 +1,37 @@
-"""Figure 8.1 - timeline of the top-five start-here actions (SH-01 to SH-05) plus the time-critical SH-06.
-Data: final draft Section 8.9.3 Table 8.9b (rank, score, first-step dates) and Appendix J tables J.1 and J.2
-(windows and milestones). Bushfire season Dec 2026 - Mar 2027 (3.8, 6.11). No new data."""
-import matplotlib; matplotlib.use("Agg")
+"""Figure 8.1 - timeline of the top-five start-here actions, as ranked in Section 8.9 Table 8.9b.
+Data: 06-engagement/8.9-ranked-start-here.md Table 8.9b (rank, ID, score) parsed at run time; windows and milestones from
+Appendix J tables J.1 and J.2. Bushfire season Dec 2026 - Mar 2027 (3.8, 6.11). No new data.
+22 Nov 2026: fix round 1 moved SH-06 to fifth and SH-05 to sixth (8.9.4), so the figure now shows the top five by rank
+(SH-01 to SH-04 and SH-06); SH-06 keeps its time-critical mark."""
+import re, matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt, matplotlib.dates as mdates
 from datetime import date as D
 from classic_formal import *
 
 START = D(2026, 11, 16)
-# (row label, [(start, end, text)], [(date, marker text)])  -- J.1 'by' items run from plan start 16 Nov 2026
-ROWS = [
- ("1  SH-01 “Bring a mate” session (30)", [(START, D(2027,1,31), "agree host † and date"), (D(2027,2,1), D(2027,2,28), "first session")], []),
- ("2  SH-02 Offer service, not a platform (30)", [(START, D(2026,12,15), "one offer per member")], []),
- ("3  SH-03 “How to stand for council” sessions (29)", [(START, D(2027,1,31), "list 2025 uncontested; book room"),
+# Windows and milestones by action (Appendix J; J.1 'by' items run from plan start 16 Nov 2026)
+SPANS = {
+ "SH-01": ("“Bring a mate” session", [(START, D(2027,1,31), "agree host † and date"), (D(2027,2,1), D(2027,2,28), "first session")], []),
+ "SH-02": ("Offer service, not a platform", [(START, D(2026,12,15), "one offer per member")], []),
+ "SH-03": ("“How to stand for council” sessions", [(START, D(2027,1,31), "list 2025 uncontested; book room"),
      (D(2027,3,1), D(2027,3,31), "Western"), (D(2027,4,1), D(2027,4,30), "Canning, Armadale"), (D(2027,5,1), D(2027,5,31), "Mundaring, Fremantle")],
      [(D(2027,7,31), "all sessions done\n(target 6 of 10)")]),
- ("4  SH-04 Incorporate a local association (29)", [(START, D(2027,2,14), "six voting members"), (D(2027,2,15), D(2027,3,31), "lodge; first association")],
+ "SH-04": ("Incorporate a local association", [(START, D(2027,2,14), "six voting members"), (D(2027,2,15), D(2027,3,31), "lodge; first association")],
      [(D(2027,6,30), "three associations")]),
- ("5  SH-05 Safety walk and sourced note (29)", [(START, D(2026,12,11), "request council safety plans")], []),
- ("6  SH-06 LG reform bill briefing (29)", [(START, D(2026,12,4), "draft"), (D(2026,12,5), D(2026,12,18), "send letters")], []),
-]
+ "SH-05": ("Safety walk and sourced note", [(START, D(2026,12,11), "request council safety plans")], []),
+ "SH-06": ("LG reform bill briefing", [(START, D(2026,12,4), "draft"), (D(2026,12,5), D(2026,12,18), "send letters")], []),
+}
+T = open("../06-engagement/8.9-ranked-start-here.md", encoding="utf-8").read().splitlines()
+h = next(i for i, l in enumerate(T) if l.startswith("| Rank | ID | Start-here action"))
+cols = [c.strip() for c in T[h].strip("|").split("|")]; RANK = []
+for l in T[h + 2:]:
+    if not l.startswith("|"): break
+    c = [x.strip() for x in l.strip("|").split("|")]
+    RANK.append((int(c[0]), c[1], int(re.sub(r"\D", "", c[cols.index("Score /35")]))))
+TOP = sorted(RANK)[:5]
+assert [r[1] for r in TOP] == ["SH-01", "SH-02", "SH-03", "SH-04", "SH-06"], TOP
+ROWS = [(f"{rk}  {sid} {SPANS[sid][0]} ({sc})", SPANS[sid][1], SPANS[sid][2]) for rk, sid, sc in TOP]
+SIXTH = sorted(RANK)[5]
 # Round 3 (21 Nov 2026): drawn at the A4 text width (7.0 in), so font sizes are printed sizes. A span label that is wider
 # than its bar goes to the right of the bar's end; SH-03's three session labels alternate above/below, and the
 # Canning, Armadale label starts just after the review-1 line instead of straddling it.
@@ -67,19 +80,19 @@ for t in ax.get_yticklabels():
 ax.xaxis.set_major_locator(mdates.MonthLocator()); ax.xaxis.set_major_formatter(mdates.DateFormatter("%b\n%Y"))
 ax.tick_params(axis="x", labelsize=6.4); ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0)
 plt.tight_layout(rect=(0, 0.22, 1, 0.95))
-fig.text(0.02, 0.985, "Most top-five first steps fall before the 90-day review; SH-06 must be done by 18 Dec 2026 regardless of rank",
+fig.text(0.02, 0.985, "Most top-five first steps fall before the 90-day review; SH-06, ranked fifth, must be sent by 18 Dec 2026",
          fontsize=8.4, va="top")
 ly = 0.205
 fig.text(0.02, ly, "◆", fontsize=6.8, **SYM); fig.text(0.04, ly, "deadline or milestone (Table 8.9b; Appendix J)", fontsize=6.4)
 fig.text(0.37, ly, MARKS["priority"], color=PRIORITY, fontsize=6.8, **SYM)
-fig.text(0.39, ly, "SH-06, time-critical (burgundy, outside the top five)", fontsize=6.4)
+fig.text(0.39, ly, "SH-06, time-critical (burgundy)", fontsize=6.4)
 fig.text(0.02, ly - 0.035, "Bars run from plan start, 16 Nov 2026, to the stated deadline. Row label: rank, ID (score /35).",
          fontsize=6.2, color=CAPTION)
-cap = wrap_to("Figure 8.1.  Timeline of the top-five start-here actions (SH-01 to SH-05) and SH-06, as at 16 November 2026 (AWST). "
-              "Windows and milestones from Appendix J; ranks and scores from Table 8.9b. SH-05 has no dated step after the request for "
-              "safety plans. † service-only host (Section 5.8). Every action is lawful public civic activity; none targets any group.",
-              7.4, W - 0.3)
+cap = wrap_to("Figure 8.1.  Timeline of the top-five start-here actions in Table 8.9b (SH-01 to SH-04 and SH-06), as at "
+              "22 November 2026 (AWST). Windows and milestones from Appendix J; ranks and scores from Table 8.9b. "
+              f"{SIXTH[1]} ranks {SIXTH[0]}th (score {SIXTH[2]}) and is not shown. † service-only host (Section 5.8). "
+              "Every action is lawful public civic activity; none targets any group.", 7.4, W - 0.3)
 fig.text(0.02, 0.13, cap, fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.012, wrap_to("Source: Section 8.9.3 Table 8.9b; Appendix J (J.1, J.2) [S167][S003][S236][S009][S221][S222][S180]"
+fig.text(0.02, 0.012, wrap_to("Source: Section 8.9.3 Table 8.9b; Appendix J (J.1, J.2) [S167][S003][S236][S009][S221][S222]"
          "[S237][S010][S175]. KQ9, KQ3, KQ4, KQ7.", 6.4, W - 0.3), fontsize=6.4, color=CAPTION, va="bottom")
 save_all(fig, "fig-8-1-start-here-timeline")

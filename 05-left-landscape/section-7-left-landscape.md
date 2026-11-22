@@ -11,7 +11,6 @@ Main Key Question: **KQ6**. Secondary tags (KQ2, KQ8 and others) are shown only 
 
 > **Scope and method.** This section describes the public picture of organisations to the left of, or working alongside the left of, WA Labor in the 29-LGA Greater Perth study area. Serpentine-Jarrahdale and the Peel region are out of scope, and Peel-only items are dropped. It is descriptive only. It contains no recommendations, tactics, targeting, vulnerability analysis or inferred motives.
 >
-> **Baselines reused:** *Left of Labor: Perth & Western Australia*, Edition 2 (23 Oct 2026; 39 profiles); the 7 Oct 2026 organisation-level map; Edition 4 Section 7 and Appendices C and D. Items that were "upcoming" or likely to be stale in late October were re-checked on 15 Nov 2026 with targeted web checks. Carried-forward figures keep their original sources and access dates (see the HANDOFF).
 >
 > **Labels.** **FACT** means stated on a primary or official page, or reported as fact by a mainstream outlet. **CLAIM** means an organisation's own statement or a partisan outlet's figure; every movement-media crowd or membership figure is a CLAIM. **Assessment** means the compiler's own reading. Each finding shows a reader confidence of **High**, **Medium** or **Low**.
 >
