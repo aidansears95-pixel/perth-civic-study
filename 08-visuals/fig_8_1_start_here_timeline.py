@@ -80,6 +80,6 @@ cap = wrap_to("Figure 8.1.  Timeline of the top-five start-here actions (SH-01 t
               "safety plans. † service-only host (Section 5.8). Every action is lawful public civic activity; none targets any group.",
               7.4, W - 0.3)
 fig.text(0.02, 0.13, cap, fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.012, wrap_to("Source: Section 8.9.3 Table 8.9b; Appendix J (J.1, J.2) [S021][S167][S003][S236][S009][S221][S222][S180]"
+fig.text(0.02, 0.012, wrap_to("Source: Section 8.9.3 Table 8.9b; Appendix J (J.1, J.2) [S167][S003][S236][S009][S221][S222][S180]"
          "[S237][S010][S175]. KQ9, KQ3, KQ4, KQ7.", 6.4, W - 0.3), fontsize=6.4, color=CAPTION, va="bottom")
 save_all(fig, "fig-8-1-start-here-timeline")
