@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix A: One-page summary (draft)
-**Version 1.2-draft-PERTH-06-2026-11-22** · as at Sunday 22 November 2026 (AWST, UTC+8) · Classic Formal
+**Version 1.2-draft-PERTH-06-2026-11-23** · as at Monday 23 November 2026 (AWST, UTC+8) · Classic Formal
 
 *Draft only. Appendix A is finalised last, after Section 1 and after Section 8 has been fact-checked. Figures are taken from cleared or checked sections and must be re-read against the final text.*
 
@@ -19,4 +19,4 @@
 | **Measures (§8.5)** | Roles held; associations incorporated; questions and submissions; decisions won per quarter; volunteers retained; contested council seats in 2027; briefings across at least three parties |
 | **Main risks (§8.6)** | Party capture; lobbying before building; ignoring the government of the day; misuse of service roles; burnout; privacy or authorisation breach |
 | **Hard rules** | No action targets, counters or monitors any group, person or party; Section 7 used only for clash avoidance and issue-by-issue overlap; service only in non-partisan bodies; public roles only; authorise all electoral material |
-| **Confidence** | High for election, population and housing facts; Medium for gap scores, the ranked list and the plan; Low where 29-council charity and volunteering figures are not yet re-derived |
+| **Confidence** | High for election, population and housing facts and for the 25–34 volunteering rate (11.6% against 15.2%, Census 2021, G23-derived, §5.3 G12); Medium for gap scores, the ranked list and the plan; Low where 29-council charity counts are not available |
