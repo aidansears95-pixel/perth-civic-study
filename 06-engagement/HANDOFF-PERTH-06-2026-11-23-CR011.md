@@ -18,7 +18,7 @@
 
 - **S-244 on SH-01 / Appendix A.** S-244 is already on the main source log. Table 8.9b SH-01 already cited [S-244] next to §5.3 G12 (from merged #55); left as is. The Appendix A draft confidence row cited only §5.3 G12; **[S-244] was added**.
 
-- **Checker:** `python3 tools/check_study.py 06-engagement/*.md --report` — **Errors: 90**, all CIT, because **S-264–S-329 are not yet on `origin/main`** (the log on main ends at S-263). Thirty distinct new IDs are cited: S-264, S-265, S-267, S-269, S-270, S-271, S-272, S-273, S-275, S-276, S-277, S-278, S-283, S-284, S-285, S-286, S-288, S-289, S-290, S-291, S-292, S-293, S-294, S-295, S-298, S-303, S-316, S-318, S-323, S-324. S-225 and S-244 are already on main and did not error. Warnings: 3, pre-existing URL warnings on older HANDOFF files. These CIT errors should clear once PR #61 is merged (or the same log rows are on main). Source log was not edited here.
+- **Checker:** `python3 tools/check_study.py 06-engagement/*.md --report` — **Errors: 89**, all CIT, because **S-264–S-329 are not yet on `origin/main`** (the log on main ends at S-263). Thirty distinct new IDs are cited: S-264, S-265, S-267, S-269, S-270, S-271, S-272, S-273, S-275, S-276, S-277, S-278, S-283, S-284, S-285, S-286, S-288, S-289, S-290, S-291, S-292, S-293, S-294, S-295, S-298, S-303, S-316, S-318, S-323, S-324. S-225 and S-244 are already on main and did not error. Warnings: 3, pre-existing URL warnings on older HANDOFF files. These CIT errors should clear once PR #61 is merged (or the same log rows are on main). Source log was not edited here.
 
 - **Key Questions covered:** KQ8, KQ9 (A2 intake citations); KQ3 on the G12/S-244 line.
 - **Confidence:** High for the section 6 mapping, including the P02-03 / P09-01 overlap on S-265.
