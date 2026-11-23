@@ -40,15 +40,13 @@ for k in range(1, 10):
     ax.plot([0, xs[5] + CW], [y + 1, y + 1], color=RULE, lw=0.5)
 ax.plot([xs[5] - GAP / 2] * 2, [-0.2, 9], color=CAPTION, lw=0.6, ls=(0, (2, 2)))
 print("rings drawn:", rings)
-fig.text(0.02, 0.975, "Where to find the answer to each Key Question", fontsize=9.6, va="top")
-fig.text(0.02, 0.935, "Ringed: the evidence section where the largest share of subsections answers the question. "
-         "Section 8, the plan, responds to every question.", fontsize=6.8, color=CAPTION, va="top")
+# CR-019 F11: no in-chart headline (Appendix G sets the caption as text under the image); the key below explains the rings.
 key = wrap_to("Cell: subsections tagged with the KQ / numbered subsections in the section (bracketed in the header). Darker = larger "
               "share. Ring: highest share among Sections 3–7 (any section within 0.05 of the top share is also ringed). A tag means a "
               "subsection is marked as answering the question; it is not a measure of depth. Section 1.1 answers each question in one "
               "paragraph; Figure H.1 is the audit view of the same count.", 6.3, W - 0.3)
 fig.text(0.02, 0.285, key, fontsize=6.3, color=CAPTION, va="top")
-fig.text(0.02, 0.16, wrap_to("Figure 2.2.  Where to find the answer to each Key Question, Sections 3–8, as at 16 November 2026. Questions "
-         "shortened from Section 2.1 (approved 15 November 2026). Counted from the KQ tags in the text. KQ1–KQ9.", 7.4, W - 0.3), fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.085, wrap_to("Source: this study's KQ tags in Sections 3–8. No external source.", 6.4, W - 0.3), fontsize=6.4, color=CAPTION, va="top")
+caption(fig, "Figure 2.2.", "Where to find the answer to each Key Question, Sections 3–8, as at 16 November 2026. Questions "
+        "shortened from Section 2.1 (approved 15 November 2026). Counted from the KQ tags in the text. KQ1–KQ9.",
+        "this study's KQ tags in Sections 3–8. No external source.")  # recorded, not drawn (CR-019 F11)
 save_all(fig, "fig-2-2-kq-guide")

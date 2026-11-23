@@ -1,6 +1,6 @@
-"""Figure 8.8 - cultural venture sequence (Amendment A2): the nine ventures of Table 8.8b (rows, ranked by total) against
+"""Figure 8.8 - cultural venture sequence (economic and cultural scan): the nine ventures of Table 8.8b (rows, ranked by total) against
 the three stages of the venture sequence in 8.8 (0-6 months, 6-18 months, 2-5 years). A cell holds that venture's step
-at that stage, as written in the sequence. Data parsed at run time from PERTH-09's newest draft (a2_common.py); totals
+at that stage, as written in the sequence. Data parsed at run time from the newest Section 8 economic and cultural scan file (a2_common.py); totals
 asserted. Venture types only; nothing aimed at any group. Drawn at the A4 text width."""
 import re, matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -50,14 +50,11 @@ for r, v in enumerate(V):
     ax.plot([0, W - 0.14], [y + 1, y + 1], color=RULE, lw=0.5)
 for si in range(1, 3):
     ax.annotate("", xy=(LW + si * CW + 0.02, -0.45), xytext=(LW + si * CW - 0.18, -0.45), arrowprops=dict(arrowstyle="-|>", color=CAPTION, lw=0.7))
-fig.text(0.02, 0.975, wrap_to("Most ventures can start in the first six months with volunteers; owned assets (a masthead, an endowed "
-         "prize, a venue) come only after two years, and a venue only if hired venues cover their costs", 8.6, W - 0.3), fontsize=8.6, va="top")
+# CR-019 F11: no in-chart headline; caption and source are recorded for the assembler (caption()), not drawn.
 fig.text(0.02, 0.2, wrap_to("Rows: the nine ventures of Table 8.8b in rank order (Reach, Ease, Sustainability, Talent pipeline and Platform "
          "ownership, each 1–5; most scores are assessments). Cells: the step each venture takes at that stage, as written in the 8.8 "
          "venture sequence; darker = later stage; blank = no step listed. Gap codes as in Section 5.", 6.3, W - 0.3), fontsize=6.3, color=CAPTION, va="top")
-fig.text(0.02, 0.125, wrap_to("Figure 8.8.  Cultural ventures scan and sequence (Amendment A2), as at 22 November 2026 (AWST). Venture types "
-         "only; every venture is lawful public cultural activity and none is aimed at any group. KQ8, KQ3, KQ9.", 7.4, W - 0.3),
-         fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.06, wrap_to("Source: Section 8.8, Table 8.8b and the venture sequence (sources as cited in the table).", 6.3, W - 0.3),
-         fontsize=6.3, color=CAPTION, va="top")
+caption(fig, "Figure 8.8.", "Cultural ventures scan and sequence, as at 22 November 2026 (AWST). Venture types "
+        "only; every venture is lawful public cultural activity and none is aimed at any group. KQ8, KQ3, KQ9.",
+        "Section 8.8, Table 8.8b and the venture sequence (sources as cited in the table).")
 save_all(fig, "fig-8-8-venture-sequence")

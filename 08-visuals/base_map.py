@@ -91,12 +91,10 @@ hand = [Patch(fc=STY[k][0], alpha=STY[k][1], hatch=STY[k][2], ec=TEXT, lw=0.5, l
 hand.append(Patch(fc="#ECEAE4", ec="white", label="Out of scope: context only, not labelled\n(incl. Serpentine-Jarrahdale and Peel)"))
 fig.legend(handles=hand, loc="upper left", ncol=1, frameon=False, bbox_to_anchor=(0.48, 0.415), fontsize=7.0,
            handlelength=2.6, handleheight=1.4, labelspacing=0.45)
-fig.text(0.02, 0.150, wrap_to("Figure 2.1.  The six approved sub-regions of Greater Perth: 29 local government areas (LGAs), each whole in "
-         "one sub-region. Numbers in circles are the sub-region numbers used throughout the study. Small inner, western and adjoining "
-         "LGAs are labelled in the detail panel. Map projection MGA2020 Zone 50; boundaries generalised to about 60 m. KQ1, KQ2.",
-         7.4, W - 0.3), fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.012, wrap_to("Source: Australian Bureau of Statistics, Australian Statistical Geography Standard (ASGS) Edition 3, "
-         "Local Government Areas 2024 [S242]; sub-region groupings as approved 15 Nov 2026.", 6.4, W - 0.3),
-         fontsize=6.4, color=CAPTION, va="bottom")
+caption(fig, "Figure 2.1.", "The six approved sub-regions of Greater Perth: 29 local government areas (LGAs), each whole in "
+        "one sub-region. Numbers in circles are the sub-region numbers used throughout the study. Small inner, western and adjoining "
+        "LGAs are labelled in the detail panel. Map projection MGA2020 Zone 50; boundaries generalised to about 60 m. KQ1, KQ2.",
+        "Australian Bureau of Statistics, Australian Statistical Geography Standard (ASGS), "
+        "Local Government Areas 2024 [S242]; sub-region groupings as approved 15 Nov 2026.")  # recorded, not drawn (CR-019 F11)
 save_all(fig, "fig-2-1-subregions-base")
 print(s.groupby("sub").name.apply(list))

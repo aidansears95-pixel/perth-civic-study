@@ -1,7 +1,7 @@
 """Figure 6.2 - right-side party presence (coverage band) by sub-region. Descriptive only.
-Data: final draft Section 6.8 node-evaluation table, 'Coverage across the six sub-regions (assessment)' column,
+Data: cleared text, Section 6.8 node-evaluation table, 'Coverage across the six sub-regions (assessment)' column,
 with 6.9 'Local presence' wording. Liberal Party (WA), Nationals WA and One Nation WA rows only. No new data.
-Figure 6.1 is reserved in the draft (6.6) for the right-side network redraw, so this is numbered 6.2.
+Figure 6.1 is reserved in Section 6.6 for the right-side network redraw, so this is numbered 6.2.
 Round 3 (21 Nov 2026): redrawn at the A4 text width (7.0 in) so font sizes are printed sizes; content unchanged."""
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -38,18 +38,16 @@ ax.set_yticks(range(len(nodes)), [n.replace(" (WA)", "\n(WA)") for n in nodes[::
 for sp in ax.spines.values(): sp.set_visible(False)
 ax.tick_params(length=0)
 plt.tight_layout(rect=(0, 0.25, 1, 0.92))
-fig.text(0.02, 0.985, "Documented right-side party presence is strongest in the Western suburbs and thin in the growth corridors",
-         fontsize=8.6, va="top")
+# CR-019 F11: no in-chart headline; caption and source are recorded for the assembler (caption()), not drawn.
 x = 0.02
-for band, lab in [("Strong", "Strong"), ("Partial", "Partial"), ("Thin", "Thin (or thin to absent)"), ("n/a", "Not assessed: evidence not assembled this pass")]:
+for band, lab in [("Strong", "Strong"), ("Partial", "Partial"), ("Thin", "Thin (or thin to absent)"), ("n/a", "Not assessed: evidence not assembled")]:
     col, mk, _ = BANDS[band]
     fig.text(x, 0.235, mk, color=col if band != "n/a" else CAPTION, fontsize=7.6, va="center", **SYM)
     fig.text(x + 0.022, 0.235, lab, fontsize=6.6, va="center")
     x += {"Strong": 0.1, "Partial": 0.1, "Thin": 0.22}.get(band, 0)
-fig.text(0.02, 0.19, wrap_to("Figure 6.2.  Right-side party coverage by sub-region: Liberal Party (WA), Nationals WA and One Nation WA. Bands are "
-         "the Section 6.8 Coverage assessment (documented seats, branches and activity), not a headcount, and are descriptive only. "
-         "Business, common-interest and service bodies are not shown (statewide or not their role, 6.8–6.9). Nedlands is not counted "
-         "as Liberal.", 7.4, W - 0.3), fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.012, wrap_to("Source: Section 6.8 node evaluation and 6.9 network functions (assessment) [S073][S186][S198][S026][S196]. "
-         "KQ5, KQ3.", 6.4, W - 0.3), fontsize=6.4, color=CAPTION, va="bottom")
+caption(fig, "Figure 6.2.", "Right-side party presence by sub-region: Liberal Party (WA), Nationals WA and One Nation WA. Bands are "
+        "the Section 6.8 Coverage assessment (documented seats, branches and activity), not a headcount, and are descriptive only. "
+        "Business, common-interest and service bodies are not shown (statewide or not their role, 6.8–6.9). Nedlands is not counted "
+        "as Liberal.",
+        "Section 6.8 node evaluation and 6.9 network functions (assessment) [S073][S186][S198][S026][S196]. KQ5, KQ3.")
 save_all(fig, "fig-6-2-right-presence-by-subregion")

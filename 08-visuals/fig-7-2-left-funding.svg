@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="551.536pt" viewBox="0 0 504 551.536" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="429.234062pt" height="446.986094pt" viewBox="0 0 429.234062 446.986094" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,28 +20,28 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 551.536 
-L 504 551.536 
-L 504 0 
+   <path d="M 0 446.986094 
+L 429.234062 446.986094 
+L 429.234062 0 
 L 0 0 
 z
 " style="fill: #f8f6f1"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 151.2 160.432 
-L 483.84 160.432 
-L 483.84 41.632 
-L 151.2 41.632 
+    <path d="M 84.884063 133.972469 
+L 417.524063 133.972469 
+L 417.524063 15.172469 
+L 84.884063 15.172469 
 z
 " style="fill: #f8f6f1"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
-      <path d="M 151.2 160.432 
-L 151.2 41.632 
-" clip-path="url(#p2799cf6457)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 84.884063 133.972469 
+L 84.884063 15.172469 
+" clip-path="url(#pcaa1cce322)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_2">
       <defs>
@@ -50,12 +50,12 @@ L 0 3.5
 " style="stroke: #2c2c2c; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m1969e275f4" x="151.2" y="160.432" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="84.884063" y="133.972469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
       <!-- 0.00 -->
-      <g style="fill: #2c2c2c" transform="translate(145.25 172.146844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(78.934063 145.687312) scale(0.068 -0.068)">
        <defs>
         <path id="LiberationSerif-13" d="M 2956 2113 
 Q 2956 -63 1581 -63 
@@ -98,18 +98,18 @@ z
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 192.78 160.432 
-L 192.78 41.632 
-" clip-path="url(#p2799cf6457)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 126.464063 133.972469 
+L 126.464063 15.172469 
+" clip-path="url(#pcaa1cce322)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m1969e275f4" x="192.78" y="160.432" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="126.464063" y="133.972469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
       <!-- 0.25 -->
-      <g style="fill: #2c2c2c" transform="translate(186.83 172.146844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(120.514063 145.687312) scale(0.068 -0.068)">
        <defs>
         <path id="LiberationSerif-15" d="M 2847 0 
 L 281 0 
@@ -172,18 +172,18 @@ z
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 234.36 160.432 
-L 234.36 41.632 
-" clip-path="url(#p2799cf6457)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 168.044062 133.972469 
+L 168.044062 15.172469 
+" clip-path="url(#pcaa1cce322)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m1969e275f4" x="234.36" y="160.432" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="168.044062" y="133.972469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
       <!-- 0.50 -->
-      <g style="fill: #2c2c2c" transform="translate(228.41 172.146844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(162.094063 145.687312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-13"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-18" transform="translate(75 0)"/>
@@ -193,18 +193,18 @@ L 234.36 41.632
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
-      <path d="M 275.94 160.432 
-L 275.94 41.632 
-" clip-path="url(#p2799cf6457)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 209.624063 133.972469 
+L 209.624063 15.172469 
+" clip-path="url(#pcaa1cce322)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_8">
       <g>
-       <use xlink:href="#m1969e275f4" x="275.94" y="160.432" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="209.624063" y="133.972469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
       <!-- 0.75 -->
-      <g style="fill: #2c2c2c" transform="translate(269.99 172.146844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(203.674063 145.687312) scale(0.068 -0.068)">
        <defs>
         <path id="LiberationSerif-1a" d="M 628 3200 
 L 422 3200 
@@ -228,18 +228,18 @@ z
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
-      <path d="M 317.52 160.432 
-L 317.52 41.632 
-" clip-path="url(#p2799cf6457)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 251.204063 133.972469 
+L 251.204063 15.172469 
+" clip-path="url(#pcaa1cce322)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_10">
       <g>
-       <use xlink:href="#m1969e275f4" x="317.52" y="160.432" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="251.204063" y="133.972469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
       <!-- 1.00 -->
-      <g style="fill: #2c2c2c" transform="translate(311.57 172.146844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(245.254063 145.687312) scale(0.068 -0.068)">
        <defs>
         <path id="LiberationSerif-14" d="M 1959 250 
 L 2816 166 
@@ -265,18 +265,18 @@ z
     </g>
     <g id="xtick_6">
      <g id="line2d_11">
-      <path d="M 359.1 160.432 
-L 359.1 41.632 
-" clip-path="url(#p2799cf6457)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 292.784063 133.972469 
+L 292.784063 15.172469 
+" clip-path="url(#pcaa1cce322)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_12">
       <g>
-       <use xlink:href="#m1969e275f4" x="359.1" y="160.432" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="292.784063" y="133.972469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
       <!-- 1.25 -->
-      <g style="fill: #2c2c2c" transform="translate(353.15 172.146844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(286.834063 145.687312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-14"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-15" transform="translate(75 0)"/>
@@ -286,18 +286,18 @@ L 359.1 41.632
     </g>
     <g id="xtick_7">
      <g id="line2d_13">
-      <path d="M 400.68 160.432 
-L 400.68 41.632 
-" clip-path="url(#p2799cf6457)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 334.364062 133.972469 
+L 334.364062 15.172469 
+" clip-path="url(#pcaa1cce322)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_14">
       <g>
-       <use xlink:href="#m1969e275f4" x="400.68" y="160.432" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="334.364062" y="133.972469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
       <!-- 1.50 -->
-      <g style="fill: #2c2c2c" transform="translate(394.73 172.146844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(328.414062 145.687312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-14"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-18" transform="translate(75 0)"/>
@@ -307,18 +307,18 @@ L 400.68 41.632
     </g>
     <g id="xtick_8">
      <g id="line2d_15">
-      <path d="M 442.26 160.432 
-L 442.26 41.632 
-" clip-path="url(#p2799cf6457)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 375.944063 133.972469 
+L 375.944063 15.172469 
+" clip-path="url(#pcaa1cce322)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_16">
       <g>
-       <use xlink:href="#m1969e275f4" x="442.26" y="160.432" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="375.944063" y="133.972469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
       <!-- 1.75 -->
-      <g style="fill: #2c2c2c" transform="translate(436.31 172.146844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(369.994063 145.687312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-14"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-1a" transform="translate(75 0)"/>
@@ -328,18 +328,18 @@ L 442.26 41.632
     </g>
     <g id="xtick_9">
      <g id="line2d_17">
-      <path d="M 483.84 160.432 
-L 483.84 41.632 
-" clip-path="url(#p2799cf6457)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 417.524063 133.972469 
+L 417.524063 15.172469 
+" clip-path="url(#pcaa1cce322)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_18">
       <g>
-       <use xlink:href="#m1969e275f4" x="483.84" y="160.432" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="417.524063" y="133.972469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
       <!-- 2.00 -->
-      <g style="fill: #2c2c2c" transform="translate(477.89 172.146844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(411.574063 145.687312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-15"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-13" transform="translate(75 0)"/>
@@ -349,7 +349,7 @@ L 483.84 41.632
     </g>
     <g id="text_10">
      <!-- $ million -->
-     <g style="fill: #2c2c2c" transform="translate(305.147187 182.538047) scale(0.068 -0.068)">
+     <g style="fill: #2c2c2c" transform="translate(238.83125 156.078516) scale(0.068 -0.068)">
       <defs>
        <path id="LiberationSerif-7" d="M 1503 -63 
 Q 1169 -56 808 12 
@@ -549,7 +549,7 @@ z
      <g id="line2d_19"/>
      <g id="text_11">
       <!-- The Greens (WA) -->
-      <g style="fill: #2c2c2c" transform="translate(97.943125 63.823663) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(31.627188 37.364131) scale(0.07 -0.07)">
        <defs>
         <path id="LiberationSerif-37" d="M 984 0 
 L 984 166 
@@ -814,7 +814,7 @@ z
      <g id="line2d_20"/>
      <g id="text_12">
       <!-- Perth Trades Hall Inc -->
-      <g style="fill: #2c2c2c" transform="translate(88.011875 82.582898) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(21.695938 56.123367) scale(0.07 -0.07)">
        <defs>
         <path id="LiberationSerif-33" d="M 2681 2950 
 Q 2681 3466 2440 3687 
@@ -1011,7 +1011,7 @@ z
        <use xlink:href="#LiberationSerif-46" transform="translate(808.296875 0)"/>
       </g>
       <!-- (UnionsWA AE) -->
-      <g style="fill: #2c2c2c" transform="translate(101.618125 90.0003) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(35.302188 63.540769) scale(0.07 -0.07)">
        <defs>
         <path id="LiberationSerif-38" d="M 3622 3944 
 L 3059 4025 
@@ -1087,7 +1087,7 @@ z
      <g id="line2d_21"/>
      <g id="text_13">
       <!-- Animal Justice Party (WA) -->
-      <g style="fill: #2c2c2c" transform="translate(72.075937 108.234877) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(5.76 81.775346) scale(0.07 -0.07)">
        <defs>
         <path id="LiberationSerif-2d" d="M 1281 3944 
 L 744 4025 
@@ -1192,7 +1192,7 @@ z
      <g id="line2d_22"/>
      <g id="text_14">
       <!-- Socialist Alliance WA -->
-      <g style="fill: #2c2c2c" transform="translate(86.00375 130.440485) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(19.687813 103.980954) scale(0.07 -0.07)">
        <defs>
         <path id="LiberationSerif-36" d="M 434 1128 
 L 638 1128 
@@ -1262,7 +1262,7 @@ z
      <g id="line2d_23"/>
      <g id="text_15">
       <!-- WA Socialists -->
-      <g style="fill: #2c2c2c" transform="translate(108.61375 152.646092) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(42.297813 126.186561) scale(0.07 -0.07)">
        <use xlink:href="#LiberationSerif-3a"/>
        <use xlink:href="#LiberationSerif-24" transform="translate(83.3125 0)"/>
        <use xlink:href="#LiberationSerif-3" transform="translate(150.015625 0)"/>
@@ -1281,61 +1281,61 @@ z
     </g>
    </g>
    <g id="patch_3">
-    <path d="M 151.2 66.058168 
-L 188.489593 66.058168 
-L 188.489593 56.731813 
-L 151.2 56.731813 
+    <path d="M 84.884063 39.598637 
+L 122.173655 39.598637 
+L 122.173655 30.272282 
+L 84.884063 30.272282 
 z
-" clip-path="url(#p2799cf6457)" style="fill: url(#h89ee852fb4); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#pcaa1cce322)" style="fill: url(#h89ee852fb4); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 188.489593 66.058168 
-L 295.808042 66.058168 
-L 295.808042 56.731813 
-L 188.489593 56.731813 
+    <path d="M 122.173655 39.598637 
+L 229.492104 39.598637 
+L 229.492104 30.272282 
+L 122.173655 30.272282 
 z
-" clip-path="url(#p2799cf6457)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#pcaa1cce322)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 295.808042 66.058168 
-L 433.873647 66.058168 
-L 433.873647 56.731813 
-L 295.808042 56.731813 
+    <path d="M 229.492104 39.598637 
+L 367.557709 39.598637 
+L 367.557709 30.272282 
+L 229.492104 30.272282 
 z
-" clip-path="url(#p2799cf6457)" style="fill: url(#hca00923f1a); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#pcaa1cce322)" style="fill: url(#hca00923f1a); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
-    <path d="M 151.2 88.263776 
-L 304.159095 88.263776 
-L 304.159095 78.937421 
-L 151.2 78.937421 
+    <path d="M 84.884063 61.804244 
+L 237.843158 61.804244 
+L 237.843158 52.477889 
+L 84.884063 52.477889 
 z
-" clip-path="url(#p2799cf6457)" style="fill: #a39c92; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#pcaa1cce322)" style="fill: #a39c92; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
-    <path d="M 151.2 110.469383 
-L 156.762873 110.469383 
-L 156.762873 101.143028 
-L 151.2 101.143028 
+    <path d="M 84.884063 84.009852 
+L 90.446936 84.009852 
+L 90.446936 74.683497 
+L 84.884063 74.683497 
 z
-" clip-path="url(#p2799cf6457)" style="fill: #a39c92; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#pcaa1cce322)" style="fill: #a39c92; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
-    <path d="M 151.2 132.674991 
-L 152.552052 132.674991 
-L 152.552052 123.348636 
-L 151.2 123.348636 
+    <path d="M 84.884063 106.215459 
+L 86.236114 106.215459 
+L 86.236114 96.889104 
+L 84.884063 96.889104 
 z
-" clip-path="url(#p2799cf6457)" style="fill: #a39c92; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#pcaa1cce322)" style="fill: #a39c92; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
-    <path d="M 151.2 160.432 
-L 483.84 160.432 
+    <path d="M 84.884063 133.972469 
+L 417.524063 133.972469 
 " style="fill: none; stroke: #2c2c2c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_16">
     <!-- $1,699,577: gifts ≤$2,600 $224,203.90; gifts &gt;$2,600 $645,252.82; other income $830,120.28 -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 54.018227) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 27.558695) scale(0.064 -0.064)">
      <defs>
       <path id="LiberationSerif-f" d="M 1197 153 
 Q 1197 -275 948 -564 
@@ -1746,7 +1746,7 @@ z
    </g>
    <g id="text_17">
     <!-- $919,667.48 (declared as associated with WA Labor) -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 76.223834) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 49.764303) scale(0.064 -0.064)">
      <defs>
       <path id="LiberationSerif-5a" d="M 3284 -63 
 L 3041 -63 
@@ -1871,7 +1871,7 @@ z
    </g>
    <g id="text_18">
     <!-- $33,446.81 -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 98.429442) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 71.96991) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-16" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-16" transform="translate(100 0)"/>
@@ -1886,7 +1886,7 @@ z
    </g>
    <g id="text_19">
     <!-- $8,129.22 (no gifts) -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 120.635049) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 94.175518) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-1b" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-f" transform="translate(100 0)"/>
@@ -1911,7 +1911,7 @@ z
    </g>
    <g id="text_20">
     <!-- $0 in all categories -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 142.840657) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 116.381125) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-13" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-3" transform="translate(100 0)"/>
@@ -1936,7 +1936,7 @@ z
    </g>
    <g id="text_21">
     <!-- (a) WA parties and one associated entity: disclosed totals, WAEC 2024–25 -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 37.632) scale(0.078 -0.078)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 11.172469) scale(0.078 -0.078)">
      <defs>
       <path id="LiberationSerif-53" d="M 475 2719 
 L 141 2797 
@@ -2075,29 +2075,29 @@ z
    </g>
    <g id="legend_1">
     <g id="patch_10">
-     <path d="M 355.264 152.48 
-L 445.568 152.48 
-Q 446.848 152.48 446.848 151.2 
-L 446.848 115.927 
-Q 446.848 114.647 445.568 114.647 
-L 355.264 114.647 
-Q 353.984 114.647 353.984 115.927 
-L 353.984 151.2 
-Q 353.984 152.48 355.264 152.48 
+     <path d="M 288.948062 126.020469 
+L 379.252062 126.020469 
+Q 380.532062 126.020469 380.532062 124.740469 
+L 380.532062 89.467469 
+Q 380.532062 88.187469 379.252062 88.187469 
+L 288.948062 88.187469 
+Q 287.668062 88.187469 287.668062 89.467469 
+L 287.668062 124.740469 
+Q 287.668062 126.020469 288.948062 126.020469 
 z
 " style="fill: #f8f6f1; opacity: 0.92; stroke: #d9d4cc; stroke-linejoin: miter"/>
     </g>
     <g id="patch_11">
-     <path d="M 357.184 122.481 
-L 367.424 122.481 
-L 367.424 118.001 
-L 357.184 118.001 
+     <path d="M 290.868062 96.021469 
+L 301.108062 96.021469 
+L 301.108062 91.541469 
+L 290.868062 91.541469 
 z
 " style="fill: url(#h89ee852fb4); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
     </g>
     <g id="text_22">
      <!-- Gifts of $2,600 or less -->
-     <g style="fill: #2c2c2c" transform="translate(372.544 122.481) scale(0.064 -0.064)">
+     <g style="fill: #2c2c2c" transform="translate(306.228062 96.021469) scale(0.064 -0.064)">
       <use xlink:href="#LiberationSerif-2a"/>
       <use xlink:href="#LiberationSerif-4c" transform="translate(72.21875 0)"/>
       <use xlink:href="#LiberationSerif-49" transform="translate(100 0)"/>
@@ -2124,16 +2124,16 @@ z
      </g>
     </g>
     <g id="patch_12">
-     <path d="M 357.184 131.05625 
-L 367.424 131.05625 
-L 367.424 126.57625 
-L 357.184 126.57625 
+     <path d="M 290.868062 104.596719 
+L 301.108062 104.596719 
+L 301.108062 100.116719 
+L 290.868062 100.116719 
 z
 " style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
     </g>
     <g id="text_23">
      <!-- Gifts over $2,600 -->
-     <g style="fill: #2c2c2c" transform="translate(372.544 131.05625) scale(0.064 -0.064)">
+     <g style="fill: #2c2c2c" transform="translate(306.228062 104.596719) scale(0.064 -0.064)">
       <defs>
        <path id="LiberationSerif-59" d="M 1741 -63 
 L 1509 -63 
@@ -2174,16 +2174,16 @@ z
      </g>
     </g>
     <g id="patch_13">
-     <path d="M 357.184 139.4775 
-L 367.424 139.4775 
-L 367.424 134.9975 
-L 357.184 134.9975 
+     <path d="M 290.868062 113.017969 
+L 301.108062 113.017969 
+L 301.108062 108.537969 
+L 290.868062 108.537969 
 z
 " style="fill: url(#hca00923f1a); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
     </g>
     <g id="text_24">
      <!-- Other income -->
-     <g style="fill: #2c2c2c" transform="translate(372.544 139.4775) scale(0.064 -0.064)">
+     <g style="fill: #2c2c2c" transform="translate(306.228062 113.017969) scale(0.064 -0.064)">
       <defs>
        <path id="LiberationSerif-32" d="M 916 2100 
 Q 916 1091 1253 637 
@@ -2221,16 +2221,16 @@ z
      </g>
     </g>
     <g id="patch_14">
-     <path d="M 357.184 147.89875 
-L 367.424 147.89875 
-L 367.424 143.41875 
-L 357.184 143.41875 
+     <path d="M 290.868062 121.439219 
+L 301.108062 121.439219 
+L 301.108062 116.959219 
+L 290.868062 116.959219 
 z
 " style="fill: #a39c92; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
     </g>
     <g id="text_25">
      <!-- Amount as stated (not split) -->
-     <g style="fill: #2c2c2c" transform="translate(372.544 147.89875) scale(0.064 -0.064)">
+     <g style="fill: #2c2c2c" transform="translate(306.228062 121.439219) scale(0.064 -0.064)">
       <use xlink:href="#LiberationSerif-24"/>
       <use xlink:href="#LiberationSerif-50" transform="translate(72.21875 0)"/>
       <use xlink:href="#LiberationSerif-52" transform="translate(150 0)"/>
@@ -2265,64 +2265,64 @@ z
   </g>
   <g id="axes_2">
    <g id="patch_15">
-    <path d="M 151.2 345.472 
-L 483.84 345.472 
-L 483.84 205.072 
-L 151.2 205.072 
+    <path d="M 84.884063 319.012469 
+L 417.524063 319.012469 
+L 417.524063 178.612469 
+L 84.884063 178.612469 
 z
 " style="fill: #f8f6f1"/>
    </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_10">
      <g id="line2d_24">
-      <path d="M 151.2 345.472 
-L 151.2 205.072 
-" clip-path="url(#pa2c3f6d8f9)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 84.884063 319.012469 
+L 84.884063 178.612469 
+" clip-path="url(#p05627b8178)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_25">
       <g>
-       <use xlink:href="#m1969e275f4" x="151.2" y="345.472" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="84.884063" y="319.012469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_26">
       <!-- 0 -->
-      <g style="fill: #2c2c2c" transform="translate(149.5 357.186844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(83.184063 330.727312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-13"/>
       </g>
      </g>
     </g>
     <g id="xtick_11">
      <g id="line2d_26">
-      <path d="M 217.728 345.472 
-L 217.728 205.072 
-" clip-path="url(#pa2c3f6d8f9)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 151.412063 319.012469 
+L 151.412063 178.612469 
+" clip-path="url(#p05627b8178)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_27">
       <g>
-       <use xlink:href="#m1969e275f4" x="217.728" y="345.472" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="151.412063" y="319.012469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_27">
       <!-- 5 -->
-      <g style="fill: #2c2c2c" transform="translate(216.028 357.186844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(149.712063 330.727312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-18"/>
       </g>
      </g>
     </g>
     <g id="xtick_12">
      <g id="line2d_28">
-      <path d="M 284.256 345.472 
-L 284.256 205.072 
-" clip-path="url(#pa2c3f6d8f9)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 217.940063 319.012469 
+L 217.940063 178.612469 
+" clip-path="url(#p05627b8178)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_29">
       <g>
-       <use xlink:href="#m1969e275f4" x="284.256" y="345.472" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="217.940063" y="319.012469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_28">
       <!-- 10 -->
-      <g style="fill: #2c2c2c" transform="translate(280.856 357.186844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(214.540063 330.727312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-14"/>
        <use xlink:href="#LiberationSerif-13" transform="translate(50 0)"/>
       </g>
@@ -2330,18 +2330,18 @@ L 284.256 205.072
     </g>
     <g id="xtick_13">
      <g id="line2d_30">
-      <path d="M 350.784 345.472 
-L 350.784 205.072 
-" clip-path="url(#pa2c3f6d8f9)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 284.468063 319.012469 
+L 284.468063 178.612469 
+" clip-path="url(#p05627b8178)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_31">
       <g>
-       <use xlink:href="#m1969e275f4" x="350.784" y="345.472" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="284.468063" y="319.012469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_29">
       <!-- 15 -->
-      <g style="fill: #2c2c2c" transform="translate(347.384 357.186844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(281.068063 330.727312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-14"/>
        <use xlink:href="#LiberationSerif-18" transform="translate(50 0)"/>
       </g>
@@ -2349,18 +2349,18 @@ L 350.784 205.072
     </g>
     <g id="xtick_14">
      <g id="line2d_32">
-      <path d="M 417.312 345.472 
-L 417.312 205.072 
-" clip-path="url(#pa2c3f6d8f9)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 350.996063 319.012469 
+L 350.996063 178.612469 
+" clip-path="url(#p05627b8178)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_33">
       <g>
-       <use xlink:href="#m1969e275f4" x="417.312" y="345.472" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="350.996063" y="319.012469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_30">
       <!-- 20 -->
-      <g style="fill: #2c2c2c" transform="translate(413.912 357.186844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(347.596063 330.727312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-15"/>
        <use xlink:href="#LiberationSerif-13" transform="translate(50 0)"/>
       </g>
@@ -2368,18 +2368,18 @@ L 417.312 205.072
     </g>
     <g id="xtick_15">
      <g id="line2d_34">
-      <path d="M 483.84 345.472 
-L 483.84 205.072 
-" clip-path="url(#pa2c3f6d8f9)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 417.524063 319.012469 
+L 417.524063 178.612469 
+" clip-path="url(#p05627b8178)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_35">
       <g>
-       <use xlink:href="#m1969e275f4" x="483.84" y="345.472" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="417.524063" y="319.012469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_31">
       <!-- 25 -->
-      <g style="fill: #2c2c2c" transform="translate(480.44 357.186844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(414.124063 330.727312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-15"/>
        <use xlink:href="#LiberationSerif-18" transform="translate(50 0)"/>
       </g>
@@ -2387,7 +2387,7 @@ L 483.84 205.072
     </g>
     <g id="text_32">
      <!-- $ million -->
-     <g style="fill: #2c2c2c" transform="translate(305.147187 367.578047) scale(0.068 -0.068)">
+     <g style="fill: #2c2c2c" transform="translate(238.83125 341.118516) scale(0.068 -0.068)">
       <use xlink:href="#LiberationSerif-7"/>
       <use xlink:href="#LiberationSerif-3" transform="translate(50 0)"/>
       <use xlink:href="#LiberationSerif-50" transform="translate(75 0)"/>
@@ -2405,7 +2405,7 @@ L 483.84 205.072
      <g id="line2d_36"/>
      <g id="text_33">
       <!-- ALSWA -->
-      <g style="fill: #2c2c2c" transform="translate(123.589375 227.176868) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(57.273438 200.717337) scale(0.07 -0.07)">
        <use xlink:href="#LiberationSerif-24"/>
        <use xlink:href="#LiberationSerif-2f" transform="translate(72.21875 0)"/>
        <use xlink:href="#LiberationSerif-36" transform="translate(133.296875 0)"/>
@@ -2418,7 +2418,7 @@ L 483.84 205.072
      <g id="line2d_37"/>
      <g id="text_34">
       <!-- Circle Green -->
-      <g style="fill: #2c2c2c" transform="translate(111.745156 249.289018) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(45.429219 222.829487) scale(0.07 -0.07)">
        <use xlink:href="#LiberationSerif-26"/>
        <use xlink:href="#LiberationSerif-4c" transform="translate(66.703125 0)"/>
        <use xlink:href="#LiberationSerif-55" transform="translate(94.484375 0)"/>
@@ -2438,7 +2438,7 @@ L 483.84 205.072
      <g id="line2d_38"/>
      <g id="text_35">
       <!-- SCALES -->
-      <g style="fill: #2c2c2c" transform="translate(121.639219 271.39734) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(55.323281 244.937809) scale(0.07 -0.07)">
        <use xlink:href="#LiberationSerif-36"/>
        <use xlink:href="#LiberationSerif-26" transform="translate(55.609375 0)"/>
        <use xlink:href="#LiberationSerif-24" transform="translate(122.3125 0)"/>
@@ -2452,7 +2452,7 @@ L 483.84 205.072
      <g id="line2d_39"/>
      <g id="text_36">
       <!-- CARAD -->
-      <g style="fill: #2c2c2c" transform="translate(123.195625 293.507577) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(56.879688 267.048045) scale(0.07 -0.07)">
        <defs>
         <path id="LiberationSerif-35" d="M 1325 1838 
 L 1325 250 
@@ -2523,7 +2523,7 @@ z
      <g id="line2d_40"/>
      <g id="text_37">
       <!-- Street Law Centre WA -->
-      <g style="fill: #2c2c2c" transform="translate(84.264687 315.617813) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(17.94875 289.158282) scale(0.07 -0.07)">
        <use xlink:href="#LiberationSerif-36"/>
        <use xlink:href="#LiberationSerif-57" transform="translate(55.609375 0)"/>
        <use xlink:href="#LiberationSerif-55" transform="translate(83.390625 0)"/>
@@ -2551,7 +2551,7 @@ z
      <g id="line2d_41"/>
      <g id="text_38">
       <!-- Community Legal WA -->
-      <g style="fill: #2c2c2c" transform="translate(84.056875 337.729963) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(17.740938 311.270432) scale(0.07 -0.07)">
        <use xlink:href="#LiberationSerif-26"/>
        <use xlink:href="#LiberationSerif-52" transform="translate(66.703125 0)"/>
        <use xlink:href="#LiberationSerif-50" transform="translate(116.703125 0)"/>
@@ -2575,109 +2575,109 @@ z
     </g>
    </g>
    <g id="patch_16">
-    <path d="M 151.2 229.39326 
-L 447.481889 229.39326 
-L 447.481889 220.106961 
-L 151.2 220.106961 
+    <path d="M 84.884063 202.933729 
+L 381.165952 202.933729 
+L 381.165952 193.647429 
+L 84.884063 193.647429 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_17">
-    <path d="M 447.481889 229.39326 
-L 472.517813 229.39326 
-L 472.517813 220.106961 
-L 447.481889 220.106961 
+    <path d="M 381.165952 202.933729 
+L 406.201875 202.933729 
+L 406.201875 193.647429 
+L 381.165952 193.647429 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_18">
-    <path d="M 151.2 251.503496 
-L 224.779968 251.503496 
-L 224.779968 242.217197 
-L 151.2 242.217197 
+    <path d="M 84.884063 225.043965 
+L 158.464031 225.043965 
+L 158.464031 215.757666 
+L 84.884063 215.757666 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_19">
-    <path d="M 224.779968 251.503496 
-L 244.135717 251.503496 
-L 244.135717 242.217197 
-L 224.779968 242.217197 
+    <path d="M 158.464031 225.043965 
+L 177.81978 225.043965 
+L 177.81978 215.757666 
+L 158.464031 215.757666 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_20">
-    <path d="M 151.2 273.613732 
-L 178.210368 273.613732 
-L 178.210368 264.327433 
-L 151.2 264.327433 
+    <path d="M 84.884063 247.154201 
+L 111.894431 247.154201 
+L 111.894431 237.867902 
+L 84.884063 237.867902 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_21">
-    <path d="M 178.210368 273.613732 
-L 183.014594 273.613732 
-L 183.014594 264.327433 
-L 178.210368 264.327433 
+    <path d="M 111.894431 247.154201 
+L 116.698657 247.154201 
+L 116.698657 237.867902 
+L 111.894431 237.867902 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_22">
-    <path d="M 151.2 295.723969 
-L 153.19584 295.723969 
-L 153.19584 286.437669 
-L 151.2 286.437669 
+    <path d="M 84.884063 269.264437 
+L 86.879903 269.264437 
+L 86.879903 259.978138 
+L 84.884063 259.978138 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_23">
-    <path d="M 153.19584 295.723969 
-L 172.748699 295.723969 
-L 172.748699 286.437669 
-L 153.19584 286.437669 
+    <path d="M 86.879903 269.264437 
+L 106.432761 269.264437 
+L 106.432761 259.978138 
+L 86.879903 259.978138 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_24">
-    <path d="M 151.2 317.834205 
-L 165.570048 317.834205 
-L 165.570048 308.547906 
-L 151.2 308.547906 
+    <path d="M 84.884063 291.374673 
+L 99.254111 291.374673 
+L 99.254111 282.088374 
+L 84.884063 282.088374 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_25">
-    <path d="M 165.570048 317.834205 
-L 166.687253 317.834205 
-L 166.687253 308.547906 
-L 165.570048 308.547906 
+    <path d="M 99.254111 291.374673 
+L 100.371315 291.374673 
+L 100.371315 282.088374 
+L 99.254111 282.088374 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_26">
-    <path d="M 151.2 339.944441 
-L 163.973376 339.944441 
-L 163.973376 330.658142 
-L 151.2 330.658142 
+    <path d="M 84.884063 313.48491 
+L 97.657439 313.48491 
+L 97.657439 304.19861 
+L 84.884063 304.19861 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_27">
-    <path d="M 163.973376 339.944441 
-L 165.558685 339.944441 
-L 165.558685 330.658142 
-L 163.973376 330.658142 
+    <path d="M 97.657439 313.48491 
+L 99.242748 313.48491 
+L 99.242748 304.19861 
+L 97.657439 304.19861 
 z
-" clip-path="url(#pa2c3f6d8f9)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p05627b8178)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_28">
-    <path d="M 151.2 345.472 
-L 483.84 345.472 
+    <path d="M 84.884063 319.012469 
+L 417.524063 319.012469 
 " style="fill: none; stroke: #2c2c2c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_39">
     <!-- $24,149,066 (government $22,267,458) -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 217.399096) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 190.939565) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-15" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-17" transform="translate(100 0)"/>
@@ -2718,7 +2718,7 @@ L 483.84 345.472
    </g>
    <g id="text_40">
     <!-- $6,984,707 (government $5.53m) -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 239.509333) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 213.049801) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-19" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-f" transform="translate(100 0)"/>
@@ -2753,7 +2753,7 @@ L 483.84 345.472
    </g>
    <g id="text_41">
     <!-- $2,391,068 (government $2.03m) -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 261.619569) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 235.160038) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-15" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-f" transform="translate(100 0)"/>
@@ -2788,7 +2788,7 @@ L 483.84 345.472
    </g>
    <g id="text_42">
     <!-- $1,619,521 (government $0.15m) -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 283.729805) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 257.270274) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-14" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-f" transform="translate(100 0)"/>
@@ -2823,7 +2823,7 @@ L 483.84 345.472
    </g>
    <g id="text_43">
     <!-- $1,163,965 (government $1.08m) -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 305.840041) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 279.38051) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-14" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-f" transform="translate(100 0)"/>
@@ -2858,7 +2858,7 @@ L 483.84 345.472
    </g>
    <g id="text_44">
     <!-- $1,079,146 (government $0.96m) -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 327.950278) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 301.490746) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-14" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-f" transform="translate(100 0)"/>
@@ -2893,7 +2893,7 @@ L 483.84 345.472
    </g>
    <g id="text_45">
     <!-- (b) Legal-sector charities (Section 7.11 'Legal'): revenue, ACNC AIS FY24 -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 201.072) scale(0.078 -0.078)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 174.612469) scale(0.078 -0.078)">
      <defs>
       <path id="LiberationSerif-10" d="M 238 1269 
 L 238 1747 
@@ -3060,29 +3060,29 @@ z
    </g>
    <g id="legend_2">
     <g id="patch_29">
-     <path d="M 295.3888 336.656 
-L 421.8638 336.656 
-Q 423.1438 336.656 423.1438 335.376 
-L 423.1438 317.2535 
-Q 423.1438 315.9735 421.8638 315.9735 
-L 295.3888 315.9735 
-Q 294.1088 315.9735 294.1088 317.2535 
-L 294.1088 335.376 
-Q 294.1088 336.656 295.3888 336.656 
+     <path d="M 229.072863 310.196469 
+L 355.547863 310.196469 
+Q 356.827863 310.196469 356.827863 308.916469 
+L 356.827863 290.793969 
+Q 356.827863 289.513969 355.547863 289.513969 
+L 229.072863 289.513969 
+Q 227.792863 289.513969 227.792863 290.793969 
+L 227.792863 308.916469 
+Q 227.792863 310.196469 229.072863 310.196469 
 z
 " style="fill: #f8f6f1; opacity: 0.92; stroke: #d9d4cc; stroke-linejoin: miter"/>
     </g>
     <g id="patch_30">
-     <path d="M 297.3088 323.6535 
-L 307.5488 323.6535 
-L 307.5488 319.1735 
-L 297.3088 319.1735 
+     <path d="M 230.992863 297.193969 
+L 241.232863 297.193969 
+L 241.232863 292.713969 
+L 230.992863 292.713969 
 z
 " style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
     </g>
     <g id="text_46">
      <!-- Government share, as stated -->
-     <g style="fill: #2c2c2c" transform="translate(312.6688 323.6535) scale(0.064 -0.064)">
+     <g style="fill: #2c2c2c" transform="translate(246.352863 297.193969) scale(0.064 -0.064)">
       <use xlink:href="#LiberationSerif-2a"/>
       <use xlink:href="#LiberationSerif-52" transform="translate(72.21875 0)"/>
       <use xlink:href="#LiberationSerif-59" transform="translate(122.21875 0)"/>
@@ -3113,16 +3113,16 @@ z
      </g>
     </g>
     <g id="patch_31">
-     <path d="M 297.3088 332.07475 
-L 307.5488 332.07475 
-L 307.5488 327.59475 
-L 297.3088 327.59475 
+     <path d="M 230.992863 305.615219 
+L 241.232863 305.615219 
+L 241.232863 301.135219 
+L 230.992863 301.135219 
 z
 " style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
     </g>
     <g id="text_47">
      <!-- Remainder, other or not split (not printed) -->
-     <g style="fill: #2c2c2c" transform="translate(312.6688 332.07475) scale(0.064 -0.064)">
+     <g style="fill: #2c2c2c" transform="translate(246.352863 305.615219) scale(0.064 -0.064)">
       <use xlink:href="#LiberationSerif-35"/>
       <use xlink:href="#LiberationSerif-48" transform="translate(66.703125 0)"/>
       <use xlink:href="#LiberationSerif-50" transform="translate(111.09375 0)"/>
@@ -3172,28 +3172,28 @@ z
   </g>
   <g id="axes_3">
    <g id="patch_32">
-    <path d="M 151.2 444.112 
-L 483.84 444.112 
-L 483.84 390.112 
-L 151.2 390.112 
+    <path d="M 84.884063 417.652469 
+L 417.524063 417.652469 
+L 417.524063 363.652469 
+L 84.884063 363.652469 
 z
 " style="fill: #f8f6f1"/>
    </g>
    <g id="matplotlib.axis_5">
     <g id="xtick_16">
      <g id="line2d_42">
-      <path d="M 151.2 444.112 
-L 151.2 390.112 
-" clip-path="url(#p16ebffd68f)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 84.884063 417.652469 
+L 84.884063 363.652469 
+" clip-path="url(#p7de97de136)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_43">
       <g>
-       <use xlink:href="#m1969e275f4" x="151.2" y="444.112" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="84.884063" y="417.652469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_48">
       <!-- 0.0 -->
-      <g style="fill: #2c2c2c" transform="translate(146.95 455.826844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(80.634063 429.367312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-13"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-13" transform="translate(75 0)"/>
@@ -3202,18 +3202,18 @@ L 151.2 390.112
     </g>
     <g id="xtick_17">
      <g id="line2d_44">
-      <path d="M 215.169231 444.112 
-L 215.169231 390.112 
-" clip-path="url(#p16ebffd68f)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 148.853293 417.652469 
+L 148.853293 363.652469 
+" clip-path="url(#p7de97de136)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_45">
       <g>
-       <use xlink:href="#m1969e275f4" x="215.169231" y="444.112" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="148.853293" y="417.652469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_49">
       <!-- 0.5 -->
-      <g style="fill: #2c2c2c" transform="translate(210.919231 455.826844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(144.603293 429.367312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-13"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-18" transform="translate(75 0)"/>
@@ -3222,18 +3222,18 @@ L 215.169231 390.112
     </g>
     <g id="xtick_18">
      <g id="line2d_46">
-      <path d="M 279.138462 444.112 
-L 279.138462 390.112 
-" clip-path="url(#p16ebffd68f)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 212.822524 417.652469 
+L 212.822524 363.652469 
+" clip-path="url(#p7de97de136)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_47">
       <g>
-       <use xlink:href="#m1969e275f4" x="279.138462" y="444.112" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="212.822524" y="417.652469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_50">
       <!-- 1.0 -->
-      <g style="fill: #2c2c2c" transform="translate(274.888462 455.826844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(208.572524 429.367312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-14"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-13" transform="translate(75 0)"/>
@@ -3242,18 +3242,18 @@ L 279.138462 390.112
     </g>
     <g id="xtick_19">
      <g id="line2d_48">
-      <path d="M 343.107692 444.112 
-L 343.107692 390.112 
-" clip-path="url(#p16ebffd68f)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 276.791755 417.652469 
+L 276.791755 363.652469 
+" clip-path="url(#p7de97de136)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_49">
       <g>
-       <use xlink:href="#m1969e275f4" x="343.107692" y="444.112" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="276.791755" y="417.652469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_51">
       <!-- 1.5 -->
-      <g style="fill: #2c2c2c" transform="translate(338.857692 455.826844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(272.541755 429.367312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-14"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-18" transform="translate(75 0)"/>
@@ -3262,18 +3262,18 @@ L 343.107692 390.112
     </g>
     <g id="xtick_20">
      <g id="line2d_50">
-      <path d="M 407.076923 444.112 
-L 407.076923 390.112 
-" clip-path="url(#p16ebffd68f)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 340.760986 417.652469 
+L 340.760986 363.652469 
+" clip-path="url(#p7de97de136)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_51">
       <g>
-       <use xlink:href="#m1969e275f4" x="407.076923" y="444.112" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="340.760986" y="417.652469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_52">
       <!-- 2.0 -->
-      <g style="fill: #2c2c2c" transform="translate(402.826923 455.826844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(336.510986 429.367312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-15"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-13" transform="translate(75 0)"/>
@@ -3282,18 +3282,18 @@ L 407.076923 390.112
     </g>
     <g id="xtick_21">
      <g id="line2d_52">
-      <path d="M 471.046154 444.112 
-L 471.046154 390.112 
-" clip-path="url(#p16ebffd68f)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 404.730216 417.652469 
+L 404.730216 363.652469 
+" clip-path="url(#p7de97de136)" style="fill: none; stroke: #d9d4cc; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_53">
       <g>
-       <use xlink:href="#m1969e275f4" x="471.046154" y="444.112" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
+       <use xlink:href="#m1969e275f4" x="404.730216" y="417.652469" style="fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_53">
       <!-- 2.5 -->
-      <g style="fill: #2c2c2c" transform="translate(466.796154 455.826844) scale(0.068 -0.068)">
+      <g style="fill: #2c2c2c" transform="translate(400.480216 429.367312) scale(0.068 -0.068)">
        <use xlink:href="#LiberationSerif-15"/>
        <use xlink:href="#LiberationSerif-11" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-18" transform="translate(75 0)"/>
@@ -3302,7 +3302,7 @@ L 471.046154 390.112
     </g>
     <g id="text_54">
      <!-- $ million -->
-     <g style="fill: #2c2c2c" transform="translate(305.147187 466.218047) scale(0.068 -0.068)">
+     <g style="fill: #2c2c2c" transform="translate(238.83125 439.758516) scale(0.068 -0.068)">
       <use xlink:href="#LiberationSerif-7"/>
       <use xlink:href="#LiberationSerif-3" transform="translate(50 0)"/>
       <use xlink:href="#LiberationSerif-50" transform="translate(75 0)"/>
@@ -3320,7 +3320,7 @@ L 471.046154 390.112
      <g id="line2d_54"/>
      <g id="text_55">
       <!-- Conservation Council -->
-      <g style="fill: #2c2c2c" transform="translate(86.455469 409.509817) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(20.139531 383.050286) scale(0.07 -0.07)">
        <use xlink:href="#LiberationSerif-26"/>
        <use xlink:href="#LiberationSerif-52" transform="translate(66.703125 0)"/>
        <use xlink:href="#LiberationSerif-51" transform="translate(116.703125 0)"/>
@@ -3343,7 +3343,7 @@ L 471.046154 390.112
        <use xlink:href="#LiberationSerif-4f" transform="translate(847.140625 0)"/>
       </g>
       <!-- of WA -->
-      <g style="fill: #2c2c2c" transform="translate(129.358906 416.998313) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(63.042969 390.538782) scale(0.07 -0.07)">
        <use xlink:href="#LiberationSerif-52"/>
        <use xlink:href="#LiberationSerif-49" transform="translate(50 0)"/>
        <use xlink:href="#LiberationSerif-3" transform="translate(83.296875 0)"/>
@@ -3356,7 +3356,7 @@ L 471.046154 390.112
      <g id="line2d_55"/>
      <g id="text_56">
       <!-- Nuclear Free WA -->
-      <g style="fill: #2c2c2c" transform="translate(98.84875 435.970459) scale(0.07 -0.07)">
+      <g style="fill: #2c2c2c" transform="translate(32.532813 409.510928) scale(0.07 -0.07)">
        <use xlink:href="#LiberationSerif-31"/>
        <use xlink:href="#LiberationSerif-58" transform="translate(72.21875 0)"/>
        <use xlink:href="#LiberationSerif-46" transform="translate(122.21875 0)"/>
@@ -3377,45 +3377,45 @@ L 471.046154 390.112
     </g>
    </g>
    <g id="patch_33">
-    <path d="M 151.2 415.388596 
-L 346.689969 415.388596 
-L 346.689969 405.737532 
-L 151.2 405.737532 
+    <path d="M 84.884063 388.929064 
+L 280.374032 388.929064 
+L 280.374032 379.278001 
+L 84.884063 379.278001 
 z
-" clip-path="url(#p16ebffd68f)" style="fill: url(#h89ee852fb4); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p7de97de136)" style="fill: url(#h89ee852fb4); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_34">
-    <path d="M 346.689969 415.388596 
-L 469.255015 415.388596 
-L 469.255015 405.737532 
-L 346.689969 405.737532 
+    <path d="M 280.374032 388.929064 
+L 402.939078 388.929064 
+L 402.939078 379.278001 
+L 280.374032 379.278001 
 z
-" clip-path="url(#p16ebffd68f)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p7de97de136)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_35">
-    <path d="M 151.2 438.367319 
-L 169.388883 438.367319 
-L 169.388883 428.716255 
-L 151.2 428.716255 
+    <path d="M 84.884063 411.907788 
+L 103.072946 411.907788 
+L 103.072946 402.256724 
+L 84.884063 402.256724 
 z
-" clip-path="url(#p16ebffd68f)" style="fill: url(#h89ee852fb4); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p7de97de136)" style="fill: url(#h89ee852fb4); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_36">
-    <path d="M 169.388883 438.367319 
-L 169.528208 438.367319 
-L 169.528208 428.716255 
-L 169.388883 428.716255 
+    <path d="M 103.072946 411.907788 
+L 103.212271 411.907788 
+L 103.212271 402.256724 
+L 103.072946 402.256724 
 z
-" clip-path="url(#p16ebffd68f)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p7de97de136)" style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_37">
-    <path d="M 151.2 444.112 
-L 483.84 444.112 
+    <path d="M 84.884063 417.652469 
+L 417.524063 417.652469 
 " style="fill: none; stroke: #2c2c2c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_57">
     <!-- $2,486,000 (donations $1,528,000) -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 402.977559) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 376.518027) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-15" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-f" transform="translate(100 0)"/>
@@ -3453,7 +3453,7 @@ L 483.84 444.112
    </g>
    <g id="text_58">
     <!-- $143,258 (donations $142,169; no government funding) -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 425.956282) scale(0.064 -0.064)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 399.496751) scale(0.064 -0.064)">
      <use xlink:href="#LiberationSerif-7"/>
      <use xlink:href="#LiberationSerif-14" transform="translate(50 0)"/>
      <use xlink:href="#LiberationSerif-17" transform="translate(100 0)"/>
@@ -3510,7 +3510,7 @@ L 483.84 444.112
    </g>
    <g id="text_59">
     <!-- (c) Climate charities (Section 7.11 'Climate'): revenue, ACNC AIS FY24 -->
-    <g style="fill: #2c2c2c" transform="translate(151.2 386.112) scale(0.078 -0.078)">
+    <g style="fill: #2c2c2c" transform="translate(84.884063 359.652469) scale(0.078 -0.078)">
      <use xlink:href="#LiberationSerif-b"/>
      <use xlink:href="#LiberationSerif-46" transform="translate(33.296875 0)"/>
      <use xlink:href="#LiberationSerif-c" transform="translate(77.6875 0)"/>
@@ -3585,29 +3585,29 @@ L 483.84 444.112
    </g>
    <g id="legend_3">
     <g id="patch_38">
-     <path d="M 355.264 440.912 
-L 481.739 440.912 
-Q 483.019 440.912 483.019 439.632 
-L 483.019 421.5095 
-Q 483.019 420.2295 481.739 420.2295 
-L 355.264 420.2295 
-Q 353.984 420.2295 353.984 421.5095 
-L 353.984 439.632 
-Q 353.984 440.912 355.264 440.912 
+     <path d="M 288.948062 414.452469 
+L 415.423063 414.452469 
+Q 416.703062 414.452469 416.703062 413.172469 
+L 416.703062 395.049969 
+Q 416.703062 393.769969 415.423063 393.769969 
+L 288.948062 393.769969 
+Q 287.668062 393.769969 287.668062 395.049969 
+L 287.668062 413.172469 
+Q 287.668062 414.452469 288.948062 414.452469 
 z
 " style="fill: #f8f6f1; opacity: 0.92; stroke: #d9d4cc; stroke-linejoin: miter"/>
     </g>
     <g id="patch_39">
-     <path d="M 357.184 427.9095 
-L 367.424 427.9095 
-L 367.424 423.4295 
-L 357.184 423.4295 
+     <path d="M 290.868062 401.449969 
+L 301.108062 401.449969 
+L 301.108062 396.969969 
+L 290.868062 396.969969 
 z
 " style="fill: url(#h89ee852fb4); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
     </g>
     <g id="text_60">
      <!-- Donations, as stated -->
-     <g style="fill: #2c2c2c" transform="translate(372.544 427.9095) scale(0.064 -0.064)">
+     <g style="fill: #2c2c2c" transform="translate(306.228062 401.449969) scale(0.064 -0.064)">
       <use xlink:href="#LiberationSerif-27"/>
       <use xlink:href="#LiberationSerif-52" transform="translate(72.21875 0)"/>
       <use xlink:href="#LiberationSerif-51" transform="translate(122.21875 0)"/>
@@ -3631,16 +3631,16 @@ z
      </g>
     </g>
     <g id="patch_40">
-     <path d="M 357.184 436.33075 
-L 367.424 436.33075 
-L 367.424 431.85075 
-L 357.184 431.85075 
+     <path d="M 290.868062 409.871219 
+L 301.108062 409.871219 
+L 301.108062 405.391219 
+L 290.868062 405.391219 
 z
 " style="fill: url(#h114ce4ff2e); stroke: #2c2c2c; stroke-width: 0.5; stroke-linejoin: miter"/>
     </g>
     <g id="text_61">
      <!-- Remainder, other or not split (not printed) -->
-     <g style="fill: #2c2c2c" transform="translate(372.544 436.33075) scale(0.064 -0.064)">
+     <g style="fill: #2c2c2c" transform="translate(306.228062 409.871219) scale(0.064 -0.064)">
       <use xlink:href="#LiberationSerif-35"/>
       <use xlink:href="#LiberationSerif-48" transform="translate(66.703125 0)"/>
       <use xlink:href="#LiberationSerif-50" transform="translate(111.09375 0)"/>
@@ -3688,2588 +3688,16 @@ z
     </g>
    </g>
   </g>
-  <g id="text_62">
-   <!-- Disclosed left-side party money is small outside the Greens (WA). Five of the six legal-sector charities are funded mainly by -->
-   <g style="fill: #2c2c2c" transform="translate(10.08 12.61532) scale(0.088 -0.088)">
-    <defs>
-     <path id="LiberationSerif-5b" d="M 3122 141 
-L 3122 0 
-L 1791 0 
-L 1791 141 
-L 2181 213 
-L 1503 1253 
-L 709 206 
-L 1113 141 
-L 1113 0 
-L 56 0 
-L 56 141 
-L 397 191 
-L 1363 1466 
-L 513 2719 
-L 166 2797 
-L 166 2938 
-L 1497 2938 
-L 1497 2797 
-L 1106 2713 
-L 1672 1869 
-L 2322 2719 
-L 1919 2797 
-L 1919 2938 
-L 2975 2938 
-L 2975 2797 
-L 2638 2731 
-L 1813 1663 
-L 2778 206 
-L 3122 141 
-z
-" transform="scale(0.015625)"/>
-    </defs>
-    <use xlink:href="#LiberationSerif-27"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(72.21875 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(100 0)"/>
-    <use xlink:href="#LiberationSerif-46" transform="translate(138.921875 0)"/>
-    <use xlink:href="#LiberationSerif-4f" transform="translate(183.3125 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(211.09375 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(261.09375 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(300.015625 0)"/>
-    <use xlink:href="#LiberationSerif-47" transform="translate(344.40625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(394.40625 0)"/>
-    <use xlink:href="#LiberationSerif-4f" transform="translate(419.40625 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(447.1875 0)"/>
-    <use xlink:href="#LiberationSerif-49" transform="translate(491.578125 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(524.875 0)"/>
-    <use xlink:href="#LiberationSerif-10" transform="translate(552.65625 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(585.953125 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(624.875 0)"/>
-    <use xlink:href="#LiberationSerif-47" transform="translate(652.65625 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(702.65625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(747.046875 0)"/>
-    <use xlink:href="#LiberationSerif-53" transform="translate(772.046875 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(822.046875 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(866.4375 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(899.734375 0)"/>
-    <use xlink:href="#LiberationSerif-5c" transform="translate(927.515625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(977.515625 0)"/>
-    <use xlink:href="#LiberationSerif-50" transform="translate(1002.515625 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(1080.296875 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(1130.296875 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(1180.296875 0)"/>
-    <use xlink:href="#LiberationSerif-5c" transform="translate(1224.6875 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1274.6875 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(1299.6875 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(1327.46875 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1366.390625 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(1391.390625 0)"/>
-    <use xlink:href="#LiberationSerif-50" transform="translate(1430.3125 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(1508.09375 0)"/>
-    <use xlink:href="#LiberationSerif-4f" transform="translate(1552.484375 0)"/>
-    <use xlink:href="#LiberationSerif-4f" transform="translate(1580.265625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1608.046875 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(1633.046875 0)"/>
-    <use xlink:href="#LiberationSerif-58" transform="translate(1683.046875 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(1733.046875 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(1760.828125 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(1799.75 0)"/>
-    <use xlink:href="#LiberationSerif-47" transform="translate(1827.53125 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(1877.53125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1921.921875 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(1946.921875 0)"/>
-    <use xlink:href="#LiberationSerif-4b" transform="translate(1974.703125 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(2024.703125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(2069.09375 0)"/>
-    <use xlink:href="#LiberationSerif-2a" transform="translate(2094.09375 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(2166.3125 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(2199.609375 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(2244 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(2288.390625 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(2338.390625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(2377.3125 0)"/>
-    <use xlink:href="#LiberationSerif-b" transform="translate(2402.3125 0)"/>
-    <use xlink:href="#LiberationSerif-3a" transform="translate(2435.609375 0)"/>
-    <use xlink:href="#LiberationSerif-24" transform="translate(2518.921875 0)"/>
-    <use xlink:href="#LiberationSerif-c" transform="translate(2591.140625 0)"/>
-    <use xlink:href="#LiberationSerif-11" transform="translate(2624.4375 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(2649.4375 0)"/>
-    <use xlink:href="#LiberationSerif-29" transform="translate(2674.4375 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(2730.046875 0)"/>
-    <use xlink:href="#LiberationSerif-59" transform="translate(2757.828125 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(2807.828125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(2852.21875 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(2877.21875 0)"/>
-    <use xlink:href="#LiberationSerif-49" transform="translate(2927.21875 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(2960.515625 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(2985.515625 0)"/>
-    <use xlink:href="#LiberationSerif-4b" transform="translate(3013.296875 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(3063.296875 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(3107.6875 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(3132.6875 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(3171.609375 0)"/>
-    <use xlink:href="#LiberationSerif-5b" transform="translate(3199.390625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(3249.390625 0)"/>
-    <use xlink:href="#LiberationSerif-4f" transform="translate(3274.390625 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(3302.171875 0)"/>
-    <use xlink:href="#LiberationSerif-4a" transform="translate(3346.5625 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(3396.5625 0)"/>
-    <use xlink:href="#LiberationSerif-4f" transform="translate(3440.953125 0)"/>
-    <use xlink:href="#LiberationSerif-10" transform="translate(3468.734375 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(3502.03125 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(3540.953125 0)"/>
-    <use xlink:href="#LiberationSerif-46" transform="translate(3585.34375 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(3629.734375 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(3657.515625 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(3707.515625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(3740.8125 0)"/>
-    <use xlink:href="#LiberationSerif-46" transform="translate(3765.8125 0)"/>
-    <use xlink:href="#LiberationSerif-4b" transform="translate(3810.203125 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(3860.203125 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(3904.59375 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(3937.890625 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(3965.671875 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(3993.453125 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(4021.234375 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(4065.625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(4104.546875 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(4129.546875 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(4173.9375 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(4207.234375 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(4251.625 0)"/>
-    <use xlink:href="#LiberationSerif-49" transform="translate(4276.625 0)"/>
-    <use xlink:href="#LiberationSerif-58" transform="translate(4309.921875 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(4359.921875 0)"/>
-    <use xlink:href="#LiberationSerif-47" transform="translate(4409.921875 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(4459.921875 0)"/>
-    <use xlink:href="#LiberationSerif-47" transform="translate(4504.3125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(4554.3125 0)"/>
-    <use xlink:href="#LiberationSerif-50" transform="translate(4579.3125 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(4657.09375 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(4701.484375 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(4729.265625 0)"/>
-    <use xlink:href="#LiberationSerif-4f" transform="translate(4779.265625 0)"/>
-    <use xlink:href="#LiberationSerif-5c" transform="translate(4807.046875 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(4857.046875 0)"/>
-    <use xlink:href="#LiberationSerif-45" transform="translate(4882.046875 0)"/>
-    <use xlink:href="#LiberationSerif-5c" transform="translate(4932.046875 0)"/>
-   </g>
-   <!-- government; the two climate charities mainly by donations -->
-   <g style="fill: #2c2c2c" transform="translate(10.08 21.940055) scale(0.088 -0.088)">
-    <use xlink:href="#LiberationSerif-4a"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(50 0)"/>
-    <use xlink:href="#LiberationSerif-59" transform="translate(100 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(150 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(194.390625 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(227.6875 0)"/>
-    <use xlink:href="#LiberationSerif-50" transform="translate(277.6875 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(355.46875 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(399.859375 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(449.859375 0)"/>
-    <use xlink:href="#LiberationSerif-1e" transform="translate(477.640625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(505.421875 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(530.421875 0)"/>
-    <use xlink:href="#LiberationSerif-4b" transform="translate(558.203125 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(608.203125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(652.59375 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(677.59375 0)"/>
-    <use xlink:href="#LiberationSerif-5a" transform="translate(705.375 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(777.59375 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(827.59375 0)"/>
-    <use xlink:href="#LiberationSerif-46" transform="translate(852.59375 0)"/>
-    <use xlink:href="#LiberationSerif-4f" transform="translate(896.984375 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(924.765625 0)"/>
-    <use xlink:href="#LiberationSerif-50" transform="translate(952.546875 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(1030.328125 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(1074.71875 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(1102.5 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1146.890625 0)"/>
-    <use xlink:href="#LiberationSerif-46" transform="translate(1171.890625 0)"/>
-    <use xlink:href="#LiberationSerif-4b" transform="translate(1216.28125 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(1266.28125 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(1310.671875 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(1343.96875 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(1371.75 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(1399.53125 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(1427.3125 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(1471.703125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1510.625 0)"/>
-    <use xlink:href="#LiberationSerif-50" transform="translate(1535.625 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(1613.40625 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(1657.796875 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(1685.578125 0)"/>
-    <use xlink:href="#LiberationSerif-4f" transform="translate(1735.578125 0)"/>
-    <use xlink:href="#LiberationSerif-5c" transform="translate(1763.359375 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1813.359375 0)"/>
-    <use xlink:href="#LiberationSerif-45" transform="translate(1838.359375 0)"/>
-    <use xlink:href="#LiberationSerif-5c" transform="translate(1888.359375 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1938.359375 0)"/>
-    <use xlink:href="#LiberationSerif-47" transform="translate(1963.359375 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(2013.359375 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(2063.359375 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(2113.359375 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(2157.75 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(2185.53125 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(2213.3125 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(2263.3125 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(2313.3125 0)"/>
-   </g>
-  </g>
-  <g id="text_63">
-   <!-- Figure 7.2.  Left-side funding, disclosed only, as recorded on the October extracts: (a) WAEC 2024–25 totals; (b) and (c) ACNC AIS FY24 revenue, -->
-   <g style="fill: #5a5a5a" transform="translate(10.08 494.516701) scale(0.074 -0.074)">
-    <defs>
-     <path id="LiberationSerif-Italic-29" d="M 1394 1881 
-L 1106 250 
-L 1791 166 
-L 1759 0 
-L -34 0 
-L -3 166 
-L 503 250 
-L 1156 3944 
-L 631 4025 
-L 663 4191 
-L 3963 4191 
-L 3784 3188 
-L 3578 3188 
-L 3597 3866 
-Q 3259 3909 2594 3909 
-L 1753 3909 
-L 1444 2163 
-L 2834 2163 
-L 3019 2663 
-L 3209 2663 
-L 2984 1375 
-L 2794 1375 
-L 2784 1881 
-L 1394 1881 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-4c" d="M 913 219 
-L 1403 141 
-L 1378 0 
-L 356 0 
-L 834 2719 
-L 431 2797 
-L 456 2938 
-L 1391 2938 
-L 913 219 
-z
-M 1584 3897 
-Q 1584 3759 1484 3659 
-Q 1384 3559 1244 3559 
-Q 1106 3559 1006 3659 
-Q 906 3759 906 3897 
-Q 906 4038 1006 4138 
-Q 1106 4238 1244 4238 
-Q 1384 4238 1484 4138 
-Q 1584 4038 1584 3897 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-4a" d="M 1306 325 
-Q 1481 325 1695 440 
-Q 1909 556 2113 759 
-L 2456 2691 
-Q 2381 2709 2322 2725 
-Q 2263 2741 2205 2750 
-Q 2147 2759 2081 2764 
-Q 2016 2769 1931 2769 
-Q 1619 2769 1350 2534 
-Q 1081 2300 928 1903 
-Q 775 1506 775 1059 
-Q 775 722 914 523 
-Q 1053 325 1306 325 
-z
-M 2069 500 
-Q 1844 253 1567 93 
-Q 1291 -66 1069 -66 
-Q 672 -66 444 214 
-Q 216 494 216 978 
-Q 216 1525 455 1995 
-Q 694 2466 1101 2739 
-Q 1509 3013 1988 3013 
-Q 2175 3013 2476 2977 
-Q 2778 2941 3013 2884 
-L 2488 -109 
-Q 2372 -769 2036 -1066 
-Q 1700 -1363 1044 -1363 
-Q 769 -1363 475 -1298 
-Q 181 -1234 3 -1141 
-L 59 -428 
-L 200 -428 
-L 313 -822 
-Q 566 -1069 1041 -1069 
-Q 1422 -1069 1647 -870 
-Q 1872 -672 1947 -234 
-L 2069 500 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-58" d="M 838 603 
-Q 838 463 913 375 
-Q 988 288 1150 288 
-Q 1384 288 1656 483 
-Q 1928 678 2103 963 
-L 2450 2938 
-L 2969 2938 
-L 2491 219 
-L 2859 141 
-L 2834 0 
-L 1966 0 
-L 2050 603 
-Q 1791 269 1509 97 
-Q 1228 -75 953 -75 
-Q 638 -75 478 95 
-Q 319 266 319 584 
-Q 319 631 336 751 
-Q 353 872 672 2722 
-L 325 2797 
-L 350 2938 
-L 1228 2938 
-L 909 1122 
-Q 838 728 838 603 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-55" d="M 2263 3016 
-Q 2419 3016 2509 2991 
-L 2372 2222 
-L 2238 2222 
-L 2119 2619 
-Q 1869 2619 1601 2428 
-Q 1334 2238 1113 1925 
-L 778 0 
-L 259 0 
-L 738 2719 
-L 369 2797 
-L 394 2938 
-L 1259 2938 
-L 1163 2275 
-Q 1397 2628 1686 2822 
-Q 1975 3016 2263 3016 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-48" d="M 2697 2375 
-Q 2697 1950 2172 1650 
-Q 1647 1350 763 1291 
-L 750 1063 
-Q 750 666 917 464 
-Q 1084 263 1413 263 
-Q 1694 263 1931 358 
-Q 2169 453 2375 575 
-L 2466 444 
-Q 2178 200 1858 68 
-Q 1538 -63 1250 -63 
-Q 744 -63 470 220 
-Q 197 503 197 1031 
-Q 197 1553 417 2004 
-Q 638 2456 1028 2736 
-Q 1419 3016 1847 3016 
-Q 2231 3016 2464 2839 
-Q 2697 2663 2697 2375 
-z
-M 788 1488 
-Q 1406 1534 1778 1778 
-Q 2150 2022 2150 2375 
-Q 2150 2550 2054 2662 
-Q 1959 2775 1778 2775 
-Q 1559 2775 1353 2597 
-Q 1147 2419 997 2119 
-Q 847 1819 788 1488 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-3" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-1a" d="M 856 3200 
-L 650 3200 
-L 825 4191 
-L 3419 4191 
-L 3375 3950 
-L 809 0 
-L 375 0 
-L 2866 3713 
-L 1056 3713 
-L 856 3200 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-11" d="M 1022 288 
-Q 1022 134 914 21 
-Q 806 -91 644 -91 
-Q 481 -91 373 21 
-Q 266 134 266 288 
-Q 266 447 375 556 
-Q 484 666 644 666 
-Q 803 666 912 556 
-Q 1022 447 1022 288 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-15" d="M 2566 0 
-L 3 0 
-L 84 459 
-L 747 944 
-Q 1434 1428 1800 1776 
-Q 2166 2125 2342 2508 
-Q 2519 2891 2519 3334 
-Q 2519 3669 2337 3822 
-Q 2156 3975 1806 3975 
-Q 1634 3975 1445 3926 
-Q 1256 3878 1128 3809 
-L 928 3297 
-L 722 3297 
-L 863 4103 
-Q 1459 4238 1853 4238 
-Q 2434 4238 2746 4000 
-Q 3059 3763 3059 3334 
-Q 3059 2925 2865 2547 
-Q 2672 2169 2276 1808 
-Q 1881 1447 1181 956 
-L 519 481 
-L 2650 481 
-L 2566 0 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-2f" d="M 1109 269 
-L 1778 269 
-Q 2372 269 2706 331 
-L 3053 1203 
-L 3256 1203 
-L 2988 0 
-L -75 0 
-L -44 166 
-L 503 250 
-L 1156 3944 
-L 631 4025 
-L 663 4191 
-L 2450 4191 
-L 2419 4025 
-L 1759 3944 
-L 1109 269 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-49" d="M 591 -1363 
-L 72 -1363 
-L 775 2675 
-L 269 2675 
-L 294 2828 
-L 825 2950 
-L 863 3156 
-Q 988 3853 1283 4179 
-Q 1578 4506 2081 4506 
-Q 2322 4506 2516 4447 
-L 2406 3834 
-L 2253 3834 
-L 2194 4191 
-Q 2103 4256 1931 4256 
-Q 1741 4256 1631 4092 
-Q 1522 3928 1428 3425 
-L 1338 2938 
-L 1991 2938 
-L 1947 2675 
-L 1294 2675 
-L 591 -1363 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-57" d="M 825 544 
-Q 825 403 895 333 
-Q 966 263 1075 263 
-Q 1303 263 1550 356 
-L 1616 209 
-Q 1231 -63 838 -63 
-Q 591 -63 448 87 
-Q 306 238 306 506 
-Q 306 597 323 720 
-Q 341 844 666 2675 
-L 281 2675 
-L 306 2816 
-L 722 2938 
-L 1150 3603 
-L 1350 3603 
-L 1234 2938 
-L 1906 2938 
-L 1856 2675 
-L 1184 2675 
-L 881 959 
-Q 825 672 825 544 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-10" d="M 238 1269 
-L 238 1747 
-L 1900 1747 
-L 1900 1269 
-L 238 1269 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-56" d="M 2163 863 
-Q 2163 391 1863 164 
-Q 1563 -63 953 -63 
-Q 522 -63 78 131 
-L 206 838 
-L 347 838 
-L 400 409 
-Q 481 322 629 253 
-Q 778 184 966 184 
-Q 1650 184 1650 744 
-Q 1650 928 1504 1072 
-Q 1359 1216 1031 1375 
-Q 716 1528 562 1714 
-Q 409 1900 409 2150 
-Q 409 2563 687 2789 
-Q 966 3016 1459 3016 
-Q 1813 3016 2297 2906 
-L 2181 2253 
-L 2034 2253 
-L 1991 2591 
-Q 1794 2766 1472 2766 
-Q 1216 2766 1062 2648 
-Q 909 2531 909 2284 
-Q 909 2116 1040 1987 
-Q 1172 1859 1538 1672 
-Q 1863 1503 2013 1309 
-Q 2163 1116 2163 863 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-47" d="M 2447 2941 
-Q 2459 3091 2659 4225 
-L 2178 4300 
-L 2203 4441 
-L 3216 4441 
-L 2466 219 
-L 2819 141 
-L 2794 0 
-L 1903 0 
-L 1994 488 
-Q 1466 -66 1028 -66 
-Q 644 -66 419 223 
-Q 194 513 194 991 
-Q 194 1525 423 1995 
-Q 653 2466 1053 2739 
-Q 1453 3013 1931 3013 
-Q 2225 3013 2447 2941 
-z
-M 2375 2616 
-Q 2266 2688 2150 2728 
-Q 2034 2769 1869 2769 
-Q 1575 2769 1319 2537 
-Q 1063 2306 906 1900 
-Q 750 1494 750 1059 
-Q 750 725 887 525 
-Q 1025 325 1259 325 
-Q 1434 325 1639 439 
-Q 1844 553 2034 759 
-L 2375 2616 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-51" d="M 2359 2338 
-Q 2359 2478 2284 2565 
-Q 2209 2653 2047 2653 
-Q 1816 2653 1542 2456 
-Q 1269 2259 1091 1969 
-L 747 0 
-L 228 0 
-L 706 2722 
-L 338 2800 
-L 363 2941 
-L 1231 2941 
-L 1147 2341 
-Q 1409 2678 1690 2847 
-Q 1972 3016 2244 3016 
-Q 2559 3016 2718 2845 
-Q 2878 2675 2878 2356 
-Q 2878 2313 2865 2222 
-Q 2853 2131 2525 216 
-L 2934 141 
-L 2909 0 
-L 1969 0 
-L 2288 1819 
-Q 2359 2216 2359 2338 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-f" d="M 1197 131 
-Q 1197 -278 937 -564 
-Q 678 -850 213 -984 
-L 213 -744 
-Q 794 -559 794 -219 
-Q 794 -131 733 -87 
-Q 672 -44 598 1 
-Q 525 47 464 114 
-Q 403 181 403 313 
-Q 403 481 509 570 
-Q 616 659 781 659 
-Q 972 659 1084 518 
-Q 1197 378 1197 131 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-46" d="M 2419 444 
-Q 2166 209 1850 73 
-Q 1534 -63 1250 -63 
-Q 747 -63 472 228 
-Q 197 519 197 1031 
-Q 197 1575 415 2023 
-Q 634 2472 1039 2744 
-Q 1444 3016 1888 3016 
-Q 2109 3016 2359 2969 
-Q 2609 2922 2772 2853 
-L 2631 2034 
-L 2459 2034 
-L 2409 2578 
-Q 2213 2775 1884 2775 
-Q 1584 2775 1323 2553 
-Q 1063 2331 906 1934 
-Q 750 1538 750 1063 
-Q 750 263 1394 263 
-Q 1841 263 2325 575 
-L 2419 444 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-4f" d="M 897 219 
-L 1388 141 
-L 1363 0 
-L 341 0 
-L 1081 4225 
-L 678 4300 
-L 703 4441 
-L 1638 4441 
-L 897 219 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-52" d="M 741 1063 
-Q 741 641 905 417 
-Q 1069 194 1363 194 
-Q 1647 194 1905 422 
-Q 2163 650 2313 1045 
-Q 2463 1441 2463 1894 
-Q 2463 2325 2298 2548 
-Q 2134 2772 1828 2772 
-Q 1544 2772 1289 2544 
-Q 1034 2316 887 1920 
-Q 741 1525 741 1063 
-z
-M 1334 -63 
-Q 816 -63 503 270 
-Q 191 603 191 1169 
-Q 191 1672 406 2100 
-Q 622 2528 1005 2772 
-Q 1388 3016 1866 3016 
-Q 2384 3016 2696 2683 
-Q 3009 2350 3009 1784 
-Q 3009 1281 2793 853 
-Q 2578 425 2195 181 
-Q 1813 -63 1334 -63 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-5c" d="M 163 2938 
-L 963 2938 
-L 1416 650 
-L 2150 1919 
-Q 2350 2269 2350 2522 
-Q 2350 2638 2284 2706 
-Q 2219 2775 2144 2797 
-L 2169 2938 
-L 2763 2938 
-Q 2844 2866 2844 2741 
-Q 2844 2494 2584 2053 
-L 1347 -31 
-Q 991 -638 783 -891 
-Q 575 -1144 372 -1262 
-Q 169 -1381 -69 -1381 
-Q -322 -1381 -534 -1325 
-L -419 -691 
-L -278 -691 
-L -228 -991 
-Q -150 -1063 28 -1063 
-Q 450 -1063 919 -219 
-L 1059 38 
-L 488 2719 
-L 138 2797 
-L 163 2938 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-44" d="M 2466 219 
-L 2819 141 
-L 2794 0 
-L 1903 0 
-L 1994 488 
-Q 1466 -66 1028 -66 
-Q 650 -66 420 212 
-Q 191 491 191 978 
-Q 191 1525 430 2001 
-Q 669 2478 1069 2745 
-Q 1469 3013 1938 3013 
-Q 2316 3013 2650 2881 
-L 2791 2988 
-L 2959 2988 
-L 2466 219 
-z
-M 2375 2616 
-Q 2253 2700 2147 2733 
-Q 2041 2766 1884 2766 
-Q 1572 2766 1311 2530 
-Q 1050 2294 900 1894 
-Q 750 1494 750 1059 
-Q 750 725 887 525 
-Q 1025 325 1263 325 
-Q 1616 325 2034 759 
-L 2375 2616 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-4b" d="M 972 4225 
-L 603 4300 
-L 628 4441 
-L 1528 4441 
-L 1197 2578 
-L 1147 2341 
-Q 1397 2669 1683 2842 
-Q 1969 3016 2244 3016 
-Q 2559 3016 2718 2845 
-Q 2878 2675 2878 2356 
-Q 2878 2313 2865 2222 
-Q 2853 2131 2525 216 
-L 2934 141 
-L 2909 0 
-L 1969 0 
-L 2288 1819 
-Q 2359 2216 2359 2338 
-Q 2359 2478 2284 2565 
-Q 2209 2653 2047 2653 
-Q 1813 2653 1541 2458 
-Q 1269 2263 1094 1978 
-L 747 0 
-L 231 0 
-L 972 4225 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-32" d="M 3847 2600 
-Q 3847 3225 3526 3606 
-Q 3206 3988 2681 3988 
-Q 2216 3988 1827 3670 
-Q 1438 3353 1192 2762 
-Q 947 2172 947 1572 
-Q 947 953 1261 578 
-Q 1575 203 2094 203 
-Q 2559 203 2954 517 
-Q 3350 831 3598 1422 
-Q 3847 2013 3847 2600 
-z
-M 2072 -63 
-Q 1569 -63 1167 148 
-Q 766 359 544 743 
-Q 322 1128 322 1606 
-Q 322 2359 634 2970 
-Q 947 3581 1487 3909 
-Q 2028 4238 2722 4238 
-Q 3225 4238 3626 4027 
-Q 4028 3816 4250 3433 
-Q 4472 3050 4472 2569 
-Q 4472 1828 4158 1206 
-Q 3844 584 3305 260 
-Q 2766 -63 2072 -63 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-45" d="M 953 4225 
-L 538 4300 
-L 563 4441 
-L 1500 4441 
-L 1269 3063 
-Q 1216 2706 1147 2459 
-Q 1397 2716 1661 2866 
-Q 1925 3016 2147 3016 
-Q 2538 3016 2772 2736 
-Q 3006 2456 3006 1972 
-Q 3006 1434 2773 957 
-Q 2541 481 2131 209 
-Q 1722 -63 1238 -63 
-Q 963 -63 698 7 
-Q 434 78 238 200 
-L 953 4225 
-z
-M 775 334 
-Q 956 184 1278 184 
-Q 1597 184 1867 420 
-Q 2138 656 2292 1054 
-Q 2447 1453 2447 1891 
-Q 2447 2241 2301 2433 
-Q 2156 2625 1913 2625 
-Q 1728 2625 1514 2503 
-Q 1300 2381 1106 2191 
-L 775 334 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-5b" d="M 444 263 
-Q 444 175 575 141 
-L 550 0 
-L -28 0 
-Q -78 41 -78 134 
-Q -78 222 20 350 
-Q 119 478 350 691 
-L 1203 1484 
-L 666 2719 
-L 331 2797 
-L 356 2938 
-L 1131 2938 
-L 1584 1819 
-L 1972 2188 
-Q 2172 2378 2253 2487 
-Q 2334 2597 2334 2675 
-Q 2334 2706 2306 2729 
-Q 2278 2753 2150 2797 
-L 2175 2938 
-L 2728 2938 
-Q 2794 2888 2794 2803 
-Q 2794 2619 2363 2209 
-L 1694 1581 
-L 2294 206 
-L 2656 141 
-L 2631 0 
-L 1831 0 
-L 1309 1250 
-L 775 738 
-Q 603 572 523 464 
-Q 444 356 444 263 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-1d" d="M 1184 288 
-Q 1184 134 1076 21 
-Q 969 -91 806 -91 
-Q 644 -91 536 21 
-Q 428 134 428 288 
-Q 428 447 537 556 
-Q 647 666 806 666 
-Q 966 666 1075 556 
-Q 1184 447 1184 288 
-z
-M 1625 2622 
-Q 1625 2469 1517 2356 
-Q 1409 2244 1247 2244 
-Q 1084 2244 976 2356 
-Q 869 2469 869 2622 
-Q 869 2781 978 2890 
-Q 1088 3000 1247 3000 
-Q 1406 3000 1515 2890 
-Q 1625 2781 1625 2622 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-b" d="M 784 409 
-Q 784 -650 1484 -1100 
-L 1438 -1363 
-Q 791 -984 508 -503 
-Q 225 -22 225 666 
-Q 225 1216 367 1852 
-Q 509 2488 767 2956 
-Q 1025 3425 1422 3776 
-Q 1819 4128 2459 4441 
-L 2413 4178 
-Q 1997 3959 1715 3626 
-Q 1434 3294 1250 2847 
-Q 1066 2400 925 1631 
-Q 784 863 784 409 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-c" d="M -303 -1363 
-L -256 -1100 
-Q 153 -884 429 -556 
-Q 706 -228 887 200 
-Q 1069 628 1219 1393 
-Q 1369 2159 1369 2669 
-Q 1369 3213 1195 3583 
-Q 1022 3953 669 4178 
-L 716 4441 
-Q 1378 4047 1656 3572 
-Q 1934 3097 1934 2413 
-Q 1934 1891 1792 1250 
-Q 1650 609 1390 132 
-Q 1131 -344 731 -698 
-Q 331 -1053 -303 -1363 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-3a" d="M 3547 -97 
-L 3350 -97 
-L 2894 2709 
-L 1588 -97 
-L 1384 -97 
-L 775 3944 
-L 422 4025 
-L 450 4191 
-L 1909 4191 
-L 1881 4025 
-L 1378 3944 
-L 1816 1019 
-L 3147 3897 
-L 3291 3897 
-L 3763 1013 
-L 5072 3944 
-L 4556 4025 
-L 4584 4191 
-L 5816 4191 
-L 5788 4025 
-L 5409 3944 
-L 3547 -97 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-24" d="M 825 166 
-L 794 0 
-L -350 0 
-L -319 166 
-L 31 250 
-L 2163 4225 
-L 2759 4225 
-L 3541 250 
-L 3931 166 
-L 3897 0 
-L 2413 0 
-L 2447 166 
-L 2894 250 
-L 2694 1459 
-L 1044 1459 
-L 403 250 
-L 825 166 
-z
-M 2259 3775 
-L 1184 1741 
-L 2644 1741 
-L 2259 3775 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-28" d="M 1156 3944 
-L 631 4025 
-L 663 4191 
-L 3806 4191 
-L 3628 3188 
-L 3422 3188 
-L 3441 3866 
-Q 3100 3909 2438 3909 
-L 1753 3909 
-L 1463 2272 
-L 2594 2272 
-L 2781 2772 
-L 2981 2772 
-L 2753 1484 
-L 2553 1484 
-L 2547 1991 
-L 1416 1991 
-L 1113 281 
-L 1938 281 
-Q 2738 281 3003 331 
-L 3319 1106 
-L 3525 1106 
-L 3269 0 
-L -75 0 
-L -44 166 
-L 503 250 
-L 1156 3944 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-26" d="M 2184 -59 
-Q 1325 -59 840 391 
-Q 356 841 356 1634 
-Q 356 2409 679 3003 
-Q 1003 3597 1598 3917 
-Q 2194 4238 2959 4238 
-Q 3619 4238 4328 4078 
-L 4188 3163 
-L 3984 3163 
-L 3984 3706 
-Q 3791 3841 3516 3914 
-Q 3241 3988 2941 3988 
-Q 2375 3988 1926 3686 
-Q 1478 3384 1229 2831 
-Q 981 2278 981 1572 
-Q 981 900 1307 548 
-Q 1634 197 2238 197 
-Q 2594 197 2934 303 
-Q 3275 409 3488 575 
-L 3713 1203 
-L 3916 1203 
-L 3725 219 
-Q 3366 88 2952 14 
-Q 2538 -59 2184 -59 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-13" d="M 1309 -63 
-Q 247 -63 247 1247 
-Q 247 1981 472 2742 
-Q 697 3503 1089 3879 
-Q 1481 4256 2038 4256 
-Q 3119 4256 3119 2972 
-Q 3119 2263 2892 1480 
-Q 2666 697 2273 317 
-Q 1881 -63 1309 -63 
-z
-M 2572 3100 
-Q 2572 4006 1981 4006 
-Q 1713 4006 1513 3825 
-Q 1313 3644 1166 3280 
-Q 1019 2916 898 2284 
-Q 778 1653 778 1078 
-Q 778 638 926 411 
-Q 1075 184 1347 184 
-Q 1719 184 1969 525 
-Q 2219 866 2395 1673 
-Q 2572 2481 2572 3100 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-17" d="M 2356 963 
-L 2184 0 
-L 1678 0 
-L 1850 963 
-L 16 963 
-L 78 1338 
-L 2425 4213 
-L 2925 4213 
-L 2425 1369 
-L 3056 1369 
-L 2988 963 
-L 2356 963 
-z
-M 2350 3688 
-L 466 1369 
-L 1919 1369 
-L 2216 3059 
-L 2350 3688 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-7df" d="M 3244 1650 
-L 3244 1331 
-L -44 1331 
-L -44 1650 
-L 3244 1650 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-18" d="M 1531 2450 
-Q 2172 2450 2501 2183 
-Q 2831 1916 2831 1419 
-Q 2831 706 2389 321 
-Q 1947 -63 1113 -63 
-Q 572 -63 100 72 
-L 219 953 
-L 425 953 
-L 463 366 
-Q 575 294 775 245 
-Q 975 197 1156 197 
-Q 1703 197 1981 487 
-Q 2259 778 2259 1391 
-Q 2259 2188 1447 2188 
-Q 1109 2188 819 2113 
-L 519 2113 
-L 884 4191 
-L 3009 4191 
-L 2925 3713 
-L 1081 3713 
-L 847 2375 
-Q 1203 2450 1531 2450 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-1e" d="M 1706 2622 
-Q 1706 2469 1598 2356 
-Q 1491 2244 1328 2244 
-Q 1166 2244 1058 2356 
-Q 950 2469 950 2622 
-Q 950 2781 1059 2890 
-Q 1169 3000 1328 3000 
-Q 1488 3000 1597 2890 
-Q 1706 2781 1706 2622 
-z
-M 1281 131 
-Q 1281 -278 1022 -564 
-Q 763 -850 297 -984 
-L 297 -744 
-Q 878 -559 878 -219 
-Q 878 -131 817 -87 
-Q 756 -44 682 1 
-Q 609 47 548 114 
-Q 488 181 488 313 
-Q 488 481 594 570 
-Q 700 659 866 659 
-Q 1056 659 1168 518 
-Q 1281 378 1281 131 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-31" d="M 3656 3944 
-L 3106 4025 
-L 3138 4191 
-L 4566 4191 
-L 4534 4025 
-L 3984 3944 
-L 3288 0 
-L 2984 0 
-L 1481 3769 
-L 859 250 
-L 1409 166 
-L 1378 0 
-L -47 0 
-L -16 166 
-L 531 250 
-L 1184 3944 
-L 659 4025 
-L 691 4191 
-L 1903 4191 
-L 3150 1050 
-L 3656 3944 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-2c" d="M 1153 250 
-L 1672 166 
-L 1647 0 
-L -25 0 
-L 0 166 
-L 550 250 
-L 1197 3944 
-L 678 4025 
-L 703 4191 
-L 2381 4191 
-L 2356 4025 
-L 1800 3944 
-L 1153 250 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-36" d="M 238 1159 
-L 441 1159 
-L 444 563 
-Q 547 406 795 298 
-Q 1044 191 1322 191 
-Q 1834 191 2111 433 
-Q 2388 675 2388 1109 
-Q 2388 1278 2313 1403 
-Q 2238 1528 2113 1628 
-Q 1988 1728 1830 1812 
-Q 1672 1897 1506 1983 
-Q 1341 2069 1183 2167 
-Q 1025 2266 900 2395 
-Q 775 2525 700 2694 
-Q 625 2863 625 3091 
-Q 625 3647 1003 3942 
-Q 1381 4238 2084 4238 
-Q 2622 4238 3097 4119 
-L 2944 3247 
-L 2741 3247 
-L 2725 3781 
-Q 2625 3863 2447 3919 
-Q 2269 3975 2038 3975 
-Q 1622 3975 1397 3772 
-Q 1172 3569 1172 3203 
-Q 1172 3006 1312 2843 
-Q 1453 2681 1731 2541 
-Q 2156 2319 2343 2203 
-Q 2531 2088 2657 1956 
-Q 2784 1825 2861 1656 
-Q 2938 1488 2938 1269 
-Q 2938 625 2517 281 
-Q 2097 -63 1303 -63 
-Q 909 -63 595 17 
-Q 281 97 75 228 
-L 238 1159 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-3c" d="M 1903 250 
-L 2556 166 
-L 2525 0 
-L 591 0 
-L 622 166 
-L 1300 250 
-L 1544 1631 
-L 825 3944 
-L 366 4025 
-L 397 4191 
-L 2106 4191 
-L 2075 4025 
-L 1469 3944 
-L 2056 1984 
-L 3284 3944 
-L 2734 4025 
-L 2766 4191 
-L 4128 4191 
-L 4097 4025 
-L 3625 3944 
-L 2150 1650 
-L 1903 250 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-59" d="M 2347 2522 
-Q 2347 2638 2281 2706 
-Q 2216 2775 2141 2797 
-L 2166 2938 
-L 2759 2938 
-Q 2841 2866 2841 2741 
-Q 2841 2466 2581 2053 
-L 1259 -63 
-L 1031 -63 
-L 441 2719 
-L 88 2797 
-L 116 2938 
-L 916 2938 
-L 1369 650 
-L 2147 1919 
-Q 2347 2244 2347 2522 
-z
-" transform="scale(0.015625)"/>
-    </defs>
-    <use xlink:href="#LiberationSerif-Italic-29"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(61.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4a" transform="translate(88.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(138.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(188.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(224.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(268.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-1a" transform="translate(293.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(343.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-15" transform="translate(368.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(418.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(443.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(468.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-2f" transform="translate(493.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(549.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-49" transform="translate(593.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(621.25 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-10" transform="translate(649.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(682.328125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(721.25 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(749.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(799.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(843.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-49" transform="translate(868.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(896.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(946.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(996.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(1046.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(1073.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4a" transform="translate(1123.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-f" transform="translate(1173.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1198.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(1223.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(1273.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(1301.765625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(1340.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(1385.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(1412.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(1462.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1501.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(1546.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1596.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(1621.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(1671.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(1721.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5c" transform="translate(1748.953125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-f" transform="translate(1787.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1812.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(1837.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(1887.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1926.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(1951.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1986.96875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(2031.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(2075.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(2125.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(2160.96875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2210.96875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(2255.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2305.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(2330.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(2380.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2430.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(2455.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(2483.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2533.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2577.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-32" transform="translate(2602.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(2674.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(2719.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(2746.921875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-45" transform="translate(2796.921875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2846.921875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(2891.3125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2930.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2955.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5b" transform="translate(2999.625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(3044.015625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(3071.796875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(3110.71875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(3160.71875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(3205.109375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3232.890625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-1d" transform="translate(3271.8125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3305.109375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-b" transform="translate(3330.109375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(3363.40625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-c" transform="translate(3413.40625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3446.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3a" transform="translate(3471.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-24" transform="translate(3548.015625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-28" transform="translate(3609.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-26" transform="translate(3670.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3736.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-15" transform="translate(3761.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-13" transform="translate(3811.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-15" transform="translate(3861.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-17" transform="translate(3911.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-7df" transform="translate(3961.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-15" transform="translate(4011.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-18" transform="translate(4061.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4111.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(4136.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(4164.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(4214.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(4242.4375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(4292.4375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(4320.21875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-1e" transform="translate(4359.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4392.4375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-b" transform="translate(4417.4375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-45" transform="translate(4450.734375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-c" transform="translate(4500.734375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4534.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(4559.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(4609.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(4659.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4709.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-b" transform="translate(4734.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(4767.328125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-c" transform="translate(4811.71875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4845.015625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-24" transform="translate(4868.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-26" transform="translate(4929.28125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-31" transform="translate(4995.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-26" transform="translate(5062.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5129.390625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-24" transform="translate(5152.578125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-2c" transform="translate(5213.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-36" transform="translate(5246.953125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5296.953125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-29" transform="translate(5321.953125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3c" transform="translate(5383.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-15" transform="translate(5438.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-17" transform="translate(5488.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5538.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(5563.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(5598.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-59" transform="translate(5643.25 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(5687.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(5732.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(5782.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(5832.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-f" transform="translate(5876.421875 0)"/>
-   </g>
-   <!-- grouped by the Section 7.11 categories. Each panel has its own scale. Panel (a) uses WAEC state disclosure returns and Figure 6.3 uses AEC annual -->
-   <g style="fill: #5a5a5a" transform="translate(10.08 502.361135) scale(0.074 -0.074)">
-    <defs>
-     <path id="LiberationSerif-Italic-53" d="M 728 6 
-L 694 -275 
-L 544 -1141 
-L 1044 -1216 
-L 1019 -1363 
-L -375 -1363 
-L -350 -1216 
-L 28 -1141 
-L 713 2719 
-L 391 2797 
-L 416 2938 
-L 1244 2938 
-L 1184 2463 
-Q 1731 3016 2169 3016 
-Q 2547 3016 2776 2737 
-Q 3006 2459 3006 1972 
-Q 3006 1422 2772 948 
-Q 2538 475 2134 206 
-Q 1731 -63 1259 -63 
-Q 1116 -63 961 -42 
-Q 806 -22 728 6 
-z
-M 803 334 
-Q 997 184 1328 184 
-Q 1638 184 1889 412 
-Q 2141 641 2294 1052 
-Q 2447 1463 2447 1891 
-Q 2447 2238 2308 2431 
-Q 2169 2625 1934 2625 
-Q 1769 2625 1544 2503 
-Q 1319 2381 1144 2191 
-L 803 334 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-14" d="M 1669 250 
-L 2513 166 
-L 2481 0 
-L 228 0 
-L 259 166 
-L 1131 250 
-L 1734 3669 
-L 834 3366 
-L 866 3531 
-L 2209 4225 
-L 2372 4225 
-L 1669 250 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-5a" d="M 2813 -63 
-L 2606 -63 
-L 2219 1872 
-L 1225 -63 
-L 1006 -63 
-L 472 2719 
-L 153 2797 
-L 178 2938 
-L 944 2938 
-L 1353 728 
-L 2319 2606 
-L 2553 2606 
-L 2934 716 
-L 3550 1931 
-Q 3728 2288 3728 2522 
-Q 3728 2638 3662 2706 
-Q 3597 2775 3522 2797 
-L 3547 2938 
-L 4141 2938 
-Q 4222 2866 4222 2741 
-Q 4222 2528 3963 2053 
-L 2813 -63 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-33" d="M 1913 1925 
-Q 3125 1925 3125 3041 
-Q 3125 3488 2898 3698 
-Q 2672 3909 2216 3909 
-L 1753 3909 
-L 1403 1925 
-L 1913 1925 
-z
-M 1353 1644 
-L 1106 250 
-L 1791 166 
-L 1759 0 
-L -34 0 
-L -3 166 
-L 503 250 
-L 1156 3944 
-L 631 4025 
-L 663 4191 
-L 2341 4191 
-Q 3016 4191 3381 3911 
-Q 3747 3631 3747 3081 
-Q 3747 2381 3289 2012 
-Q 2831 1644 1981 1644 
-L 1353 1644 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-19" d="M 1491 -63 
-Q 909 -63 584 321 
-Q 259 706 259 1394 
-Q 259 2172 514 2826 
-Q 769 3481 1233 3859 
-Q 1697 4238 2259 4238 
-Q 2688 4238 3169 4072 
-L 3041 3350 
-L 2834 3350 
-L 2800 3788 
-Q 2522 3975 2238 3975 
-Q 1750 3975 1395 3506 
-Q 1041 3038 891 2206 
-Q 1128 2347 1395 2428 
-Q 1663 2509 1888 2509 
-Q 2397 2509 2680 2256 
-Q 2963 2003 2963 1559 
-Q 2963 1084 2788 717 
-Q 2613 350 2278 143 
-Q 1944 -63 1491 -63 
-z
-M 813 1284 
-Q 813 759 988 471 
-Q 1163 184 1497 184 
-Q 1919 184 2150 543 
-Q 2381 903 2381 1528 
-Q 2381 1869 2229 2039 
-Q 2078 2209 1756 2209 
-Q 1397 2209 863 2016 
-Q 813 1659 813 1284 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-16" d="M 1116 -63 
-Q 838 -63 528 -9 
-Q 219 44 -9 128 
-L 106 1009 
-L 313 1009 
-L 350 422 
-Q 453 344 687 270 
-Q 922 197 1116 197 
-Q 1694 197 1966 439 
-Q 2238 681 2238 1216 
-Q 2238 1972 1397 2034 
-L 1038 2059 
-L 1081 2316 
-L 1534 2344 
-Q 1975 2372 2186 2601 
-Q 2397 2831 2397 3284 
-Q 2397 3628 2234 3801 
-Q 2072 3975 1725 3975 
-Q 1556 3975 1373 3928 
-Q 1191 3881 1053 3809 
-L 853 3297 
-L 647 3297 
-L 788 4103 
-Q 1106 4188 1303 4213 
-Q 1500 4238 1747 4238 
-Q 2325 4238 2651 3998 
-Q 2978 3759 2978 3328 
-Q 2978 2863 2704 2569 
-Q 2431 2275 1859 2194 
-Q 2309 2128 2556 1887 
-Q 2803 1647 2803 1275 
-Q 2803 656 2343 296 
-Q 1884 -63 1116 -63 
-z
-" transform="scale(0.015625)"/>
-    </defs>
-    <use xlink:href="#LiberationSerif-Italic-4a"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(50 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(85.21875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(135.21875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-53" transform="translate(185.21875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(235.21875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(279.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(329.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-45" transform="translate(354.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5c" transform="translate(404.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(449 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(474 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(501.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(551.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(596.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-36" transform="translate(621.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(671.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(715.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(759.953125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(787.734375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(815.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(865.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(915.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-1a" transform="translate(940.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(990.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-14" transform="translate(1015.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-14" transform="translate(1058.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1108.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(1133.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(1177.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(1227.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1255.265625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4a" transform="translate(1299.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(1349.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(1399.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(1438.578125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1466.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(1510.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(1549.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1574.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-28" transform="translate(1599.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(1660.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(1710.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(1755.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1805.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-53" transform="translate(1830.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(1880.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(1930.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1980.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(2024.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2052.3125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(2077.3125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(2127.3125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(2177.3125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2216.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(2241.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(2269.015625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(2296.796875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2335.71875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(2360.71875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5a" transform="translate(2410.71875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(2477.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2527.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(2552.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(2591.34375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(2635.734375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(2685.734375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2713.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(2757.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2782.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-33" transform="translate(2807.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(2868.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(2918.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2968.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(3013.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3041.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-b" transform="translate(3066.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(3099.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-c" transform="translate(3149.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3182.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(3207.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3257.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(3296.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3341.0625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3379.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3a" transform="translate(3404.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-24" transform="translate(3481.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-28" transform="translate(3542.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-26" transform="translate(3603.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3670.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3695.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(3734.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(3761.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(3811.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(3839.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3884.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(3909.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(3959.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3986.8125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(4025.734375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(4070.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(4097.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(4147.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(4186.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(4236.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(4272.046875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4316.4375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(4341.4375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(4376.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(4421.046875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(4448.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(4498.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(4537.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(4587.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4626.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(4651.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(4701.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(4751.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4801.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-29" transform="translate(4826.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(4887.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4a" transform="translate(4915.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(4965.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(5015.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(5050.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5095.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-19" transform="translate(5120.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(5170.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-16" transform="translate(5195.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5245.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(5270.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(5320.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(5359.0625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(5403.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5442.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-24" transform="translate(5465.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-28" transform="translate(5526.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-26" transform="translate(5587.71875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5654.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(5679.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(5729.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(5779.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(5829.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(5879.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(5929.421875 0)"/>
-   </g>
-   <!-- returns: different disclosure schemes with different thresholds and categories, so the two figures are not directly comparable. National totals (e.g. -->
-   <g style="fill: #5a5a5a" transform="translate(10.08 510.277545) scale(0.074 -0.074)">
-    <defs>
-     <path id="LiberationSerif-Italic-50" d="M 2728 2331 
-Q 2941 2634 3209 2825 
-Q 3478 3016 3725 3016 
-Q 3988 3016 4139 2848 
-Q 4291 2681 4291 2366 
-Q 4291 2297 4277 2186 
-Q 4263 2075 3944 219 
-L 4353 141 
-L 4325 0 
-L 3384 0 
-L 3706 1819 
-Q 3778 2197 3778 2338 
-Q 3778 2478 3712 2564 
-Q 3647 2650 3506 2650 
-Q 3369 2650 3178 2519 
-Q 2988 2388 2833 2183 
-Q 2678 1978 2647 1800 
-L 2338 0 
-L 1819 0 
-L 2138 1819 
-Q 2216 2228 2216 2338 
-Q 2216 2478 2147 2564 
-Q 2078 2650 1931 2650 
-Q 1794 2650 1594 2511 
-Q 1394 2372 1241 2173 
-Q 1088 1975 1059 1800 
-L 750 0 
-L 231 0 
-L 709 2719 
-L 341 2797 
-L 366 2938 
-L 1234 2938 
-L 1147 2331 
-Q 1366 2641 1637 2828 
-Q 1909 3016 2150 3016 
-Q 2425 3016 2576 2842 
-Q 2728 2669 2728 2331 
-z
-" transform="scale(0.015625)"/>
-    </defs>
-    <use xlink:href="#LiberationSerif-Italic-55"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(35.21875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(79.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(107.390625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(157.390625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(196.3125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(246.3125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-1d" transform="translate(285.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(318.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(343.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(393.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-49" transform="translate(421.3125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-49" transform="translate(449.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(476.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(521.265625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(556.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(600.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(650.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(678.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(703.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(753.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(781.4375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(820.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(864.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(892.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(942.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(981.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(1031.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1066.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1111.0625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(1136.0625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(1174.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(1219.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1269.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-50" transform="translate(1313.765625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1385.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(1430.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1469.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5a" transform="translate(1494.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(1561 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(1588.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(1616.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1666.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(1691.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(1741.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-49" transform="translate(1769.34375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-49" transform="translate(1797.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1824.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(1869.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1904.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(1948.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(1998.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2026.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(2051.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(2079.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(2129.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2164.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(2209.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(2248 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(2298 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(2348 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(2375.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(2425.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2464.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(2489.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(2539.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(2589.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2639.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(2664.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(2709.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(2759.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2786.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4a" transform="translate(2831.265625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(2881.265625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(2931.265625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(2970.1875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2997.96875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3042.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-f" transform="translate(3081.28125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3106.28125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3131.28125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(3170.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3220.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(3245.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(3272.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(3322.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3367.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(3392.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5a" transform="translate(3420.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(3486.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3536.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-49" transform="translate(3561.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(3589.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4a" transform="translate(3617.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(3667.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(3717.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(3752.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3797.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3835.953125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(3860.953125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(3910.953125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(3946.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3990.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(4015.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(4065.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(4115.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4143.34375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(4168.34375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(4218.34375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(4246.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(4281.34375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(4325.734375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(4370.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(4397.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5c" transform="translate(4425.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4470.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(4495.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(4539.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-50" transform="translate(4589.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-53" transform="translate(4661.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(4711.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(4761.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(4800.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-45" transform="translate(4850.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(4900.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(4928.390625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(4972.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4997.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-31" transform="translate(5022.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(5089.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(5139.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(5167.265625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(5195.046875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(5245.046875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(5295.046875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(5345.046875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5372.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(5397.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(5425.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(5475.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(5503.390625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(5553.390625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(5581.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5620.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-b" transform="translate(5645.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(5678.390625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(5722.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4a" transform="translate(5747.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(5797.78125 0)"/>
-   </g>
-   <!-- EDO, HRLC, CFMEU) are not WA figures and are omitted. Street-level coalitions, socialist groups (other than the two parties), the Boorloo Activist -->
-   <g style="fill: #5a5a5a" transform="translate(10.08 518.193955) scale(0.074 -0.074)">
-    <defs>
-     <path id="LiberationSerif-Italic-27" d="M 3869 2453 
-Q 3869 3909 2259 3909 
-L 1753 3909 
-L 1116 294 
-Q 1616 269 1941 269 
-Q 2859 269 3364 836 
-Q 3869 1403 3869 2453 
-z
-M 2450 4191 
-Q 3459 4191 3992 3748 
-Q 4525 3306 4525 2475 
-Q 4525 1728 4211 1159 
-Q 3897 591 3315 289 
-Q 2734 -13 1966 -13 
-L 463 0 
-L -72 0 
-L -44 166 
-L 506 250 
-L 1156 3944 
-L 634 4025 
-L 663 4191 
-L 2450 4191 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-2b" d="M -69 0 
-L -44 166 
-L 506 250 
-L 1153 3944 
-L 634 4025 
-L 659 4191 
-L 2338 4191 
-L 2313 4025 
-L 1753 3944 
-L 1466 2297 
-L 3438 2297 
-L 3725 3944 
-L 3206 4025 
-L 3231 4191 
-L 4909 4191 
-L 4884 4025 
-L 4328 3944 
-L 3681 250 
-L 4200 166 
-L 4172 0 
-L 2497 0 
-L 2522 166 
-L 3078 250 
-L 3388 2016 
-L 1416 2016 
-L 1106 250 
-L 1625 166 
-L 1600 0 
-L -69 0 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-35" d="M 1388 1838 
-L 1106 250 
-L 1666 166 
-L 1634 0 
-L -34 0 
-L -3 166 
-L 503 250 
-L 1156 3944 
-L 631 4025 
-L 663 4191 
-L 2325 4191 
-Q 3009 4191 3368 3931 
-Q 3728 3672 3728 3175 
-Q 3728 2188 2634 1925 
-L 3344 250 
-L 3803 166 
-L 3772 0 
-L 2809 0 
-L 2041 1838 
-L 1388 1838 
-z
-M 1925 2119 
-Q 2494 2119 2801 2389 
-Q 3109 2659 3109 3156 
-Q 3109 3909 2216 3909 
-L 1753 3909 
-L 1438 2119 
-L 1925 2119 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-30" d="M 2253 0 
-L 2144 0 
-L 1422 3603 
-L 831 250 
-L 1381 166 
-L 1350 0 
-L -75 0 
-L -44 166 
-L 503 250 
-L 1156 3944 
-L 631 4025 
-L 663 4191 
-L 1856 4191 
-L 2500 994 
-L 4369 4191 
-L 5625 4191 
-L 5594 4025 
-L 5044 3944 
-L 4391 250 
-L 4916 166 
-L 4884 0 
-L 3184 0 
-L 3216 166 
-L 3791 250 
-L 4381 3603 
-L 2253 0 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-38" d="M 4059 3944 
-L 3513 4025 
-L 3541 4191 
-L 4969 4191 
-L 4941 4025 
-L 4388 3944 
-L 3947 1441 
-Q 3822 725 3340 331 
-Q 2859 -63 2122 -63 
-Q 1394 -63 1012 232 
-Q 631 528 631 1088 
-Q 631 1259 663 1416 
-L 1109 3944 
-L 588 4025 
-L 616 4191 
-L 2291 4191 
-L 2263 4025 
-L 1709 3944 
-L 1269 1428 
-Q 1238 1259 1238 1109 
-Q 1238 288 2175 288 
-Q 2772 288 3148 584 
-Q 3525 881 3616 1416 
-L 4059 3944 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-25" d="M 1997 2356 
-Q 2603 2356 2861 2559 
-Q 3119 2763 3119 3272 
-Q 3119 3597 2916 3753 
-Q 2713 3909 2247 3909 
-L 1753 3909 
-L 1478 2356 
-L 1997 2356 
-z
-M 1922 263 
-Q 2522 263 2803 495 
-Q 3084 728 3084 1269 
-Q 3084 1694 2807 1884 
-Q 2531 2075 2009 2075 
-L 1428 2075 
-L 1116 281 
-Q 1594 263 1922 263 
-z
-M 59 0 
-L 91 166 
-L 506 250 
-L 1159 3944 
-L 634 4025 
-L 666 4191 
-L 2388 4191 
-Q 3769 4191 3769 3309 
-Q 3769 2869 3492 2581 
-Q 3216 2294 2722 2228 
-Q 3206 2188 3472 1939 
-Q 3738 1691 3738 1281 
-Q 3738 609 3283 295 
-Q 2828 -19 1922 -19 
-L 725 0 
-L 59 0 
-z
-" transform="scale(0.015625)"/>
-    </defs>
-    <use xlink:href="#LiberationSerif-Italic-28"/>
-    <use xlink:href="#LiberationSerif-Italic-27" transform="translate(61.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-32" transform="translate(133.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-f" transform="translate(205.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(230.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-2b" transform="translate(255.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-35" transform="translate(327.734375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-2f" transform="translate(388.8125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-26" transform="translate(444.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-f" transform="translate(511.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(536.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-26" transform="translate(561.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-29" transform="translate(627.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-30" transform="translate(688.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-28" transform="translate(772.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-38" transform="translate(833.28125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-c" transform="translate(905.5 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(938.796875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(963.796875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(1013.796875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1049.015625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1093.40625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(1118.40625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(1168.40625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(1218.40625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1246.1875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3a" transform="translate(1271.1875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-24" transform="translate(1347.5 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1406.765625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-49" transform="translate(1431.765625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(1459.546875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4a" transform="translate(1487.328125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(1537.328125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(1587.328125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1622.546875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(1666.9375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1705.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(1730.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(1780.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(1830.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1880.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(1905.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(1955.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(1991.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2035.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(2060.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-50" transform="translate(2110.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(2182.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(2210.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(2238.25 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2266.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(2310.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(2360.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2385.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-36" transform="translate(2410.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(2460.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(2488.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2523.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2567.8125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(2612.203125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-10" transform="translate(2639.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(2673.28125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2701.0625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-59" transform="translate(2745.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2789.84375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(2834.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2862.015625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(2887.015625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(2931.40625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(2981.40625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(3031.40625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(3059.1875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(3086.96875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(3114.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(3142.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(3192.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3242.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-f" transform="translate(3281.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3306.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3331.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(3370.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(3420.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(3464.765625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(3492.546875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(3542.546875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(3570.328125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3598.109375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(3637.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3664.8125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4a" transform="translate(3689.8125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(3739.8125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(3775.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(3825.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-53" transform="translate(3875.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(3925.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3963.953125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-b" transform="translate(3988.953125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(4022.25 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(4072.25 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(4100.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(4150.03125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(4194.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4233.34375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(4258.34375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(4286.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(4336.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(4386.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4436.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(4461.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(4488.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(4538.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4583.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(4608.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5a" transform="translate(4636.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(4702.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4752.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-53" transform="translate(4777.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(4827.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(4877.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(4916.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(4944.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(4972.265625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(5016.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-c" transform="translate(5055.578125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-f" transform="translate(5088.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5113.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(5138.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(5166.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(5216.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5261.046875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-25" transform="translate(5286.046875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(5347.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(5397.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(5447.125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(5486.046875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(5513.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(5563.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5613.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-24" transform="translate(5637.015625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(5698.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(5742.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(5770.265625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-59" transform="translate(5798.046875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(5842.4375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(5870.21875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(5909.140625 0)"/>
-   </g>
-   <!-- Centre and movement media: Unknown (no statutory returns), which does not mean no funding. Individual donors are never named. Descriptive only. KQ6. -->
-   <g style="fill: #5a5a5a" transform="translate(10.08 526.110365) scale(0.074 -0.074)">
-    <defs>
-     <path id="LiberationSerif-Italic-4e" d="M 934 4225 
-L 513 4300 
-L 538 4441 
-L 1491 4441 
-L 953 1416 
-L 2291 2713 
-L 1997 2797 
-L 2022 2938 
-L 2934 2938 
-L 2909 2797 
-L 2656 2725 
-L 1738 1847 
-L 2497 213 
-L 2803 141 
-L 2778 0 
-L 2041 0 
-L 1359 1497 
-L 897 1063 
-L 703 0 
-L 184 0 
-L 934 4225 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-2e" d="M 4544 4191 
-L 4513 4025 
-L 4025 3944 
-L 2288 2522 
-L 3684 250 
-L 4103 166 
-L 4072 0 
-L 3113 0 
-L 1828 2144 
-L 1381 1778 
-L 1106 250 
-L 1694 166 
-L 1663 0 
-L -75 0 
-L -44 166 
-L 503 250 
-L 1156 3944 
-L 631 4025 
-L 663 4191 
-L 2341 4191 
-L 2309 4025 
-L 1759 3944 
-L 1453 2200 
-L 3572 3944 
-L 3200 4025 
-L 3231 4191 
-L 4544 4191 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-Italic-34" d="M 353 1606 
-Q 353 2359 665 2970 
-Q 978 3581 1518 3909 
-Q 2059 4238 2753 4238 
-Q 3256 4238 3657 4027 
-Q 4059 3816 4281 3433 
-Q 4503 3050 4503 2569 
-Q 4503 1950 4281 1403 
-Q 4059 856 3659 497 
-Q 3259 138 2725 9 
-Q 2991 -381 3109 -500 
-Q 3228 -619 3354 -673 
-Q 3481 -728 3638 -728 
-L 3897 -716 
-L 3859 -922 
-Q 3781 -953 3576 -995 
-Q 3372 -1038 3225 -1038 
-Q 2906 -1038 2690 -873 
-Q 2475 -709 2172 -213 
-L 2078 -63 
-Q 1578 -59 1183 155 
-Q 788 369 570 748 
-Q 353 1128 353 1606 
-z
-M 3878 2600 
-Q 3878 3225 3558 3606 
-Q 3238 3988 2713 3988 
-Q 2247 3988 1858 3670 
-Q 1469 3353 1223 2762 
-Q 978 2172 978 1572 
-Q 978 953 1292 578 
-Q 1606 203 2125 203 
-Q 2591 203 2986 517 
-Q 3381 831 3629 1422 
-Q 3878 2013 3878 2600 
-z
-" transform="scale(0.015625)"/>
-    </defs>
-    <use xlink:href="#LiberationSerif-Italic-26"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(66.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(111.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(161.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(188.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(224.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(268.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(293.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(343.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(393.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(443.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-50" transform="translate(468.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(540.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-59" transform="translate(590.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(635.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-50" transform="translate(679.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(751.703125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(796.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(846.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(873.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-50" transform="translate(898.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(971.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(1015.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(1065.484375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(1093.265625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-1d" transform="translate(1143.265625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1176.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-38" transform="translate(1201.5625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(1273.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4e" transform="translate(1323.78125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(1368.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(1418.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5a" transform="translate(1468.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(1534.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1584.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-b" transform="translate(1609.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(1643.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(1693.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(1743.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(1768.171875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(1807.09375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(1834.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(1884.875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(1912.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(1962.65625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(1990.4375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(2040.4375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5c" transform="translate(2079.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2123.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(2148.75 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2183.96875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(2228.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(2256.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(2306.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(2345.0625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(2395.0625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-c" transform="translate(2433.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-f" transform="translate(2467.28125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2492.28125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5a" transform="translate(2517.28125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(2583.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(2633.984375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(2661.765625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4b" transform="translate(2706.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2756.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(2781.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(2831.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(2881.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(2925.546875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(2964.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(2989.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(3039.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(3089.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3117.25 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-50" transform="translate(3142.25 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(3214.46875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(3258.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(3308.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3358.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(3383.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(3433.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3483.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-49" transform="translate(3508.859375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(3536.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(3586.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(3636.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(3686.640625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(3714.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4a" transform="translate(3764.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(3814.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(3839.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-2c" transform="translate(3864.421875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(3897.71875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(3947.71875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(3997.71875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-59" transform="translate(4025.5 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(4069.890625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(4097.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-58" transform="translate(4147.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(4197.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(4247.671875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4275.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(4300.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(4350.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(4400.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(4450.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(4500.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(4539.375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4578.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(4603.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(4653.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(4688.515625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4732.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(4757.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(4807.90625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-59" transform="translate(4852.296875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(4896.6875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(4941.078125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(4980 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(5005 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-44" transform="translate(5055 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-50" transform="translate(5105 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(5177.21875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-47" transform="translate(5221.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(5271.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5296.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-27" transform="translate(5321.609375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(5393.828125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-56" transform="translate(5438.21875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-46" transform="translate(5477.140625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-55" transform="translate(5521.53125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(5560.453125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-53" transform="translate(5588.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-57" transform="translate(5638.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4c" transform="translate(5666.015625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-59" transform="translate(5693.796875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-48" transform="translate(5738.1875 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5782.578125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-52" transform="translate(5807.578125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-51" transform="translate(5857.578125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-4f" transform="translate(5907.578125 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-5c" transform="translate(5935.359375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(5974.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-3" transform="translate(5999.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-2e" transform="translate(6024.234375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-34" transform="translate(6090.9375 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-19" transform="translate(6163.15625 0)"/>
-    <use xlink:href="#LiberationSerif-Italic-11" transform="translate(6213.15625 0)"/>
-   </g>
-  </g>
-  <g id="text_64">
-   <!-- Source: Section 7.12 (WAEC and AEC 2024–25 returns; ACNC AIS FY24) and Section 7.11 categories [S087][S073][S027]. -->
-   <g style="fill: #5a5a5a" transform="translate(10.08 545.877914) scale(0.062 -0.062)">
-    <defs>
-     <path id="LiberationSerif-3e" d="M 475 -856 
-L 475 4441 
-L 1900 4441 
-L 1900 4294 
-L 972 4166 
-L 972 -581 
-L 1900 -709 
-L 1900 -856 
-L 475 -856 
-z
-" transform="scale(0.015625)"/>
-     <path id="LiberationSerif-40" d="M 231 -856 
-L 231 -709 
-L 1159 -581 
-L 1159 4166 
-L 231 4294 
-L 231 4441 
-L 1656 4441 
-L 1656 -856 
-L 231 -856 
-z
-" transform="scale(0.015625)"/>
-    </defs>
-    <use xlink:href="#LiberationSerif-36"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(55.609375 0)"/>
-    <use xlink:href="#LiberationSerif-58" transform="translate(105.609375 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(155.609375 0)"/>
-    <use xlink:href="#LiberationSerif-46" transform="translate(188.90625 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(233.296875 0)"/>
-    <use xlink:href="#LiberationSerif-1d" transform="translate(277.6875 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(305.46875 0)"/>
-    <use xlink:href="#LiberationSerif-36" transform="translate(330.46875 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(386.078125 0)"/>
-    <use xlink:href="#LiberationSerif-46" transform="translate(430.46875 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(474.859375 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(502.640625 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(530.421875 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(580.421875 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(630.421875 0)"/>
-    <use xlink:href="#LiberationSerif-1a" transform="translate(655.421875 0)"/>
-    <use xlink:href="#LiberationSerif-11" transform="translate(705.421875 0)"/>
-    <use xlink:href="#LiberationSerif-14" transform="translate(730.421875 0)"/>
-    <use xlink:href="#LiberationSerif-15" transform="translate(780.421875 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(830.421875 0)"/>
-    <use xlink:href="#LiberationSerif-b" transform="translate(855.421875 0)"/>
-    <use xlink:href="#LiberationSerif-3a" transform="translate(888.71875 0)"/>
-    <use xlink:href="#LiberationSerif-24" transform="translate(972.03125 0)"/>
-    <use xlink:href="#LiberationSerif-28" transform="translate(1044.25 0)"/>
-    <use xlink:href="#LiberationSerif-26" transform="translate(1105.328125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1172.03125 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(1197.03125 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(1241.421875 0)"/>
-    <use xlink:href="#LiberationSerif-47" transform="translate(1291.421875 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1341.421875 0)"/>
-    <use xlink:href="#LiberationSerif-24" transform="translate(1360.90625 0)"/>
-    <use xlink:href="#LiberationSerif-28" transform="translate(1433.125 0)"/>
-    <use xlink:href="#LiberationSerif-26" transform="translate(1494.203125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1560.90625 0)"/>
-    <use xlink:href="#LiberationSerif-15" transform="translate(1585.90625 0)"/>
-    <use xlink:href="#LiberationSerif-13" transform="translate(1635.90625 0)"/>
-    <use xlink:href="#LiberationSerif-15" transform="translate(1685.90625 0)"/>
-    <use xlink:href="#LiberationSerif-17" transform="translate(1735.90625 0)"/>
-    <use xlink:href="#LiberationSerif-7df" transform="translate(1785.90625 0)"/>
-    <use xlink:href="#LiberationSerif-15" transform="translate(1835.90625 0)"/>
-    <use xlink:href="#LiberationSerif-18" transform="translate(1885.90625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(1935.90625 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(1960.90625 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(1994.203125 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(2038.59375 0)"/>
-    <use xlink:href="#LiberationSerif-58" transform="translate(2066.375 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(2116.375 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(2149.671875 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(2199.671875 0)"/>
-    <use xlink:href="#LiberationSerif-1e" transform="translate(2238.59375 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(2266.375 0)"/>
-    <use xlink:href="#LiberationSerif-24" transform="translate(2285.859375 0)"/>
-    <use xlink:href="#LiberationSerif-26" transform="translate(2358.078125 0)"/>
-    <use xlink:href="#LiberationSerif-31" transform="translate(2424.78125 0)"/>
-    <use xlink:href="#LiberationSerif-26" transform="translate(2497 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(2563.703125 0)"/>
-    <use xlink:href="#LiberationSerif-24" transform="translate(2583.1875 0)"/>
-    <use xlink:href="#LiberationSerif-2c" transform="translate(2655.40625 0)"/>
-    <use xlink:href="#LiberationSerif-36" transform="translate(2688.703125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(2744.3125 0)"/>
-    <use xlink:href="#LiberationSerif-29" transform="translate(2769.3125 0)"/>
-    <use xlink:href="#LiberationSerif-3c" transform="translate(2824.921875 0)"/>
-    <use xlink:href="#LiberationSerif-15" transform="translate(2897.140625 0)"/>
-    <use xlink:href="#LiberationSerif-17" transform="translate(2947.140625 0)"/>
-    <use xlink:href="#LiberationSerif-c" transform="translate(2997.140625 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(3030.4375 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(3055.4375 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(3099.828125 0)"/>
-    <use xlink:href="#LiberationSerif-47" transform="translate(3149.828125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(3199.828125 0)"/>
-    <use xlink:href="#LiberationSerif-36" transform="translate(3224.828125 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(3280.4375 0)"/>
-    <use xlink:href="#LiberationSerif-46" transform="translate(3324.828125 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(3369.21875 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(3397 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(3424.78125 0)"/>
-    <use xlink:href="#LiberationSerif-51" transform="translate(3474.78125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(3524.78125 0)"/>
-    <use xlink:href="#LiberationSerif-1a" transform="translate(3549.78125 0)"/>
-    <use xlink:href="#LiberationSerif-11" transform="translate(3599.78125 0)"/>
-    <use xlink:href="#LiberationSerif-14" transform="translate(3624.78125 0)"/>
-    <use xlink:href="#LiberationSerif-14" transform="translate(3671.078125 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(3721.078125 0)"/>
-    <use xlink:href="#LiberationSerif-46" transform="translate(3746.078125 0)"/>
-    <use xlink:href="#LiberationSerif-44" transform="translate(3790.46875 0)"/>
-    <use xlink:href="#LiberationSerif-57" transform="translate(3834.859375 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(3862.640625 0)"/>
-    <use xlink:href="#LiberationSerif-4a" transform="translate(3907.03125 0)"/>
-    <use xlink:href="#LiberationSerif-52" transform="translate(3957.03125 0)"/>
-    <use xlink:href="#LiberationSerif-55" transform="translate(4007.03125 0)"/>
-    <use xlink:href="#LiberationSerif-4c" transform="translate(4040.328125 0)"/>
-    <use xlink:href="#LiberationSerif-48" transform="translate(4068.109375 0)"/>
-    <use xlink:href="#LiberationSerif-56" transform="translate(4112.5 0)"/>
-    <use xlink:href="#LiberationSerif-3" transform="translate(4151.421875 0)"/>
-    <use xlink:href="#LiberationSerif-3e" transform="translate(4176.421875 0)"/>
-    <use xlink:href="#LiberationSerif-36" transform="translate(4209.71875 0)"/>
-    <use xlink:href="#LiberationSerif-13" transform="translate(4265.328125 0)"/>
-    <use xlink:href="#LiberationSerif-1b" transform="translate(4315.328125 0)"/>
-    <use xlink:href="#LiberationSerif-1a" transform="translate(4365.328125 0)"/>
-    <use xlink:href="#LiberationSerif-40" transform="translate(4415.328125 0)"/>
-    <use xlink:href="#LiberationSerif-3e" transform="translate(4448.625 0)"/>
-    <use xlink:href="#LiberationSerif-36" transform="translate(4481.921875 0)"/>
-    <use xlink:href="#LiberationSerif-13" transform="translate(4537.53125 0)"/>
-    <use xlink:href="#LiberationSerif-1a" transform="translate(4587.53125 0)"/>
-    <use xlink:href="#LiberationSerif-16" transform="translate(4637.53125 0)"/>
-    <use xlink:href="#LiberationSerif-40" transform="translate(4687.53125 0)"/>
-    <use xlink:href="#LiberationSerif-3e" transform="translate(4720.828125 0)"/>
-    <use xlink:href="#LiberationSerif-36" transform="translate(4754.125 0)"/>
-    <use xlink:href="#LiberationSerif-13" transform="translate(4809.734375 0)"/>
-    <use xlink:href="#LiberationSerif-15" transform="translate(4859.734375 0)"/>
-    <use xlink:href="#LiberationSerif-1a" transform="translate(4909.734375 0)"/>
-    <use xlink:href="#LiberationSerif-40" transform="translate(4959.734375 0)"/>
-    <use xlink:href="#LiberationSerif-11" transform="translate(4993.03125 0)"/>
-   </g>
-  </g>
  </g>
  <defs>
-  <clipPath id="p2799cf6457">
-   <rect x="151.2" y="41.632" width="332.64" height="118.8"/>
+  <clipPath id="pcaa1cce322">
+   <rect x="84.884063" y="15.172469" width="332.64" height="118.8"/>
   </clipPath>
-  <clipPath id="pa2c3f6d8f9">
-   <rect x="151.2" y="205.072" width="332.64" height="140.4"/>
+  <clipPath id="p05627b8178">
+   <rect x="84.884063" y="178.612469" width="332.64" height="140.4"/>
   </clipPath>
-  <clipPath id="p16ebffd68f">
-   <rect x="151.2" y="390.112" width="332.64" height="54"/>
+  <clipPath id="p7de97de136">
+   <rect x="84.884063" y="363.652469" width="332.64" height="54"/>
   </clipPath>
  </defs>
  <defs>

@@ -1,5 +1,5 @@
 """Figure 6.3 - right-side funding: (a) party and associated-entity total receipts FY2024-25; (b) Liberal (WA)
-itemised receipts by category. Data: final draft Section 6.10 tables (AEC FY2024-25 returns, CSVs downloaded
+itemised receipts by category. Data: cleared text, Section 6.10 tables (AEC FY2024-25 returns, CSVs downloaded
 7 Nov 2026 [S073]). Figures printed exactly as in 6.10. Two values are derived by subtraction and labelled so:
 the 'other itemised organisations' balance ($7,483,847 less the listed lines = $854,000) and the unitemised
 remainder ($17,805,220 less $7,483,847 = $10,321,373). No new data.
