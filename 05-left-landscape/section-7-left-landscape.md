@@ -186,7 +186,7 @@ The table lists public roles as stated in the sources. It has no biographies or 
 | Adam Woodage | State Secretary | ETU WA | [S041] |
 | Matt Roberts | Executive Director | Conservation Council of WA | [S038] |
 
-*Pending verification.* Eleven office-holder rows were removed on 16 Nov 2026 because their roles could not be confirmed on a current official page. Any row verified before publication is restored. Unsuccessful 2025 candidates are not named.
+*Note.* Eleven office-holder rows were removed on 16 Nov 2026 because their roles could not be confirmed on a current official page. Unsuccessful 2025 candidates are not named.
 
 *Not listed:* rank-and-file members, unsuccessful candidates, campus club officers (shown on Guild pages), people named only as defendants, political staffers, and anyone whose role would rest on a name match. Officer lists change often, so they are re-checked before publication.
 
