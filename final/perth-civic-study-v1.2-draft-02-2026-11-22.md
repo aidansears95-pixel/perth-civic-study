@@ -4092,7 +4092,7 @@ A link count measures documented public ties, not size, influence or intent. The
 
 **Climate 200 itemisation (open).** Whether Climate 200 gifts are itemised in the public 2025 federal candidate return of Nathan Barton (Independent candidate, Moore, in scope) was not checked. This remains an open item (Appendix I, OQ-29); no amount is quoted here.
 
-**Working files.** Section 3 LGA table: `02-area-profile/data/section3-lga-subregion-table.csv`. Section 4 query and counts: `02-area-profile/data/section4-osm-venues-by-lga.csv`, `overpass-query.ql`, `overpass-counts-raw.txt`. Sub-region lookup and boundaries: `08-visuals/data/`. AEC CSVs: `/workspace/area-study/v1.2/right-evidence/aec/` (downloaded 7 November 2026). Every figure is derived on the 29-council geography.
+**Working files.** Section 3 LGA table: `02-area-profile/data/section3-lga-subregion-table.csv`. Section 4 query and counts: `02-area-profile/data/section4-osm-venues-by-lga.csv`, `overpass-query.ql`, `overpass-counts-raw.txt`. Sub-region lookup and boundaries: `08-visuals/data/`. AEC CSVs: AEC Transparency Register annual-return downloads of 7 November 2026, held with the study's working files. Every figure is derived on the 29-council geography.
 
 ---
 
