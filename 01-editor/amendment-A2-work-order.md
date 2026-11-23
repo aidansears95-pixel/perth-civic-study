@@ -29,6 +29,11 @@ Approved by Aidan (coordinator), 21 November 2026 (AWST). Summary and conditions
 ### In 8.8 (Cultural and patronage infrastructure)
 - **Cultural ventures scan.** Write it as a new `###` part after "Patronage and philanthropy". It needs Table 8.8b, the venture sequence (0–6 months, 6–18 months, 2–5 years), a "What this means for organisers" paragraph, and up to four start-here candidates.
 
+### Added 23 Nov 2026: grants and funding map
+- **In 8.7:** a new `###` part after the member enterprise pathways, "Grants and funding map: government, NGO and organisation programs", with Table 8.7c (federal, State and statutory programs), Table 8.7d (council programs, one or more per sub-region) and Table 8.7e (philanthropic, NGO, corporate and service-club funding), the cross-program rules, a grant sequence matched to the venture sequence, "What this means for organisers" and four start-here candidates.
+- **In 8.8:** a short `###` part after the cultural ventures scan, matching each venture in Table 8.8b to the funding rows.
+- Written by the coordinator on 23 Nov 2026 in `09-economic-cultural/v1.2-draft-09-2026-11-22.md`, with provisional sources P09-31 to P09-65. It goes to fact-check with the rest of A2 (CR-011).
+
 Tag the new parts **KQ8 (main), KQ3, KQ9**, plus KQ4 or KQ7 where a legal lever is involved.
 
 ---
