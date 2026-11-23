@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix E: Methods, Grading and Verification
-**Version 1.2** · issued Monday 16 November 2026 (AWST, UTC+8)
+*Issued with the first edition; last revised 23 November 2026 (AWST, UTC+8).*
 
 This appendix records the methods, source grading and verification practice used in this edition. Decision IDs E-D1 and E-D2 are referred to in Appendices F and H. The text restates practice recorded in the study's check reports (CR-001 onward), their re-checks, the assembly re-check, and the master source log (`sources/source-log.csv`).
 
@@ -119,7 +119,7 @@ Appendix E resolves OQ-61 in that register. OQ-19 (further figures) is unchanged
 
 ## E.7 Source list
 
-The published sources for this edition are recorded in the master source log (`sources/source-log.csv`), which now runs S001–S263, except S020 and S021, which are withdrawn and are not cited. Those two rows are kept in the log and are not renumbered. A `notes` field records the withdrawal and other log housekeeping. S244–S258 are the master IDs assigned from P03-01 to P03-15; S259 and S260 were added in CR-017. Citations in published Section 5 still use the provisional P03 IDs until that swap is applied.
+The published sources for this edition are recorded in the master source log (`sources/source-log.csv`), which runs S001–S331, except S020 and S021, which are withdrawn and are not cited. Those two rows are kept in the log and are not renumbered. A `notes` field records the withdrawal and other log housekeeping. S244–S258 are the master IDs assigned from P03-01 to P03-15; S259 and S260 were added in CR-017. Section 5 cites the master IDs.
 
 Titles used in the published edition omit any edition history of this study. Titles of other works that use an edition number of their own are unchanged: for example *Structured Analytic Techniques for Intelligence Analysis*, 3rd ed. [S241], and the ABS ASGS Edition 3 boundary files [S242] and Commonwealth Electoral Divisions [S174]. S016 is a media report replaced by [S015].
 
