@@ -1,16 +1,11 @@
 # Section 7. Left civic landscape (descriptive only)
 
 **Greater Perth Civic Area Study and Engagement Plan**
-**Version 1.2-draft-PERTH-05-2026-11-16**
-Compiled 15 November 2026 (AWST, Perth). CR-003 fixes applied 16 November 2026 (AWST). Fix round 1 (guardrails, issue #2) applied 16 November 2026 (AWST). All dates are AWST. Position stated **as at 15 November 2026**.
+**Version 1.2-draft-PERTH-05-2026-11-23**
+Compiled 15 November 2026 (AWST, Perth). Position stated **as at 15 November 2026**. All dates are AWST.
 Main Key Question: **KQ6**. Secondary tags (KQ2, KQ8 and others) are shown only where they genuinely apply.
 
-**Changes in this draft (fix round 1, guardrails).** Table 7.10b (link counts) kept under Amendment A1 to Note 1.12 (17 Nov 2026); it is checked against A1's conditions. Left-side indicators deleted; issue indicators moved to Appendix C.1 (Note 1.18). Unsuccessful 2025 candidates no longer named. Eleven office-holder rows that could not be confirmed on a current official page removed from 7.9, to be restored once verified. Street addresses removed from 7.1, 7.4, 7.8 and Appendix D.
-
-**Changes in this draft (CR-003).** F01 applied (prospective Balga candidate removed; Northern-suburbs cell rewritten; 7.11 coverage now four of six, no N). F02 applied (ward percentages cited as FACT to [S009]; "low-turnout wards" dropped). F03 applied (7.11 Assessment label; Reader band is not source confidence; FOPWA and Invasion Day reach-4 caveat). F04 applied (7.14 retitled). F05 partly applied (Wikipedia no longer treated as the primary cite for the Secret Harbour Greens primary; the figure was not re-derived from [S005] / CR-004 this pass). F06 applied (LC seats and AJP totals cited to [S022]; [S024] kept only as a finding aid for the contested left-of-Labor placement). F07 applied (Wainwright "national co-convenor" marked CLAIM). F08 applied (FOPWA office-holder descriptions dated; row since removed in fix round 1). F09 applied (Rikki Hendon cited to the UnionsWA "Our team" page [S231]). F10 applied (WA Socialists secretary marked unverified; row since removed in fix round 1). F11 applied (unconfirmed 7.9 roles marked unverified). F12 applied (Curtin not placed wholly in Inner Perth). F13 applied (Appendix D wording). F14 applied (7.12 statutory rows labelled as recorded on the October extracts). F15 applied (no further text change beyond the F03 reach-4 caveat). F16 applied (Fremantle 0.95% dropped; 970 votes retained). Section 7 remains descriptive only: no recommendations, tactics or inferred motives.
-
 > **Scope and method.** This section describes the public picture of organisations to the left of, or working alongside the left of, WA Labor in the 29-LGA Greater Perth study area. Serpentine-Jarrahdale and the Peel region are out of scope, and Peel-only items are dropped. It is descriptive only. It contains no recommendations, tactics, targeting, vulnerability analysis or inferred motives.
->
 >
 > **Labels.** **FACT** means stated on a primary or official page, or reported as fact by a mainstream outlet. **CLAIM** means an organisation's own statement or a partisan outlet's figure; every movement-media crowd or membership figure is a CLAIM. **Assessment** means the compiler's own reading. Each finding shows a reader confidence of **High**, **Medium** or **Low**.
 >
@@ -151,9 +146,9 @@ Union membership is not ideology. Unions are included because of documented camp
 | **Aboriginal Legal Service of WA (ALSWA)** | Statewide Aboriginal legal service; member of the Boorloo Aboriginal Alliance [S127] | 10 Sep: $975,000 state funding for the Old Ways New Ways youth program [S142] | $24.1m (government $22.27m) | KQ6. High |
 | **Social Reinvestment WA** | Youth-justice coalition: "Raise the Age" (10 to at least 14), close Unit 18 [S143] | 19 Mar: open letter to close Unit 18, signed by more than 1,200, accepted by the Liberals, Nationals and Greens [S144] | ACNC-registered Jul 2024; no AIS yet | KQ6. High |
 | **CARAD** | Asylum-seeker support and advocacy | 22 Apr: public forum on seeking asylum in WA [S145] | $1.62m | KQ6. Medium |
-| **First Nations Deaths in Custody Watch Committee** | Watchdog; ABN active | No 2025–26 activity verified [S146] | Unknown | KQ6. Low |
+| **First Nations Deaths in Custody Watch Committee** | Watchdog (the organisation's stated aim is to monitor implementation in Western Australia of the Royal Commission into Aboriginal Deaths in Custody recommendations) | No 2025–26 activity was found on its public site (accessed 23 November 2026) [P05-01] | Unknown | KQ6. Low |
 
-Checked but not found: a centralised legal-observer group in WA [S064], a WA Lawyers for Palestine group [S147], a Lawyers for Climate Justice WA chapter [S148], and a standing WA civil liberties council (Ed. 2).
+Checked but not found: a centralised legal-observer group in WA [S064], a WA Lawyers for Palestine group [S147], a Lawyers for Climate Justice WA chapter [S148], and a standing WA civil liberties council.
 
 ---
 
@@ -280,73 +275,74 @@ The table lists public roles as stated in the sources. It has no biographies or 
 
 ## 7.11 Node evaluation: reach and coverage
 
-**Assessment** (not a fact table). [KQ6; KQ8 for sub-region coverage] *Confidence in the index: Medium.* The **public reach index (0–5)** is an editorial judgement carried from *Left of Labor* Ed. 2 [S157] and reviewed against 15 Nov 2026 sources. The method is the 0–5 scale set out below. The "Reader band" column is only a grouping of those editorial scores. It is not a source-reliability rating, and it does not make a score of 4–5 a High-confidence fact. Issue and sub-region columns are drawn from documented 2025–26 activity in 7.1–7.8 and 7.13. This table does not assess weaknesses or vulnerabilities, and it is not a basis for targeting.
+**Assessment** (not a fact table). [KQ6; KQ8 for sub-region coverage] *Confidence in the index: Medium.* The **public reach index (0–5)** is this study's editorial judgement against the 0–5 scale set out below, using the public sources cited in the evidence column (reviewed as at 15 November 2026). The "Reader band" column is only a grouping of those editorial scores. It is not a source-reliability rating, and it does not make a score of 4–5 a High-confidence fact. Scores with no public evidence in that column are marked **Low**. Issue and sub-region columns are drawn from documented 2025–26 activity in 7.1–7.8 and 7.13. This table does not assess weaknesses or vulnerabilities, and it is not a basis for targeting.
 
 **Criteria.**
-- **Public reach index (0–5)** is an editorial judgement carried from *Left of Labor* Ed. 2 [S157] and reviewed against 15 Nov 2026 sources:
+- **Public reach index (0–5)** is an editorial judgement against this scale:
   - 5 = statewide parliamentary or institutional presence;
   - 4 = large organisation, or a reliable mobiliser of thousands;
   - 3 = established organisation with a regular public footprint;
   - 2 = small active group;
   - 1 = minimal or unverified Perth presence;
   - 0 = none found.
-- The "Reader band" column groups those editorial scores: **High** for 4–5, **Medium** for 3 and **Low** for 0–2. As noted above, this is not a source-reliability rating. "n.r." means not rated in Ed. 2, with a 15 Nov assessment given in brackets where possible.
+- The "Reader band" column groups those editorial scores: **High** for 4–5, **Medium** for 3 and **Low** for 0–2. As noted above, this is not a source-reliability rating.
+- The **Public evidence** column lists the public sources used for the score. Where that column cannot support the score, the Reader band is Low and the evidence is described as limited.
 - **Issue coverage** lists the issue areas in which the organisation has documented 2025–26 public activity: Pal = Palestine; War = anti-war/AUKUS; Prot = protest rights/civil liberties; Clim = climate/environment; Hous = housing/renters; FN = First Nations justice; FR = anti-far-right; Work = workers/industrial; YJ = youth justice; Ref = refugees; Edu = higher education; Qr = queer/trans rights.
 - **Sub-region coverage** lists the approved sub-regions with documented 2025–26 activity, offices or candidacies: IP = Inner Perth/CBD; W = Western suburbs; N = Northern suburbs; E = Eastern suburbs and Hills; SE = South-eastern suburbs; FS = Fremantle and southern coast. "SW" means a statewide remit without a local footprint in the sources.
 
-| # | Category | Node | Public reach (0–5) | Reader band | Issue coverage | Sub-region coverage |
-|---|---|---|---|---|---|---|
-| 1 | Parties | The Greens (WA) | 5 | High | Prot; Pal; War; Clim; Hous; FR; Edu; YJ | IP; FS (+ statewide electoral) |
-| 2 | Parties | Animal Justice Party (WA) | 2 | Low | (animal welfare; not in mapped coalitions) | SW (electoral only) |
-| 3 | Parties | Socialist Alliance WA | 2 | Low | FR; War; Clim; Pal; Prot | IP; FS |
-| 4 | Parties | WA Socialists | 3 | Medium | FR; Work; Pal | IP; E; SE; FS |
-| 5 | Socialist/progressive | Socialist Alternative and campus clubs | 3 | Medium | FR; Pal; War; Work | IP; FS |
-| 6 | Socialist/progressive | CPA – Perth Branch | 1 | Low | War; FR; Pal | IP |
-| 7 | Socialist/progressive | Red Spark | 1 | Low | War | IP; FS |
-| 8 | Socialist/progressive | Solidarity (Perth) | 1 | Low | none dated in Perth | none documented |
-| 9 | Socialist/progressive | SEP; RCI; Communist Unity (checked) | 1 (0 in Perth) | Low | none in Perth | none documented |
-| 10 | Socialist/progressive | Queer Liberation Boorloo | n.r. [2] | Low | Qr; FR; Hous | IP |
-| 11 | Socialist/progressive | Migrante Perth / ILPS Australia | n.r. [1] | Low | War; Work; FR | IP |
-| 12 | Unions | UnionsWA | 4 | High | Work; Pal; Edu; Clim | IP |
-| 13 | Unions | CFMEU WA (C&G) | 3 | Medium | Work | IP |
-| 14 | Unions | MUA WA | 3 | Medium | Work; War (Westport) | FS |
-| 15 | Unions | ETU WA | n.r. [3] | Medium | Work | E |
-| 16 | Unions | CPSU/CSA (WA) | n.r. [3] | Medium | Work | IP |
-| 17 | Unions | NTEU WA and student guilds | n.r. [3] | Medium | Edu | IP |
-| 18 | Coalitions | FOPWA | 4† | High | Pal; War | IP |
-| 19 | Coalitions | WA Anti-War Collective | 3 | Medium | War; Pal; Prot | IP; FS |
-| 20 | Coalitions | Stop AUKUS WA | 2 | Low | War | IP; FS |
-| 21 | Coalitions | Peace networks (IPAN, MAPW, Reject AUKUS Rockingham, etc.) | n.r. [2] | Low | War | IP; FS |
-| 22 | Coalitions | Students for Palestine WA and clubs | 2 | Low | Pal; War; FR | IP; FS |
-| 23 | Coalitions | Jews for Palestine WA | 1 | Low | Pal | IP |
-| 24 | Coalitions | Unionists for Palestine WA and sector groups | 2 | Low | Pal; Work | IP |
-| 25 | Coalitions | Make Renting Fair WA | 3 | Medium | Hous | SW |
-| 26 | Coalitions | Invasion Day Boorloo / Noongar Justice Network | 4† | High | FN; YJ | IP |
-| 27 | Coalitions | Boorloo Aboriginal Alliance | 3 | Medium | FN | IP |
-| 28 | Climate | Conservation Council of WA | 4 | High | Clim | IP |
-| 29 | Climate | Disrupt Burrup Hub | 3 | Medium | Clim | IP; FS |
-| 30 | Climate | Nuclear Free WA | 2 | Low | Clim; War | IP; FS |
-| 31 | Climate | Extinction Rebellion WA | 1 | Low | Clim; War | IP |
-| 32 | Climate | Grandparents for Climate Action / Voices for Climate | 1 | Low | Clim; War | FS |
-| 33 | Legal | Human Rights Law Centre (WA work) | 3 | Medium | Prot | SW |
-| 34 | Legal | SCALES | 2 | Low | Prot | FS |
-| 35 | Legal | Right to Protest WA | 2 | Low | Prot | IP; FS |
-| 36 | Legal | Environmental Defenders Office (WA work) | 3 | Medium | Prot; Clim | SW |
-| 37 | Legal | Community Legal WA | 3 | Medium | Hous; Prot (sector) | IP |
-| 38 | Legal | Circle Green Community Legal | 3 | Medium | Hous; Ref; Work | IP |
-| 39 | Legal | Street Law Centre WA | 2 | Low | Hous | IP |
-| 40 | Legal | ALSWA | 4 | High | FN; YJ | IP |
-| 41 | Legal | Social Reinvestment WA | 3 | Medium | YJ; FN | W (office) |
-| 42 | Legal | CARAD | 2 | Low | Ref | IP |
-| 43 | Legal | First Nations Deaths in Custody Watch Committee | 1 | Low | FN | IP (registered address) |
-| 44 | Hub/media | Boorloo Activist Centre (hub) | 3 | Medium | venue | IP |
-| 45 | Hub/media | Green Left | 3 (media, combined) | Medium | events calendar | SW / IP calendar |
-| 46 | Hub/media | Red Flag | (as above) | — | — | SW |
-| 47 | Hub/media | Partisan | (as above) | — | — | SW |
+| # | Category | Node | Public reach (0–5) | Reader band | Issue coverage | Sub-region coverage | Public evidence |
+|---|---|---|---|---|---|---|---|
+| 1 | Parties | The Greens (WA) | 5 | High | Prot; Pal; War; Clim; Hous; FR; Edu; YJ | IP; FS (+ statewide electoral) | 4 LC seats; WAEC-registered [S022, S026] |
+| 2 | Parties | Animal Justice Party (WA) | 2 | Low | (animal welfare; not in mapped coalitions) | SW (electoral only) | 1 MLC; WAEC-registered; no 2026 coalition role found [S022, S026] |
+| 3 | Parties | Socialist Alliance WA | 2 | Low | FR; War; Clim; Pal; Prot | IP; FS | WAEC-registered 7 Jul 2026; modest 2025 vote; co-hosts [S007, S026, S025, S074] |
+| 4 | Parties | WA Socialists | 3 | Medium | FR; Work; Pal | IP; E; SE; FS | Not registered; council first-preference shares in four wards; 2026 activity [S007, S009, S036, S081] |
+| 5 | Socialist/progressive | Socialist Alternative and campus clubs | 3 | Medium | FR; Pal; War; Work | IP; FS | UWA/Curtin clubs; Socialism Perth; *Red Flag* [S045, S053, S088] |
+| 6 | Socialist/progressive | CPA – Perth Branch | 1 | Low | War; FR; Pal | IP | Co-hosts and promotion; branch page out of date [S042, S075, S091, S092] |
+| 7 | Socialist/progressive | Red Spark | 1 | Low | War | IP; FS | 2025 trace; Hiroshima vigil; Fremantle submission [S093, S042, S094] |
+| 8 | Socialist/progressive | Solidarity (Perth) | 1 | Low | none dated in Perth | none documented | Perth contact only; no dated 2025–26 event found [S095, S096] |
+| 9 | Socialist/progressive | SEP; RCI; Communist Unity (checked) | 1 (0 in Perth) | Low | none in Perth | none documented | No Perth presence verified [S100, S101, S102] |
+| 10 | Socialist/progressive | Queer Liberation Boorloo | 2 | Low | Qr; FR; Hous | IP | Yagan Square events; advertised fundraiser [S050, S097, S098] |
+| 11 | Socialist/progressive | Migrante Perth / ILPS Australia | 1 | Low | War; Work; FR | IP | Speaker and People's Expo [S075, S099] |
+| 12 | Unions | UnionsWA | 4 | High | Work; Pal; Edu; Clim | IP | Peak council; associated entity $919,667; campaigns [S041, S087] |
+| 13 | Unions | CFMEU WA (C&G) | 3 | Medium | Work | IP | Divisional branch under administration scheme; national return [S104, S105, S073] |
+| 14 | Unions | MUA WA | 3 | Medium | Work; War (Westport) | FS | North Fremantle base; Westport campaign [S055, S073] |
+| 15 | Unions | ETU WA | 3 | Medium | Work | E | Bayswater office; $2,500 gift to the Greens [S062, S073] |
+| 16 | Unions | CPSU/CSA (WA) | 3 | Medium | Work | IP | 16 Jul Solidarity Park rally [S107] |
+| 17 | Unions | NTEU WA and student guilds | 3 | Medium | Edu | IP | 21 Oct march, more than 300 (ABC) [S040] |
+| 18 | Coalitions | FOPWA | 4† | High | Pal; War | IP | Recurring rallies; Aug 2025 peak (WAtoday; organiser 20,000–25,000); 11 Oct ~1,500 (CLAIM) [S110, S111, S031, S043] |
+| 19 | Coalitions | WA Anti-War Collective | 3 | Medium | War; Pal; Prot | IP; FS | Land Forces more than 600 (ABC); "35 organisations" (ABC) [S114, S033] |
+| 20 | Coalitions | Stop AUKUS WA | 2 | Low | War | IP; FS | National Day of Action / Peace Train co-host [S034, S116] |
+| 21 | Coalitions | Peace networks (IPAN, MAPW, Reject AUKUS Rockingham, etc.) | 2 | Low | War | IP; FS | Co-hosts Jul–Oct 2026 [S042, S034, S049, S113] |
+| 22 | Coalitions | Students for Palestine WA and clubs | 2 | Low | Pal; War; FR | IP; FS | 13 Aug more than a thousand (PerthNow); Land Forces co-host [S117, S118, S033] |
+| 23 | Coalitions | Jews for Palestine WA | 1 | Low | Pal | IP | 25 Jul and 15 Nov rallies [S109, S043] |
+| 24 | Coalitions | Unionists for Palestine WA and sector groups | 2 | Low | Pal; Work | IP | Jul and Oct 2026 co-hosts [S049, S109, S032] |
+| 25 | Coalitions | Make Renting Fair WA | 3 | Medium | Hous | SW | 40+ members; rent-cap report; no-grounds outcome [S037, S121] |
+| 26 | Coalitions | Invasion Day Boorloo / Noongar Justice Network | 4† | High | FN; YJ | IP | Recurring rally; 2026 crowd not independently confirmed; Unit 18 advocacy [S124, S125, S126] |
+| 27 | Coalitions | Boorloo Aboriginal Alliance | 3 | Medium | FN | IP | Documented activity and ALSWA membership [S127, S128] |
+| 28 | Climate | Conservation Council of WA | 4 | High | Clim | IP | Revenue $2.486m; Browse submission about 4,000 signatures [S027, S038] |
+| 29 | Climate | Disrupt Burrup Hub | 3 | Medium | Clim | IP; FS | Woodside AGM and resources-event actions [S039, S130] |
+| 30 | Climate | Nuclear Free WA | 2 | Low | Clim; War | IP; FS | Co-hosts; AIS revenue $143,258 [S042, S034, S027] |
+| 31 | Climate | Extinction Rebellion WA | 1 | Low | Clim; War | IP | Land Forces co-host [S033] |
+| 32 | Climate | Grandparents for Climate Action / Voices for Climate | 1 | Low | Clim; War | FS | Peace Train co-host; stated aims [S034, S133] |
+| 33 | Legal | Human Rights Law Centre (WA work) | 3 | Medium | Prot | SW | Letter and Supreme Court proceedings [S135, S030, S134] |
+| 34 | Legal | SCALES | 2 | Low | Prot | FS | Co-counsel [S030, S136] |
+| 35 | Legal | Right to Protest WA | 2 | Low | Prot | IP; FS | Parliament protest; Fremantle training; Land Forces co-host [S058, S033] |
+| 36 | Legal | Environmental Defenders Office (WA work) | 3 | Medium | Prot; Clim | SW | National AIS revenue $17.86m (no WA split); WA protest-law guides [S027, S137, S138] |
+| 37 | Legal | Community Legal WA | 3 | Medium | Hous; Prot (sector) | IP | AIS $1.08m; 8 Oct funding statement [S027, S139] |
+| 38 | Legal | Circle Green Community Legal | 3 | Medium | Hous; Ref; Work | IP | AIS $6.98m; tenancy and humanitarian work [S027, S123, S140] |
+| 39 | Legal | Street Law Centre WA | 2 | Low | Hous | IP | AIS $1.16m [S027, S162] |
+| 40 | Legal | ALSWA | 4 | High | FN; YJ | IP | AIS $24.15m, mostly government [S027, S142] |
+| 41 | Legal | Social Reinvestment WA | 3 | Medium | YJ; FN | W (office) | Unit 18 letter accepted across parties [S143, S144] |
+| 42 | Legal | CARAD | 2 | Low | Ref | IP | AIS $1.62m; April forum [S027, S145] |
+| 43 | Legal | First Nations Deaths in Custody Watch Committee | 1 | Low | FN | none documented | Stated watchdog aim on the organisation site; no 2025–26 activity found there (23 Nov 2026). Evidence of current public activity is limited. [P05-01] |
+| 44 | Hub/media | Boorloo Activist Centre (hub) | 3 | Medium | venue | IP | Shared hub and bookshop; multiple 2025–26 users [S044, S149] |
+| 45 | Hub/media | Green Left | 3 (media, combined) | Medium | events calendar | SW / IP calendar | Main public Perth events calendar [S089, S149] |
+| 46 | Hub/media | Red Flag | (as above) | — | — | SW | Socialist Alternative's paper; WA coverage [S088] |
+| 47 | Hub/media | Partisan | (as above) | — | — | SW | Communist Unity journal; WA coverage [S079, S102] |
 
-*Sources:* ratings come from [S157]. Issue and sub-region entries are drawn from the citations in 7.1–7.8 and 7.13. Ratings in square brackets are the study's assessments for nodes that Ed. 2 did not rate. Labor and Labor Left are context only and are not rated.
+*Sources:* each reach score is an editorial judgement cited to the public evidence in the table. Issue and sub-region entries are drawn from the citations in 7.1–7.8 and 7.13. Labor and Labor Left are context only and are not rated.
 
-† Score 4 is carried from Ed. 2; the 2025–26 crowd counts in this draft are organiser-side or unverified.
+† Score 4 for FOPWA and Invasion Day Boorloo rests on the public record cited in the evidence column, including the August 2025 FOPWA peak [S110, S111] and the recurring Invasion Day rally [S124, S126]. The 2025–26 crowd counts for those nodes in this section are organiser-side or not independently confirmed.
 
 **Summary (descriptive).**
 1. Only the Greens (WA) reach the top of the index on institutional grounds: seats and registration [S022, S026]. The highest-rated non-party nodes are FOPWA (mobilisation), Invasion Day Boorloo (recurring large rally), UnionsWA, CCWA and ALSWA (institutional) [S031, S027].
@@ -433,7 +429,7 @@ The table lists public roles as stated in the sources. It has no biographies or 
 
 ## 7.14 Stated aims, documented sources of strength, and where positions overlap
 
-[KQ6] Part (a) reports what organisations *say* about their own aims, quoted or closely paraphrased and sourced. It does not infer motives. Part (b) lists documented institutional facts. Part (c) sets out issues where left-side groups' stated positions overlap with positions publicly stated by centre-right or non-partisan bodies, with each side sourced. Nothing here is a recommendation.
+[KQ6] Part (a) reports what organisations *say* about their own aims, quoted or closely paraphrased and sourced. It does not infer motives. Part (b) lists documented institutional facts. Part (c) sets out issues where left-side groups' stated positions overlap with positions publicly stated by centre-right or non-partisan bodies, with each side sourced. Part (d) reports national published findings on why people join and stay in unions and in volunteering, and does not infer the motives of members of any organisation named in this section. Part (e) describes what mobilised, as shown by sourced turnout in 7.13. Nothing here is a recommendation.
 
 ### (a) Stated motivations, in the organisations' own terms
 
@@ -488,6 +484,31 @@ Each row records stated positions only, with each side sourced. "Divergence" rec
 | **Clean energy jobs** | UnionsWA reports a WA Clean Energy, Jobs & Industry Plan launched by unions with "business and investors groups, and social and environmental organisations" [S041] | Business and investor participants are not named in the text captured | **Stated joint plan** (per UnionsWA). Participating business bodies were not verified | KQ6; KQ8. Low |
 | **Cost of living; bushfire; local amenity; youth safety (beyond Unit 18)** | — | — | **No paired, sourced statements were found in this lean pass.** This is a gap, not evidence of no overlap | KQ6. — |
 
+### (d) Why people join and stay (published research)
+
+[KQ6] National published findings only. They are not inferences about the members of any organisation named in this section. *Confidence: High for the ABS figures; Medium for the Peetz survey findings (a national study, published in 1998).*
+
+| Finding | Detail | Source | Confidence |
+|---|---|---|---|
+| Union membership rate and tenure | In August 2024, 13.1% of Australian employees (1.6 million) were trade union members in their main job, the first rise in the rate since 2011. Western Australia had the lowest rate (11.8%). Of employees who were members, 66% had been a trade union member for five years or more | ABS, *Trade union membership, August 2024* [P05-02] | High |
+| Why people join or leave unions | In a survey of employees in jobs where union membership was a matter of choice, sympathy towards unions was the most powerful influence on joining, but had little impact on exit, which was more a function of the perceived instrumentality of membership. Satisfaction with union delegates was a key influence on attitudes and membership | David Peetz, "Why Join? Why Stay? Instrumentality, Beliefs, Satisfaction and Individual Decisions on Union Membership," *The Economic and Labour Relations Review* 9, no. 1 (1998) [P05-03] | Medium |
+| Why people volunteer, and why they do not | In 2025, 23% of Australians did unpaid voluntary work through an organisation. The most common reasons were to "Help others or community" (65%) and for "Personal satisfaction or to do something worthwhile" (63%). The main reasons given by people who did not volunteer were "No time" (47%) and "Not interested or no need" (36%) | ABS, *General Social Survey: Summary Results, Australia, 2025* [P05-04] | High |
+
+No published Perth- or organisation-specific survey of why people join the groups named in this section was found in this pass.
+
+### (e) What mobilises (from 7.13 turnout)
+
+[KQ6] Descriptive only. The table ranks dated events in the 7.13 calendar (July–November 2026) by mainstream-reported turnout. Movement-media figures are labelled CLAIM. This part does not infer why people attended, and it does not recommend or target any event or group.
+
+| Date | Event | Mainstream-reported turnout | Issue | Source |
+|---|---|---|---|---|
+| 13 Aug 2026 | "Students Say No to Hanson" walkout, Forrest Place | More than a thousand (PerthNow) | Anti-far-right / education | [S117, S118] |
+| 6 Oct 2026 | Land Forces march, Yagan Square to Elizabeth Quay | More than 600 (ABC); more than 1,000 (Green Left, CLAIM) | Anti-war / protest rights | [S114, S033, S115] |
+| 21 Oct 2026 | March on Parliament against the university merger | More than 300 (ABC) | Higher education | [S040] |
+| 21 Jul 2026 | Protest against Pauline Hanson, Crown Perth | About 80 (ABC); about 50 (6PR) | Anti-far-right | [S081, S082] |
+
+The 11 Oct Global Day for Gaza has an organiser-side figure of about 1,500 (Green Left, CLAIM) and no mainstream count in 7.13 [S031, S032]. The largest turnout cited in Section 7 for 2025–26 is the August 2025 FOPWA peak recorded in 7.5: Forrest Place full (WAtoday); 20,000–25,000 (organiser estimates) [S110, S111], which sits outside the 7.13 July–November 2026 table. Invasion Day is described as one of Perth's largest recurring protests; the 2026 crowd figure was not independently confirmed [S124, S126]. On that 7.13 record, the issues with the largest mainstream-reported 2026 turnouts are anti-far-right protest, the Land Forces / anti-war mobilisation, and the university-merger campaign.
+
 ---
 
 ## Appendix D (left-side): Organisations' published contact points
@@ -526,6 +547,7 @@ Organisations only. Official websites only; no street addresses. No individual's
 | Human Rights Law Centre | hrlc.org.au |
 | Social Reinvestment WA | socialreinvestmentwa.org.au |
 | CARAD | carad.org.au |
+| First Nations Deaths in Custody Watch Committee | deathsincustody.org.au |
 | Green Left; Partisan | greenleft.org.au; partisanmagazine.org |
 
 Websites are as published by each organisation. Reachability is re-checked before publication.
@@ -534,15 +556,18 @@ Websites are as published by each organisation. Reachability is re-checked befor
 
 ## HANDOFF
 - **From:** PERTH-05 Left-Side Landscape Analyst
-- **To:** PERTH-07 Fact-Checker (re-check); PERTH-01 Editor-in-Chief (status). The synced extract of 7.11 and 7.14 remains in `05-left-landscape/7.11-7.14-for-PERTH-04.md` for PERTH-04.
-- **Version:** Version 1.2-draft-PERTH-05-2026-11-16
-- **Status:** ready for re-check
-- **Delivered:** CR-003 fixes to Section 7 (7.1–7.14), Appendix C (left-side) and Appendix D (left-side) in `05-left-landscape/section-7-left-landscape.md`; extract of 7.11 and 7.14 kept in sync in `05-left-landscape/7.11-7.14-for-PERTH-04.md`. `sources/source-log.csv` was not edited (repo rule: only PERTH-07 assigns S-numbers; CR-003 asked PERTH-05 not to edit the log).
-- **Fixes applied (CR-003):** F01–F04 applied in full using R01–R04. F06, F07, F08, F10, F11, F12, F13, F14 (October-extracts label), F15 and F16 applied. F05 partly applied (Wikipedia no longer treated as the primary cite; 7.76% / 7.64% not re-derived from [S005], and CR-004 did not confirm the Greens primary). F09 applied (Rikki Hendon now cited to [S231], the UnionsWA "Our team" page; [S154] no longer used for that claim).
-- **New S-IDs:** none requested. [S231] (UnionsWA "Our team" page, logged by PERTH-07 in 5299858) now cited in 7.9. CR-003 source-notes for S009, S022, S024, S051, S067, S073, S074, S083, S087, S152, S153, S154 and S157 are proposals only and have not been written into the master log.
-- **Key Questions covered:** KQ6 (main, every finding); KQ2 (party standing, elected members, Unit 18 and merger positions); KQ8 (sub-region coverage, venues); KQ1 (renters, Cockburn Sound); KQ7 (protest-law row in 7.14c).
-- **Sources used:** Existing IDs only. Ward percentages and the Balga correction now cite [S009] (reused; PERTH-02). LC seats and AJP totals prefer [S022]. Secret Harbour Greens primary is flagged pending [S005]. No source-log rows were added or amended.
-- **Confidence:** Medium overall. High for registers, seats, the four WAEC ward percentages [S009], and dated mainstream-reported events. Statutory funding remains High only as recorded on the October extracts (OQ-11). Medium for sub-region density and for 7.11 as a labelled editorial assessment. Low for movement-media crowd and membership figures (CLAIM), the unreproduced 10-in-8 total, unverified offices, and the 10-in-8 / Northern-suburbs absence claims beyond what [S009] shows.
-- **Open questions:** OQ-1 (HRLC–SCALES outcome) remains open. OQ-2 (17 / 24 / 31 Oct events) remains open. OQ-3 (mainstream 11 Oct crowd count) remains open; GL ~1,500 stays CLAIM. OQ-4 resolved as to the four ward percentages; the unreproduced 10-in-8 total remains open; Nick Brown / Balga is corrected (F01). OQ-5 (Liberal/Nationals on raising the age; other paired issues) remains open. OQ-6 (business participants in the Clean Energy plan) remains open; that 7.14(c) row stays Low. OQ-7 (FWC reports; ACNC 2025 AIS) remains open. OQ-8 partly resolved: unconfirmed 7.9 roles are marked **unverified** and still need a pre-publication official-page re-check. OQ-9 (social media not read; outer sub-regions may be under-counted) remains open. OQ-10 (Curtin Bentley LGA) remains open; Curtin is no longer placed wholly in Inner Perth. OQ-11 (7.12 statutory totals) remains open; rows labelled as October extracts. OQ-12 (Fremantle SA 0.95%) treated as unresolved: the percentage was dropped; 970 votes retained.
-- **Legitimate-use test:** passed. The section is descriptive only, with no recommendations, tactics, targeting, vulnerability analysis or inferred motives. 7.11 is labelled an Assessment, not a fact table, and is not a basis for targeting. 7.13 is a calendar with no advice. 7.14 is retitled so the heading does not imply motives; 7.14(c) records stated positions only. People appear only in public roles. Appendix D lists organisational contact points only. No "What this means for organisers" box appears in Section 7.
-
+- **To:** PERTH-07 Fact-Checker; PERTH-01 Editor-in-Chief. The synced extract of 7.11 and 7.14 remains in `05-left-landscape/7.11-7.14-for-PERTH-04.md`.
+- **Version:** Version 1.2-draft-PERTH-05-2026-11-23
+- **Status:** PR open, not merged
+- **Delivered:** v1.0 step 2 / CR-009 remaining Section 7 items (issue #2; F02 FNDICWC row; F03 7.11 evidence column; 7.14(d)–(e)) in `05-left-landscape/section-7-left-landscape.md`, with the 7.11/7.14 extract kept in sync. Branch `perth-05/cr-009`. `sources/source-log.csv` was not edited (only PERTH-07 assigns S-numbers). Note 1.18 is unchanged. Reader-facing text has no earlier-edition wording and no bot names.
+- **Key Questions covered:** KQ6 (main, including 7.14(d)–(e)); KQ2 (party standing, elected members, Unit 18 and merger positions); KQ8 (sub-region coverage, venues); KQ1 (renters, Cockburn Sound); KQ7 (protest-law row in 7.14(c)).
+- **Sources used:** Existing master IDs, plus four provisional IDs for PERTH-07 to assign (accessed 23 November 2026, AWST):
+  - **P05-01** First Nations Deaths in Custody Watch Committee, https://www.deathsincustody.org.au/ (About: https://www.deathsincustody.org.au/about/). Replaces S146. HTTP on http://www.deathsincustody.org.au/ returned 500 when checked; HTTPS returned 200. The home page (WP page id 12) was last modified 3 September 2024; dated posts on the site are from 14 January 2020. The home page states the aim of monitoring implementation in WA of the Royal Commission recommendations. No 2025–26 organisational activity was found on the public site.
+  - **P05-02** ABS, *Trade union membership, August 2024*, https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/trade-union-membership/latest-release (released 9 December 2024). Supports the 13.1% / 1.6 million membership rate, first rise since 2011, WA 11.8% (lowest), and 66% of members with tenure of five years or more.
+  - **P05-03** David Peetz, "Why Join? Why Stay? Instrumentality, Beliefs, Satisfaction and Individual Decisions on Union Membership," *The Economic and Labour Relations Review* 9, no. 1 (1998): 123–148, https://doi.org/10.1177/103530469800900106 (Cambridge landing page). Supports the joining/exit findings in 7.14(d). (A previously circulated 2001 / vol. 12 DOI, 10.1177/103530460101200207, resolves to a different article and was not used.)
+  - **P05-04** ABS, *General Social Survey: Summary Results, Australia, 2025*, https://www.abs.gov.au/statistics/people/people-and-communities/general-social-survey-summary-results-australia/latest-release (released 6 May 2026). Supports the 23% volunteering rate and the stated reasons for volunteering and not volunteering.
+  The source log was not edited. S146 and S157 are no longer cited in Section 7. [S024] and [S067] were already removed from Section 7 on main (PR #47).
+- **Confidence:** Medium overall. High for registers, seats, the four WAEC ward percentages [S009], dated mainstream-reported events, and the ABS figures in 7.14(d). Statutory funding remains High only as recorded on the October extracts (OQ-11). Medium for sub-region density, for 7.11 as a labelled editorial assessment, and for the Peetz 1998 findings. Low for movement-media crowd and membership figures (CLAIM), the unreproduced 10-in-8 total, and nodes whose public evidence of current activity is limited (including FNDICWC).
+- **Open questions:** OQ-1 (HRLC–SCALES outcome) remains open. OQ-2 remains open in the form already on main (a Greens first-preference share for Secret Harbour was not re-derived from official WAEC results). OQ-3 (mainstream 11 Oct crowd count) remains open; GL ~1,500 stays CLAIM. OQ-4 resolved as to the four ward percentages; the unreproduced 10-in-8 total remains open. OQ-5 (Liberal/Nationals on raising the age; other paired issues) remains open. OQ-6 (business participants in the Clean Energy plan) remains open; that 7.14(c) row stays Low. OQ-7 (FWC reports; ACNC 2025 AIS) remains open. OQ-8 partly resolved on main: unconfirmed 7.9 roles were removed; a pre-publication official-page re-check of the remaining public-role rows is still prudent. OQ-9 (social media not read; outer sub-regions may be under-counted) remains open. OQ-10 (Curtin Bentley LGA) remains open; Curtin is no longer placed wholly in Inner Perth. OQ-11 (7.12 statutory totals) remains open; rows labelled as October extracts. OQ-12 (Fremantle SA 0.95%) treated as unresolved: the percentage was dropped; 970 votes retained. Assign master S-IDs for P05-01 to P05-04.
+- **Legitimate-use test:** passed. The section is descriptive only, with no recommendations, tactics, targeting, vulnerability analysis or inferred motives. Note 1.18 is unchanged. 7.11 is labelled an Assessment, not a fact table, and is not a basis for targeting; scores without public evidence are marked Low. 7.13 is a calendar with no advice. 7.14(d) reports national published research only and does not infer motives of named groups' members; 7.14(e) ranks sourced turnout only. People appear only in public roles. Appendix D lists organisational contact points only. No "What this means for organisers" box appears in Section 7.
+- **S157 outcomes (each former S157-based reach claim):** the 7.11 index statement, the criteria sentence, the definition of "n.r.", the source line "ratings come from S157", and the footnote that score 4 was carried from an earlier compilation were all removed and replaced with this study's editorial judgement against the stated scale, cited to the public evidence column. The 47 individual reach scores were not deleted. Each score is now cited to public evidence already in 7.1–7.8 and 7.13 (or, for FNDICWC, to P05-01). Former "n.r. [x]" cells (rows 10, 11, 15, 16, 17, 21) are written as the study's score x with evidence. No score was left resting on S157. No score that lacked public support was left above Low.
