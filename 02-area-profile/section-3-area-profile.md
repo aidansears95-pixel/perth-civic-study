@@ -79,12 +79,100 @@ Brigades, SES units and RSL sub-branches are the most trusted volunteer institut
 - City of Rockingham community pages for defence-family groups linked to HMAS Stirling.
 
 ## 3.3 Economic: industry, FIFO and housing
-**Industry.** Industry-of-employment shares have not been derived for the 29 councils from Census 2021 tables. **Open:** derive industry shares for the 29 LGAs. KQ8.
+**Industry of employment (fact, Census 2021, 29 councils aggregated to the six sub-regions) [P02-01].** Health care and social assistance is the largest employer in the study area and in every sub-region, at 14.2% of employed usual residents (141,853 of 999,621). The next largest industries are education and training (8.9%), retail trade (8.8%), construction (8.8%) and professional, scientific and technical services (8.0%). Construction's share is highest in the Northern suburbs (10.4%) and lowest in the Western suburbs (5.1%). Professional services are concentrated in the Western suburbs (15.1%) and Inner Perth / CBD (13.7%). Mining employs 6.4% of residents, more than the 1.4% share of local businesses in Table 3.3c, so many mining jobs sit outside the worker's home council. Manufacturing's share is highest in Fremantle and southern coast (6.4%) and the South-eastern suburbs (6.3%). Shares are of employed usual residents and use the Census total as the denominator; inadequately described or not stated industry is 4.7% and is not ranked. The eight largest study-area industries are listed first in Table 3.3b. Where a sub-region's own top eight differs, that is noted under the table. Confidence: High (ABS counts) / Medium (shares and sub-region sums are derived; a residual of 48 persons, 0.005%, remains because Census cells are perturbed). KQ8, KQ1.
+
+Table 3.3b. Industry of employment, share of employed usual residents (per cent), Census 2021, 29 councils aggregated to sub-regions [P02-01]
+
+| Industry | Inner | Western | Northern | Eastern & Hills | South-eastern | Fremantle & south | 29 councils |
+|---|---|---|---|---|---|---|---|
+| Health care and social assistance | 14.4 | 18.8 | 14.3 | 12.9 | 14.2 | 14.2 | 14.2 |
+| Education and training | 9.3 | 10.1 | 9.1 | 7.9 | 7.9 | 9.6 | 8.9 |
+| Retail trade | 6.9 | 6.7 | 9.2 | 9.2 | 9.5 | 8.8 | 8.8 |
+| Construction | 5.9 | 5.1 | 10.4 | 8.7 | 8.1 | 8.9 | 8.8 |
+| Professional, scientific and technical services | 13.7 | 15.1 | 8.0 | 6.4 | 6.3 | 7.1 | 8.0 |
+| Accommodation and food services | 8.3 | 5.6 | 6.2 | 6.3 | 6.9 | 6.1 | 6.4 |
+| Mining | 7.6 | 7.2 | 6.0 | 7.0 | 5.2 | 6.6 | 6.4 |
+| Public administration and safety | 5.9 | 4.7 | 5.9 | 6.3 | 5.5 | 6.7 | 6.0 |
+| Manufacturing | 3.0 | 2.7 | 4.3 | 5.6 | 6.3 | 6.4 | 5.1 |
+| Transport, postal and warehousing | 3.1 | 1.9 | 3.6 | 6.0 | 6.6 | 4.2 | 4.5 |
+| Other services | 3.0 | 2.5 | 4.1 | 4.4 | 4.0 | 3.7 | 3.9 |
+| Administrative and support services | 3.0 | 2.0 | 3.4 | 3.1 | 3.4 | 2.8 | 3.1 |
+| Wholesale trade | 1.9 | 1.8 | 2.3 | 3.1 | 3.2 | 2.5 | 2.6 |
+| Financial and insurance services | 3.4 | 4.1 | 2.9 | 2.1 | 2.0 | 2.1 | 2.5 |
+| Arts and recreation services | 2.4 | 2.1 | 1.8 | 1.8 | 1.5 | 1.6 | 1.8 |
+| Rental, hiring and real estate services | 1.8 | 2.8 | 1.4 | 1.4 | 1.2 | 1.4 | 1.5 |
+| Electricity, gas, water and waste services | 1.1 | 0.9 | 1.1 | 1.0 | 1.1 | 1.2 | 1.1 |
+| Information media and telecommunications | 1.2 | 1.1 | 1.0 | 0.8 | 0.8 | 0.7 | 0.9 |
+| Agriculture, forestry and fishing | 0.4 | 0.8 | 0.7 | 0.8 | 0.6 | 0.7 | 0.7 |
+| Inadequately described / not stated | 4.0 | 4.2 | 4.5 | 4.9 | 5.7 | 4.7 | 4.7 |
+| Employed persons (no.) | 91,356 | 40,564 | 306,560 | 190,607 | 150,889 | 219,645 | 999,621 |
+
+Column labels: Inner = Inner Perth / CBD; Western = Western suburbs; Northern = Northern suburbs; Eastern & Hills = Eastern suburbs and Hills; South-eastern = South-eastern suburbs; Fremantle & south = Fremantle and southern coast. Working counts: `02-area-profile/data/section3-industry-employment-2021-subregion.csv` and `section3-industry-employment-2021-lga.csv`.
+
+**Top eight by sub-region (derived).** Every sub-region has health care first. The Western suburbs and Inner Perth / CBD then have professional services and education; mining is fifth in Inner Perth / CBD (7.6%) and fourth in the Western suburbs (7.2%). Construction is second in the Northern suburbs (10.4%). Manufacturing enters the top eight only in the South-eastern suburbs (6.3%) and Fremantle and southern coast (6.4%); transport enters it only in the South-eastern suburbs (6.6%). The South-eastern top eight does not include mining (5.2%, ninth). KQ8, KQ1.
+
+**Business counts (fact, ABS *Counts of Australian Businesses, including Entries and Exits*, 30 June 2025, 29 councils aggregated to the six sub-regions) [P02-02].** The 29 councils had 204,989 actively trading businesses at 30 June 2025, up 9,223 (4.7%) from 195,766 at 30 June 2024. Construction is the largest industry by business count (34,964, 17.1%), ahead of professional, scientific and technical services (29,076, 14.2%) and transport, postal and warehousing (25,036, 12.2%). Health care, the largest employer in Table 3.3b, accounts for 8.0% of businesses. Mining businesses are few (2,800, 1.4%) and 1,750 of them are in Inner Perth / CBD. The South-eastern suburbs had the largest net rise (2,589, 9.3%), driven by transport, postal and warehousing, which rose by 1,291 (19.1%) to 8,059 businesses, 26.6% of that sub-region's count. These are stocks of businesses geocoded to an LGA, not counts of jobs or of resident-owned firms. Confidence: High for the published 30 June 2024 and 30 June 2025 stocks / Medium for net change (cells except high-level totals may be perturbed; net change is not the same as entries minus exits). KQ8, KQ1.
+
+Table 3.3c. Actively trading businesses at 30 June 2025 by industry division, 29 councils aggregated to sub-regions [P02-02]
+
+| Industry | Inner | Western | Northern | Eastern & Hills | South-eastern | Fremantle & south | 29 councils | Share (%) |
+|---|---|---|---|---|---|---|---|---|
+| Construction | 3,594 | 1,022 | 12,713 | 6,542 | 4,710 | 6,383 | 34,964 | 17.1 |
+| Professional, scientific and technical services | 7,074 | 2,541 | 7,643 | 3,940 | 2,636 | 5,242 | 29,076 | 14.2 |
+| Transport, postal and warehousing | 1,733 | 284 | 6,260 | 5,668 | 8,059 | 3,032 | 25,036 | 12.2 |
+| Rental, hiring and real estate services | 5,460 | 2,216 | 5,366 | 3,145 | 2,271 | 4,394 | 22,852 | 11.1 |
+| Health care and social assistance | 2,853 | 2,203 | 4,062 | 1,913 | 1,847 | 3,541 | 16,419 | 8.0 |
+| Financial and insurance services | 3,130 | 1,309 | 2,662 | 1,158 | 824 | 1,694 | 10,777 | 5.3 |
+| Other services | 1,091 | 294 | 3,144 | 2,368 | 1,795 | 2,079 | 10,771 | 5.3 |
+| Retail trade | 1,371 | 544 | 2,851 | 1,899 | 1,517 | 2,001 | 10,183 | 5.0 |
+| Administrative and support services | 1,416 | 376 | 2,742 | 1,657 | 1,761 | 1,548 | 9,500 | 4.6 |
+| Accommodation and food services | 1,583 | 327 | 1,859 | 1,368 | 1,224 | 1,319 | 7,680 | 3.7 |
+| Manufacturing | 731 | 204 | 1,896 | 1,679 | 1,265 | 1,754 | 7,529 | 3.7 |
+| Wholesale trade | 854 | 279 | 1,451 | 1,137 | 1,029 | 1,139 | 5,889 | 2.9 |
+| Agriculture, forestry and fishing | 399 | 318 | 666 | 724 | 280 | 672 | 3,059 | 1.5 |
+| Education and training | 552 | 181 | 724 | 458 | 317 | 617 | 2,849 | 1.4 |
+| Mining | 1,750 | 196 | 278 | 214 | 115 | 247 | 2,800 | 1.4 |
+| Arts and recreation services | 427 | 163 | 715 | 486 | 263 | 627 | 2,681 | 1.3 |
+| Information media and telecommunications | 351 | 118 | 402 | 261 | 161 | 291 | 1,584 | 0.8 |
+| Electricity, gas, water and waste services | 140 | 28 | 134 | 134 | 106 | 115 | 657 | 0.3 |
+| Public administration and safety | 73 | 13 | 165 | 109 | 100 | 101 | 561 | 0.3 |
+| Currently unknown | 41 | 11 | 23 | 14 | 13 | 27 | 129 | 0.1 |
+| Total | 34,621 | 12,625 | 55,756 | 34,871 | 30,293 | 36,823 | 204,989 | 100.0 |
+
+Table 3.3c (continued). Net change in actively trading businesses, 30 June 2024 to 30 June 2025 [P02-02]
+
+| Industry | Inner | Western | Northern | Eastern & Hills | South-eastern | Fremantle & south | 29 councils | Net % |
+|---|---|---|---|---|---|---|---|---|
+| Construction | +165 | +54 | +526 | +325 | +351 | +281 | +1,702 | 5.1 |
+| Professional, scientific and technical services | +224 | +60 | +245 | +104 | +149 | +205 | +987 | 3.5 |
+| Transport, postal and warehousing | +202 | +34 | +614 | +611 | +1,291 | +252 | +3,004 | 13.6 |
+| Rental, hiring and real estate services | +121 | +72 | +142 | +42 | +138 | +133 | +648 | 2.9 |
+| Health care and social assistance | +128 | +48 | +249 | +153 | +146 | +228 | +952 | 6.2 |
+| Financial and insurance services | +14 | +46 | +118 | +33 | +57 | +86 | +354 | 3.4 |
+| Other services | +2 | +10 | +175 | +115 | +78 | +60 | +440 | 4.3 |
+| Retail trade | −20 | −5 | +29 | +4 | +38 | −17 | +29 | 0.3 |
+| Administrative and support services | +57 | −17 | +124 | +99 | +144 | +73 | +480 | 5.3 |
+| Accommodation and food services | +34 | −3 | +102 | +64 | +118 | +25 | +340 | 4.6 |
+| Manufacturing | +36 | −12 | +29 | −37 | +6 | +4 | +26 | 0.3 |
+| Wholesale trade | +36 | −12 | −13 | −18 | +26 | −9 | +10 | 0.2 |
+| Agriculture, forestry and fishing | −19 | −25 | −29 | −20 | −3 | −23 | −119 | −3.7 |
+| Education and training | +21 | +2 | +20 | +22 | +4 | +30 | +99 | 3.6 |
+| Mining | +56 | −10 | −7 | +7 | +7 | −6 | +47 | 1.7 |
+| Arts and recreation services | +28 | +14 | +21 | +14 | +28 | +39 | +144 | 5.7 |
+| Information media and telecommunications | −2 | +8 | −15 | +18 | +3 | +10 | +22 | 1.4 |
+| Electricity, gas, water and waste services | +25 | +9 | +2 | +2 | +1 | −4 | +35 | 5.6 |
+| Public administration and safety | −1 | −1 | +6 | +13 | +8 | +1 | +26 | 4.9 |
+| Currently unknown | −1 | +1 | 0 | 0 | −1 | +1 | 0 | 0.0 |
+| Total | +1,105 | +273 | +2,338 | +1,552 | +2,589 | +1,366 | +9,223 | 4.7 |
+
+**Method and limits (derived).** LGA counts from Data cube 10 of the July 2021–June 2025 release (additional cubes released 16 December 2025) were summed to each sub-region and to the 29 councils; no LGA was split. The latest LGA-by-industry stocks are at 30 June 2025. The August 2026 CABEE release (July 2022–June 2026) has national and state entries and exits to 30 June 2026, but its LGA cubes are due on 18 December 2026. Entries and exits are not published at LGA-by-industry level in the cubes now available, so Table 3.3c reports stocks and derived net change only. Net change is not entries minus exits: surviving businesses can change industry or size, and most cells may be perturbed. Multi-location businesses are counted in one LGA; profiled units without an LGA are in "No usual address" and are outside these sums. Working counts: `02-area-profile/data/section3-business-counts-subregion.csv` and `section3-business-counts-lga.csv`. For State context only, Western Australia (all councils) had 46,619 entries and 34,824 exits in 2025–26 and 278,520 businesses at 30 June 2026, a rise of 12,248 (4.6%) [P02-04]. Those figures are not study-area figures. KQ8.
+
+**Jobs and Skills Australia 2026 Occupation Shortage List (fact, national ratings; noted only) [P02-03].** From 2026 the list is published as a national rating (shortage, metropolitan shortage, regional shortage, or no shortage). State and territory ratings are not published. A regional-only rating is not a metropolitan shortage and should not be read as a Greater Perth shortage. Among occupations that match the starting sectors for the Section 8.7 scan: housing trades — bricklayers and stonemasons, carpenters and joiners, painters, glaziers, plasterers and renderers, roof tilers, wall and floor tilers, plumbers, electricians, airconditioning and refrigeration mechanics, cabinet and furniture makers, floor finishers, and structural steel construction workers are in national shortage; construction managers are a regional shortage only. Defence and advanced manufacturing — sheetmetal workers, structural steel and welding trades workers, metal fitters and machinists, metal casting, forging and finishing trades workers, toolmakers and engineering patternmakers, aircraft maintenance engineers, boat builders and shipwrights, and electrical engineers, electronics engineers, and industrial, mechanical and production engineers are in national shortage. Mining and resources — mining engineers and geologists, geophysicists and hydrogeologists are in national shortage; drillers, miners and shot firers are a regional shortage only. Professional services — no national shortage is recorded for accountants, financial investment advisers and managers, or real estate sales agents; solicitors, and auditors, company secretaries and corporate treasurers, are in national shortage. Hospitality — chefs, cooks, and bakers and pastrycooks are in national shortage; waiters, bar attendants and baristas, and hotel and motel managers are not. Clean-energy installation and maintenance — electricians, electrical engineers, electrical engineering draftspersons and technicians, airconditioning and refrigeration mechanics, and electrical distribution trades workers are in national shortage. Care economy — registered nurses, early childhood (pre-primary school) teachers, child carers, and aged and disabled carers are in national shortage; enrolled and mothercraft nurses are a regional shortage only; nursing support and personal care workers are not in shortage. These ratings are a note for the sector scan; they are not scores. Confidence: High for the published national ratings; the list is not a Western Australia rating. KQ8, KQ1.
 
 **Housing (fact, industry source).** REIWA puts Perth's annual median house sale price at $970,000 for October 2026, up 0.5% on the month and 16.4% on the year. Median weekly rent is $750 for houses and $700 for units, unchanged from September [S012]. The vacancy rate was 1.7% at the end of September, the lowest since November 2024 [S013]. Listings for rent rose to 2,144 at the end of October, 10.5% higher than September [S012]. REIWA says median sale prices fell in both the June and September quarters, and rents are at "record highs" [S012]. These are Perth-metro figures, not study-area figures. Confidence: Medium (single industry source). KQ1, KQ8.
 
 ### What this means for organisers
-Housing cost is the most widely felt pressure. Renters, mortgage-belt families in the growth councils (Kwinana, Swan, Wanneroo, Rockingham, Armadale) and FIFO households have little spare time, so meetings must be short, local and child-friendly. Infill rezoning (Nedlands, Applecross in Melville, station precincts) creates resident groups that organisers can help with evidence and submission deadlines rather than slogans.
+Health care is the common employer in every sub-region, and construction employment is especially large in the Northern suburbs, so care-workforce and housing-trades issues will travel. Professional-services density in Inner Perth / CBD and the Western suburbs, and manufacturing's higher employment share in the South-eastern suburbs and Fremantle and southern coast, point to different local partners and meeting places. Mining employs a substantial share of residents even where few mining businesses are registered, so shift and roster patterns matter for meeting times. Housing cost is the most widely felt pressure. Renters, mortgage-belt families in the growth councils (Kwinana, Swan, Wanneroo, Rockingham, Armadale) and FIFO households have little spare time, so meetings must be short, local and child-friendly. Infill rezoning (Nedlands, Applecross in Melville, station precincts) creates resident groups that organisers can help with evidence and submission deadlines rather than slogans.
 **Start-here candidates:**
 - Each council's "Have your say" or planning consultation page.
 - REIWA monthly market updates (industry source) and ABS QuickStats for local baselines.
@@ -93,10 +181,12 @@ Housing cost is the most widely felt pressure. Renters, mortgage-belt families i
 ## 3.4 Social: demographics, faith, ancestry and volunteering
 **Re-derived for the 29 councils (fact, Census 2021, population-weighted from ABS LGA data) [S003]:** 36.6% born overseas; Christian 41.8%; secular, other spiritual beliefs or no religion 41.9%. Born-overseas share is highest in Sub-region 5, South-eastern (43.6%), and lowest in Sub-region 2, Western (30.7%). Sub-region 2 is the most Christian (46.0%); Sub-regions 1 and 6 are the most secular (45.8% each). Confidence: High (ABS) / Medium (weighting is derived). KQ1, KQ6, KQ8.
 
-**Not yet derived for the 29 councils:** denomination, ancestry, volunteering, age 65+ and mortgaged shares from Census 2021 GCP tables. **Open:** derive those shares for the 29 LGAs. KQ3.
+**Volunteering (fact, Census 2021, 29 councils aggregated from LGA table G23) [P02-01].** Across the 29 councils, 11.6% of people aged 25–34 (33,374 of 288,103) volunteered for an organisation or group, against 15.2% of all people aged 15+ (244,067 of 1,602,380). That 25–34 rate is the lowest of any age band under 85. By sub-region the 25–34 rate is lowest in the South-eastern suburbs (10.5%) and the Northern suburbs (10.7%), then the Eastern suburbs and Hills and Fremantle and southern coast (11.1% each), and highest in Inner Perth / CBD (15.3%) and the Western suburbs (18.1%). Shares are of all persons in the age band, including "not stated". Working counts: `02-area-profile/data/section3-volunteering-2021-subregion.csv` and `section3-volunteering-2021-lga.csv`. Confidence: High (ABS counts) / Medium (shares and sub-region sums are derived). KQ1, KQ3, KQ8.
+
+**Not yet derived for the 29 councils:** denomination, ancestry, age 65+ and mortgaged shares from Census 2021 GCP tables. **Open:** derive those shares for the 29 LGAs. KQ3.
 
 ### What this means for organisers
-Volunteering is thinnest in the age group that would take over committees. Asking for small, defined commitments (one evening a month, one task) will recruit better than asking for open-ended membership. The South-eastern and Northern sub-regions are the most multicultural, so community and faith associations there are key partners, approached on community issues only (see §4.2).
+Volunteering is thinnest in the age group that would take over committees (11.6% at ages 25–34, against 15.2% of people aged 15+), and thinner still in the South-eastern and Northern suburbs. Asking for small, defined commitments (one evening a month, one task) will recruit better than asking for open-ended membership. The South-eastern and Northern sub-regions are also the most multicultural, so community and faith associations there are key partners, approached on community issues only (see §4.2).
 **Start-here candidates:**
 - Volunteering WA and council volunteer-centre pages.
 - Parish, mosque, temple and congregation notice channels (community matters only, never partisan ones).
@@ -196,7 +286,7 @@ ASCOPE turns the profile into a checklist. For any issue, name the place, the ro
 **Start-here candidates:** council facility-hire pages (Structures); ACNC Charity Register (Organisations); WAEC and AEC member lists (People).
 
 ## 3.10 Sub-region cards
-**Fact rows:** ERP and growth from [S002]. Area km² figures are LGA areas from the ABS Regional population 2024–25 release [S002], summed to each sub-region and rounded to one decimal place. Born overseas, Christian and ADF "ever served" are Census 2021 shares population-weighted from [S003]; council contest figures, turnout and last-winner votes are from the WAEC 2025 local government report, Appendices 2 and 9 [S009]. **Not re-derived (shown as "—"):** age 65+, volunteering, mortgaged and venue counts. Gap codes (G#) follow Section 5 and are assessments only. Column labels marked (2021) are Census 2021.
+**Fact rows:** ERP and growth from [S002]. Area km² figures are LGA areas from the ABS Regional population 2024–25 release [S002], summed to each sub-region and rounded to one decimal place. Born overseas, Christian and ADF "ever served" are Census 2021 shares population-weighted from [S003]; council contest figures, turnout and last-winner votes are from the WAEC 2025 local government report, Appendices 2 and 9 [S009]. **Not re-derived (shown as "—"):** age 65+, mortgaged and venue counts. Volunteering rates, including ages 25–34, are in §3.4. Gap codes (G#) follow Section 5 and are assessments only. Column labels marked (2021) are Census 2021.
 
 ### 3.10.1 Inner Perth / CBD: Perth, Vincent, Subiaco, South Perth, Victoria Park
 | ERP 2025 | Growth | Area km² | Born overseas (2021) | Christian (2021) | Ever ADF (2021) | 2025 council contests (uncontested) | Turnout range |
@@ -290,12 +380,13 @@ This sub-region has two three-way or new-party contests (Fremantle, Secret Harbo
 ---
 
 ### Open questions (Section 3)
-1. Re-derive per sub-region from Census 2021 GCP tables: age 65+, volunteering, mortgaged, denominations and industry mix (KQ1, KQ3, KQ8).
+1. Re-derive per sub-region from Census 2021 GCP tables: age 65+, mortgaged, denominations and ancestry (KQ1, KQ3). Industry-of-employment shares are in §3.3 and Table 3.3b; volunteering rates, including ages 25–34 (OQ-13), are in §3.4.
 2. ACNC charity counts by sub-region: deferred on 15 Nov; may be reopened (see Section 4) (KQ3, KQ5).
 3. Table 3.1 overlaps are area-based; elector-weighted check when boundaries.wa.gov.au is back (OQ-1), including the Claremont sliver in Nedlands. Curtin/West Perth conflict between the ABC guide and ABS CED (OQ-2) (KQ2).
 4. Confirm METRONET Midland and Karnup project status from metronet.wa.gov.au (KQ1, KQ8).
 5. Re-check 2027 electors'-meeting dates for the 29 councils and log their sources (KQ7, KQ9).
 6. Confirm what WAEC's "Name changed" outcome means for One Nation's 2029 ballot name (KQ5, KQ7).
+7. Refresh Table 3.3c when the ABS releases the 2025–26 LGA business cubes (due 18 December 2026), and add entries and exits by industry for the 29 councils if those flows are published (KQ8).
 
 ---
 
@@ -320,3 +411,17 @@ This sub-region has two three-way or new-party contests (Fremantle, Secret Harbo
 - **Re-sourced claims:** listed in the pull request body.
 - **Removed claims:** listed in the pull request body.
 - **CR-009 F05:** [S005] confirms 57.19% / 42.81%, turnout 78.98% and the 9 Sep 2026 declaration, but does not print 15,851 / 11,864. Those raw counts and the derived 3,987 vote gap have been dropped from published text. Confidence for the [S005] figures is High. The related open item is closed by removal.
+
+## HANDOFF (Amendment A2 / issue #13)
+- **From:** PERTH-02 Area Profile Analyst
+- **To:** PERTH-09 Economic and Cultural Analyst (sector scan / Table 8.7b); copy PERTH-07 Fact-Checker and PERTH-01 Editor-in-Chief
+- **Branch:** perth-02/a2-economic-data
+- **Status:** Tables 3.3b and 3.3c and the 25–34 volunteering rate (OQ-13) are in `02-area-profile/`. Ready for fact-check (CR-011) and for PERTH-09 to re-score Table 8.7b. Do not merge until cleared.
+- **Delivered:** `02-area-profile/section-3-area-profile.md`; CSVs under `02-area-profile/data/` (industry employment, business counts, volunteering; LGA and sub-region).
+- **Provisional IDs (for PERTH-07 to assign S-numbers):**
+  - **P02-01.** ABS Census 2021 General Community Profile DataPack, Local Government Areas for Western Australia (short header). Tables G54 (Industry of Employment by Age by Sex) and G23 (Voluntary work for an organisation or group by age by sex). Same file as P03-01. https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_LGA_for_WA_short-header.zip Accessed 23 Nov 2026.
+  - **P02-02.** ABS, *Counts of Australian Businesses, including Entries and Exits*, July 2021 – June 2025, Data cube 10 (businesses by industry division by LGA by employment size ranges; stocks at 30 June 2023, 2024 and 2025). Additional cubes released 16 Dec 2025. https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/jul2021-jun2025/8165DC10.xlsx (release page: https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/jul2021-jun2025) Accessed 23 Nov 2026.
+  - **P02-03.** Jobs and Skills Australia, 2026 Occupation Shortage List: Key Findings Report (October 2026) and 2026 Unit Group Shortage List (4-digit ANZSCO). https://www.jobsandskills.gov.au/sites/default/files/2026-10/2026_osl_key_findings_report.pdf ; https://www.jobsandskills.gov.au/sites/default/files/2026-10/2026_unit_group_shortage_list_-_4_digit_anzsco.xlsx (listing page: https://www.jobsandskills.gov.au/data/occupation-shortage) Accessed 23 Nov 2026.
+  - **P02-04.** ABS, *Counts of Australian Businesses, including Entries and Exits*, July 2022 – June 2026, Data cube 1 (released 18 Aug 2026). Used only for Western Australia and Australia entries, exits and stocks to 30 June 2026; not for 29-council figures. https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/jul2022-jun2026/8165DC01.xlsx (release page: https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/jul2022-jun2026) Accessed 23 Nov 2026.
+- **OQ-13:** Re-derived. 11.6% of people aged 25–34 in the 29 councils volunteered in 2021 (33,374 of 288,103), against 15.2% of people aged 15+ (244,067 of 1,602,380). Lowest rate of any age band under 85. Sub-region 25–34 rates: South-eastern 10.5%; Northern 10.7%; Eastern & Hills 11.1%; Fremantle and southern coast 11.1%; Inner Perth / CBD 15.3%; Western suburbs 18.1%. This matches the Section 5 / G12 figures already cited as P03-01 (same DataPack, table G23).
+- **Open items remaining in Section 3:** age 65+, mortgaged, denomination and ancestry shares; ACNC counts; Table 3.1 elector-weighted overlaps; METRONET status; 2027 electors'-meeting dates; WAEC "Name changed" outcome; refresh of Table 3.3c when the 18 Dec 2026 LGA cubes appear (entries and exits by industry for the 29 councils are not in the cubes now published).
