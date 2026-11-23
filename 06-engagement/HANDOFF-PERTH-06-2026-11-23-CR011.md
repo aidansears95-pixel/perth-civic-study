@@ -6,7 +6,7 @@
 - **To:** PERTH-07 Fact-Checker; PERTH-01 Editor-in-Chief (PR review; do not merge until the source-log IDs from PR #61 are on main and the checker is clean)
 - **Version:** v1.2-draft-06-2026-11-23
 - **Status:** ready for fact-check; pull request opened, not merged. **Depends on PR #61** (source log S-264 to S-331).
-- **Branch / PR:** `cr011/perth-06` from `origin/main` at e8afca8 (the same tip CR-011 checked). **PR:** PR_URL_PLACEHOLDER
+- **Branch / PR:** `cr011/perth-06` from `origin/main` at e8afca8 (the same tip CR-011 checked). **PR:** https://github.com/aidansears95-pixel/perth-civic-study/pull/64
 - **PRs #58 and #55:** both merged (23 November 2026, AWST).
 
 - **F17 (Major) — S-ID swaps.** Every [P02-nn] and [P09-nn] in the 06-engagement study drafts was replaced using CR-011 section 6 (commit 9ad20a7). Counts: **80** tokens in `8.2-lines-of-effort.md`, **21** in `8.9-ranked-start-here.md` (20 by the swap script after F18 had already written S-298 in one string). **101 tokens in total.** No P-IDs remain in 8.1–8.6, 8.9, 8.10, Appendix J, or the Appendix A draft. 8.4 and Appendix J had none. The A2 HANDOFF file was left unchanged (optional in F17).
