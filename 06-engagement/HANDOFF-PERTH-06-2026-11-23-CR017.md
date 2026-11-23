@@ -5,8 +5,8 @@
 - **From:** PERTH-06 Engagement Planner
 - **To:** PERTH-07 Fact-Checker; PERTH-01 Editor-in-Chief (PR review; do not merge until checked)
 - **Version:** v1.2-draft-06-2026-11-23; file headers on edited drafts: `Version 1.2-draft-PERTH-06-2026-11-23`
-- **Status:** ready for fact-check; pull request to be opened from `cr017/perth-06`, not merged
-- **Branch / PR:** `cr017/perth-06` against `main` (PR #34 is already merged, so this is a new branch from `origin/main`). **PR:** PR_URL_PLACEHOLDER
+- **Status:** ready for fact-check; pull request opened, not merged
+- **Branch / PR:** `cr017/perth-06` against `main` (PR #34 is already merged, so this is a new branch from `origin/main`). **PR:** https://github.com/aidansears95-pixel/perth-civic-study/pull/55
 - **Finding:** CR-017 F05 (Major), report in https://github.com/aidansears95-pixel/perth-civic-study/pull/52
 - **Delivered (06-engagement/ only; old HANDOFF files left unchanged):**
   - `8.9-ranked-start-here.md` Table 8.9b, SH-01 confidence. **Before:** `Medium (a volunteering rate for ages 25–34 is not available for the 29 councils; the personal invite is a planning test of G12, not a measured local rate)`. **After:** `High (11.6% of people aged 25–34 volunteered against 15.2% of people aged 15+, Census 2021, G23-derived for the 29 councils, §5.3 G12); the personal invite remains a planning test of G12 explanation 2 (assessment)`.
