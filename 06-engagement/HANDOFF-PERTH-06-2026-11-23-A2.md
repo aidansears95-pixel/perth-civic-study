@@ -6,7 +6,7 @@
 - **To:** PERTH-07 Fact-Checker; PERTH-01 Editor-in-Chief (PR review and later draft-03 assembly; do not merge until checked); PERTH-08 Visual Producer (Figure 8.1: no redraw)
 - **Version:** v1.2-draft-06-2026-11-23; file headers on edited drafts: `Version 1.2-draft-PERTH-06-2026-11-23`
 - **Status:** ready for fact-check; pull request opened against main, not merged
-- **Branch / PR:** `a2/perth-06` from `origin/main`. **PR:** PR_URL_PLACEHOLDER
+- **Branch / PR:** `a2/perth-06` from `origin/main`. **PR:** https://github.com/aidansears95-pixel/perth-civic-study/pull/58
 - **Depends on:** issue #13 and open pull request #50 (Tables 3.3b and 3.3c). Sub-region cells are marked pending those tables. This PR must not be treated as settling "best sub-region".
 - **Sources used:** the A2 parts in `09-economic-cultural/v1.2-draft-09-2026-11-22.md` (merged #42, plus the grants map from merged #49). Citations follow those sections: existing master IDs ([S002][S012][S013][S167][S169][S219][S221][S222][S223][S225][S226][S232][S235] and others already in 8.2/8.8) and provisional P09-nn IDs still awaiting CR-011 assignment. Source log not edited.
 - **Delivered (06-engagement/ only):**
