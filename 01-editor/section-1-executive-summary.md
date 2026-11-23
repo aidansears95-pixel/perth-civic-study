@@ -71,7 +71,7 @@ Open, monitoring and resolved questions are listed in Appendix I, issued on 16 N
 
 The High-impact open items in that register are:
 
-- **OQ-01.** Secret Harbour by-election vote counts remain listed as an open item (Appendix I) [S005].
+- **OQ-01.** Secret Harbour by-election vote counts are now cited to the WAEC results page (15,851 to 11,864) [S260]; the Appendix I row is left as issued.
 - **OQ-13.** The volunteering rate for ages 25–34 behind G12 is reported in Section 5 (Section 8.9).
 - **OQ-16.** ACNC charity, P&C, shed and thin-board counts for the 29 councils and six sub-regions remain deferred (Sections 4 and 5).
 - **OQ-28.** Section 7.12 statutory funding totals were not re-derived this pass; the rows are labelled as recorded on the October extracts (Section 7.12).

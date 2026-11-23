@@ -44,11 +44,11 @@ A combined grade is written as a letter and a number (for example A1, B3). Offic
 
 **Claim confidence.** High, Medium and Low are applied to claims, not to sources. High is used where a figure has been independently confirmed or re-derived from a primary official source. Medium is used where a claim is consistent with the sources but has not been fully re-derived, rests on a secondary report, or is a labelled Assessment. Low is used for unverified or otherwise flagged items, including claims not yet confirmed on an original public source.
 
-A section may carry mixed confidence. For example, Secret Harbour percentages, turnout and the 9 September 2026 declaration are treated as holding on [S005] at High confidence. The raw two-candidate-preferred counts are not in that media release and were dropped from published Section 3 and Appendix B (PR #38). An official results landing page is now logged as [S260]; the counts were not extracted from the Commission's JavaScript results app on 23 November 2026, so they are not yet restored as High-confidence figures. OQ-01 remains in Appendix I, which is unchanged (decision of 23 November 2026).
+A section may carry mixed confidence. For example, Secret Harbour percentages, turnout and the 9 September 2026 declaration are treated as holding on [S005] at High confidence. The raw two-candidate-preferred counts are not in that media release; they are cited instead to the Commission's official results page [S260] (15,851 to 11,864, a margin of 3,987), confirmed on 23 November 2026. OQ-01 remains in Appendix I, which is unchanged (decision of 23 November 2026).
 
 **Source-log fields.** Each row in `sources/source-log.csv` carries: `id`, `title`, `publisher`, `url`, `date_published`, `date_accessed`, `reliability`, `credibility`, `used_in`, `added_by` and `notes`.
 
-**S-number rules.** S-numbers are assigned centrally in one master source log. The log for this edition runs S001–S260.
+**S-number rules.** S-numbers are assigned centrally in one master source log. The log for this edition runs S001–S263.
 
 Duplicates are flagged rather than deleted: S220 is marked "DUPLICATE of S169 — do not cite; use [S169]"; S168 is the same ACNC dataset as S063 and either may be cited. Provisional IDs (for example P01-nn, P04-nn, P06-nn) are replaced by master S-IDs before publication. Citations in the study use only logged `[Snnn]` IDs; S220 is not cited as a source.
 
@@ -111,7 +111,7 @@ The decision on those three entities is as stated in E-D2: give only the entity 
 
 Open, monitoring and resolved questions are recorded in Appendix I (`07-fact-check/appendix-I-open-questions.md`). This appendix does not restate that register.
 
-The High-impact items listed in Appendix I at issue of this appendix remain OQ-01, OQ-13, OQ-16 and OQ-28, and the High-impact monitoring item remains OQ-20 (later stages of Bill No. 79, [S237]). Appendix I itself is unchanged (decision of 23 November 2026). Two of those register rows are now stale relative to the checked sections: the G12 25–34 volunteering rate has been re-derived for the 29 councils from Census 2021 G23 (11.6% against 15.2%) [S244], and the Secret Harbour raw vote counts were dropped from published Section 3 and Appendix B, with an official results page logged as [S260] but not yet used to restore the counts. OQ-16 (deferred 29-council ACNC counts) and OQ-28 (Section 7.12 October extracts) are unchanged.
+The High-impact items listed in Appendix I at issue of this appendix remain OQ-01, OQ-13, OQ-16 and OQ-28, and the High-impact monitoring item remains OQ-20 (later stages of Bill No. 79, [S237]). Appendix I itself is unchanged (decision of 23 November 2026). Two of those register rows are now stale relative to the checked sections: the G12 25–34 volunteering rate has been re-derived for the 29 councils from Census 2021 G23 (11.6% against 15.2%) [S244], and the Secret Harbour vote counts are now cited to the official results page [S260] in Section 3 and Appendix B. OQ-16 (deferred 29-council ACNC counts) and OQ-28 (Section 7.12 October extracts) are unchanged.
 
 Remaining method limitations include items still flagged Low or unverified in the cleared sections, area-based (not elector-weighted) district-to-LGA overlaps (OQ-03), and source-log housekeeping still open in Appendix I (including OQ-31 and the S041 dated-page recites, OQ-32).
 
@@ -119,7 +119,7 @@ This issue of Appendix E resolves OQ-61 in that register. OQ-19 (further figures
 
 ## E.7 Source list
 
-The published sources for this edition are recorded in the master source log (`sources/source-log.csv`), which now runs S001–S260, except S020 and S021, which are withdrawn and are not cited. Those two rows are kept in the log and are not renumbered. A `notes` field records the withdrawal and other log housekeeping. S244–S258 are the master IDs assigned from P03-01 to P03-15; S259 and S260 were added in CR-017. Citations in published Section 5 still use the provisional P03 IDs until that swap is applied.
+The published sources for this edition are recorded in the master source log (`sources/source-log.csv`), which now runs S001–S263, except S020 and S021, which are withdrawn and are not cited. Those two rows are kept in the log and are not renumbered. A `notes` field records the withdrawal and other log housekeeping. S244–S258 are the master IDs assigned from P03-01 to P03-15; S259 and S260 were added in CR-017. Citations in published Section 5 still use the provisional P03 IDs until that swap is applied.
 
 Titles used in the published edition omit any edition history of this study. Titles of other works that use an edition number of their own are unchanged: for example *Structured Analytic Techniques for Intelligence Analysis*, 3rd ed. [S241], and the ABS ASGS Edition 3 boundary files [S242] and Commonwealth Electoral Divisions [S174]. S016 is a media report replaced by [S015].
 
