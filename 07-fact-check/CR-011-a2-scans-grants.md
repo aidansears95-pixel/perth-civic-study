@@ -175,6 +175,85 @@ All 16 pass: each is lawful, public, open to all, aimed at no group, carries no 
 
 Verified by the coordinator, not re-run by PERTH-07, as instructed.
 
+## 4c. Owner fix PRs #63, #64 and #65 (re-check, 23 Nov 2026, 20:55 AWST)
+
+**Method.**
+- **S-ID swaps:** each PR's files were compared with `main` (`e8afca8`) after applying the Section 6 P→S mapping to main's text. Any remaining difference is a non-mechanical edit, and each one was matched to its fix.
+- **Specified wording:** every replacement string in Section 5 was text-matched in the PR file.
+- **Tables 8.7b and 8.8b:** all score, total and order cells were diffed row by row.
+- **Checker:** `check_study.py` was run on each PR's changed files, with this PR's (#61) `sources/source-log.csv` copied in.
+
+| PR | Owner | Head checked | Verdict |
+|---|---|---|---|
+| #63 (`perth-09/cr-011-fixes`) | PERTH-09 | `9edfe1d` | **CLEARED** (F01–F12; CR-014 note) |
+| #64 (`cr011/perth-06`) | PERTH-06 | `590dd8e` (after `6a34e45`, `c0a3a0d`, `a6a337b`, `c739d57`, `16ff1ef`) | **CLEARED** (F17, F18, the [S244] row, the [S274] clauses, F25 in 8.10) |
+| #65 (PERTH-03) | PERTH-03 | `a0bb937` (after `9126c19`) | **CLEARED** (F25 in Section 5) |
+
+All three PRs give `check_study.py` **0 errors, 0 warnings** against #61's source log:
+- #63: two files;
+- #64: four files, excluding the HANDOFF;
+- #65: one file.
+
+They depend on #61 for S264–S331, so **#61 must merge first**.
+
+**#63, PERTH-09: CLEARED.**
+- **F01:** both specified texts are present verbatim. The 8.7 paragraph cites [S280] and [S280][S330]. Open question 8 is resolved, citing [S280][S330].
+- **F02:**
+  - On main the 22 Nov file has 353 P02/P09 tokens. All were swapped exactly as in Section 6, and no stray change was found.
+  - No [P09-nn] or [P02-nn] citation remains. The only P-ID strings left are in two HANDOFF record lines, which describe the mapping and are not citations.
+  - The CSRFF paragraph in the 15 Nov file now cites [S225].
+- **F03:** the Timing, Source ([S224][S225][S331]) and Confidence cells, and the 2–5 year clause, are verbatim.
+- **F04:** verbatim, including "(assessment, Low)".
+- **F05:** verbatim.
+- **F06:** both bullets are verbatim and cite [S275]. The HANDOFF date reads 20 Jul 2023, which matches S275's publication date.
+- **F07:** verbatim, citing [S325].
+- **F08:** grants start-here 1 is verbatim (minor equipment, with the Gosnells exclusions), and the political-activity rule adds [S316].
+- **Note 1.18, re-applied to grants #1:** it passes. The step is a council small grant for a minor equipment item for an open residents' forum, by an incorporated body, through a published process. It states the funder's exclusions for venue hire and for political campaigns or lobbying, and it targets no group. The CR-011 Section 3.4 condition is met.
+- **F09:** the HANDOFF list points to https://frrr.org.au/funding/ (S329). Row P6 is unchanged.
+- **F10:** verbatim.
+- **F11:** verbatim.
+- **F12:** all four edits are made. The old "not yet fact-checked" phrases survive only in dated HANDOFF history lines, as a record.
+- **Tables 8.7b and 8.8b:** all 11 and 9 rows are identical to main in every score, total and order cell. No score, total or rank changed.
+- **CR-014 note (15 Nov HANDOFF Confidence line):** the withdrawn 39-LGA venue and charity counts are removed from the High list. They are recorded as "withdrawn (Section 4) and … not available for the 29 councils; they carry no confidence rating and are not used". That is consistent with CR-014. No study text changed beyond the [S225] swap.
+
+**#64, PERTH-06: CLEARED** at head `590dd8e`.
+- **F17:**
+  - On main there are 80 P tokens in 8.2 and 21 in 8.9, 101 in all. All are swapped exactly per Section 6, and no P-ID remains.
+  - Section 5's "28 in 8.2, 17 in 8.9" counted distinct IDs; 101 is the token count. Both are right.
+  - The doubled [S265][S012][S265] in Table 8.2a is collapsed to [S265][S012].
+- **F18:**
+  - The 8.9.5 item reads "MP nominations close at 5:00pm AEDT (2:00pm AWST) on 30 November 2026 (official programme page, read 23 November 2026)".
+  - The top-five note reads "MP nominations close 5:00pm AEDT, 2:00pm AWST, on 30 November 2026 [S298]".
+  - Writing "5:00pm" for "5pm" is acceptable.
+- **Appendix A draft:** the SH-01 confidence row now carries [S244].
+- **8.2.1 (16ff1ef):** "The 2025–26 LGA business counts are due on 18 December 2026 [S274]". The preceding sentence keeps [S244][S264] for the released Tables 3.3b and 3.3c (counts to June 2025).
+- **8.9.5 (590dd8e):** "…business counts are released (due 18 December 2026) [S274]". This replaces [S264].
+- **F25, 8.10 line 47 (c739d57):** "not re-read for v1.2" now reads "not re-read for this edition".
+- **Nothing else changed** apart from the HANDOFF file.
+
+**#65, PERTH-03: CLEARED** at head `a0bb937`. Only `03-gap-analysis/section-5-gap-analysis.md` changed, with four lines and nothing else:
+- line 45: "Section 6 v1.2 uses" → "Section 6 uses";
+- line 285: "Section 6.9 v1.2 uses" → "Section 6.9 uses";
+- line 312: "Section 6.9 v1.2" → "Section 6.9";
+- line 366, OQ 10: "Should v1.2 adopt" → "Should the study adopt".
+
+No "v1.2" remains in the file.
+
+**"v1.2" in the published edition.** I grepped the assembled draft-02 in #60 (head `5c97dce`; built from `e8afca8`, so before #64 and #65). There are nine hits:
+
+| draft-02 line | Source file : line | Owner | Text | Status |
+|---|---|---|---|---|
+| 917 | `03-gap-analysis/section-5-gap-analysis.md:45` | PERTH-03 | "Section 6 v1.2 uses…" | Fixed in #65 |
+| 1163 | same file `:285` | PERTH-03 | "Section 6.9 v1.2 uses…" | Fixed in #65 |
+| 1190 | same file `:312` | PERTH-03 | "Section 6.9 v1.2 (strong resources…" | Fixed in #65 |
+| 3207 | `06-engagement/8.10-protecting-the-network.md:47` | PERTH-06 | "not re-read for v1.2" | Fixed in #64 |
+| 4242 | `07-fact-check/appendix-I-open-questions.md:42` (OQ-22) | PERTH-01 | "not logged in the v1.2 source log" | **Open** (F25; Appendix I) |
+| 4243 | same file `:43` (OQ-23) | PERTH-01 | "not re-read for v1.2" | **Open** (F25; Appendix I) |
+| 1238 | `04-right-network/v1.2-draft-04-2026-11-15.md:10` | PERTH-04 | "AEC annual-return CSVs already held at `/workspace/area-study/v1.2/right-evidence/aec/`" | **Open (F26):** a working-folder path, not an edition label, but it shows "v1.2" and an internal path in published text |
+| 4095 | `01-editor/appendix-F.md:46` | PERTH-01 | "AEC CSVs: `/workspace/area-study/v1.2/right-evidence/aec/`" | **Open (F27):** same path |
+
+Section 5 line 366 (OQ 10) does not reach draft-02, and it is fixed in #65 anyway. The draft-02 file name (`…v1.2-draft-02…`) is a build file name, not published text. The title reads "First edition".
+
 ## 5. Fixes
 
 Severity: Major = must fix before publication; Minor = fix at next edit. Replacement wording is exact. Citations already use the new S-IDs.
@@ -251,6 +330,10 @@ Severity: Major = must fix before publication; Minor = fix at next edit. Replace
   - Appendix I OQ-23: "not re-read for v1.2" → "not re-read for this edition".
   
   Optional: add `\bv1\.\d\b` to `check_study.py`'s earlier-edition pattern.
+  
+  The Section 5 and 8.10 items are cleared in #65 and #64 (Section 4c). The Appendix I items remain.
+- **F26 (Minor; route to PERTH-04).** `04-right-network/v1.2-draft-04-2026-11-15.md:10`. Replace "re-derived from the AEC annual-return CSVs already held at `/workspace/area-study/v1.2/right-evidence/aec/` (downloaded 7 November 2026)" with "re-derived from the AEC annual-return data downloaded from the AEC Transparency Register on 7 November 2026 (working files, Appendix F)".
+- **F27 (Minor).** `01-editor/appendix-F.md:46`. Replace "AEC CSVs: `/workspace/area-study/v1.2/right-evidence/aec/` (downloaded 7 November 2026)" with "AEC CSVs: AEC Transparency Register annual-return downloads of 7 November 2026, held with the study's working files".
 
 ### PERTH-05, PERTH-08
 
@@ -362,14 +445,14 @@ New IDs **S264–S331**, in the requested order. Two are new CR-011 sources: **S
 ## HANDOFF
 
 - **From:** PERTH-07 Fact-Checker · **To:** PERTH-01 Editor-in-Chief; cc PERTH-02, PERTH-06, PERTH-09 (fixes) and PERTH-08 (no action)
-- **Status:** CR-011 complete, with the addendum (Sections 4a and 4b). **#60 (draft): PASS WITH FIXES** (F20–F25). **#62 (PERTH-02 fixes F13–F16): CLEARED**; it merges after #61. Verdicts: #42, #49, #50, #56 and #58 PASS WITH FIXES; #54, #59 and the #51 / Issue #2 work PASS.
+- **Status:** CR-011 complete, with the addenda (Sections 4a, 4b and 4c). **#63 (9edfe1d), #64 (590dd8e) and #65 (a0bb937): CLEARED**; all depend on #61, so merge #61 first. **#60 (draft): PASS WITH FIXES** (F20–F25). **#62 (PERTH-02 fixes F13–F16): CLEARED**; it merges after #61. Verdicts: #42, #49, #50, #56 and #58 PASS WITH FIXES; #54, #59 and the #51 / Issue #2 work PASS.
 - **Majors:**
   - F01 (WAEC wording, PERTH-09);
   - F02, F16 and F17 (S-ID swaps; PERTH-09, PERTH-02, PERTH-06);
   - F03 (CSRFF under review, PERTH-09);
   - F19 (reassemble draft-02 and re-run E.7, PERTH-01);
   - F20–F22 (Stronger Communities deadline with the AWST time and [S298] in §1.2, the §1 closing paragraph and Appendix A, PERTH-01).
-- **Minors:** F04–F12 and F18 are open; F13–F15 are cleared in #62. F23 (Appendix E source-log sentence), F24 (close OQ-01 in Appendix I) and F25 ("v1.2" labels) go to PERTH-01 for routing.
+- **Minors:** F04–F15, F17 and F18 are cleared in #62, #63 and #64 (F01–F03 and F16–F17 too). F25 is cleared for Section 5 (#65) and 8.10 (#64); the Appendix I OQ-22 and OQ-23 lines are still open. F26 (PERTH-04) and F27 (PERTH-01) are new: an internal `/workspace/area-study/v1.2/` path in published text. F23 (Appendix E source-log sentence), F24 (close OQ-01 in Appendix I) and F25 ("v1.2" labels) go to PERTH-01 for routing.
 - **For #60:**
   - Its provisional IDs are exactly P02-01 to P02-04 and P09-01 to P09-65, all mapped.
   - E.7 at 254 is consistent now; expect 320 (or 322) after F19.
