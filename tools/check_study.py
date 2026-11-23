@@ -81,6 +81,14 @@ PAST_ED = re.compile(
     r"\b\d{1,2} Nov(?:ember)?(?: 2026)? draft\b|\binherited\b|\bnot a reprint\b",
     re.IGNORECASE,
 )
+# Extra A3 wording checked only on the assembled published text (draft-02 under
+# final/). Section source files may still say "this draft"; assemble_draft02.py
+# strips HANDOFF blocks and open-question tails before they reach that file.
+PAST_ED_ASSEMBLED = re.compile(
+    r"\bthis draft\b|\bfix round\b|\bVersion 1\.\d\b|CLEARED FOR EDITOR|\bthe coordinator\b",
+    re.IGNORECASE,
+)
+ASSEMBLED_PUBLISHED = re.compile(r"^final/perth-civic-study-.*-draft-02-.*\.md$")
 # Bot codes, bot role titles and "bots". Version strings (1.2-draft-PERTH-0N) are working metadata, dropped at release.
 # "Grok" is not flagged: Section 7 cites Grok, Curtin's student magazine.
 BOT = re.compile(
@@ -223,6 +231,8 @@ def check_release(relpath, lines, out):
         if b:
             out.add("error", "BOT", relpath, n, f"Mentions the drafting bots (\"{b.group(0)}\"). Use the passive voice or \"the study\"; keep bot codes and roles in HANDOFF blocks and working files (Amendment A3).")
         m = PAST_ED.search(line)
+        if not m and ASSEMBLED_PUBLISHED.match(relpath):
+            m = PAST_ED_ASSEMBLED.search(line)
         if m:
             out.add("error", "PAST-ED", relpath, n, f"Mentions an earlier edition or draft (\"{m.group(0)}\"). State the current fact only; verify or remove inherited claims (Amendment A3).")
         for group in BRACKET.findall(line):

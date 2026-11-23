@@ -299,7 +299,7 @@ Methods definitions adopted during fact-check (including the 6.10 donor rules) a
 
 **Scope (fact).** Greater Perth, in this study, means the 29 local governments in WALGA's metropolitan zones, as listed in the Local Government Directory 2026 [S001]. Each LGA sits whole in exactly one of six sub-regions. No LGA is split, and suburbs are not treated as local governments. Serpentine-Jarrahdale and the Peel region (Mandurah, Murray, Waroona, Boddington) are **out of scope**, as are the outer shires of Chittering, Gingin, Northam, Toodyay and York. Seats that cross the boundary are kept only where they overlap an in-scope LGA, and that is stated each time. Confidence: High. KQ1, KQ2.
 
-The six sub-regions were approved by the coordinator on 15 November 2026 (AWST). They are a study grouping for organisers, not WALGA zones.
+The six sub-regions were approved on 15 November 2026 (AWST). They are a study grouping for organisers, not WALGA zones.
 
 Table 2.1. Approved sub-regions and estimated resident population, 30 June 2025 [S002]
 
@@ -3777,7 +3777,7 @@ This issue of Appendix E resolves OQ-61 in that register. OQ-19 (further figures
 
 ## E.7 Source list
 
-The published sources for this edition are recorded in the master source log (`sources/source-log.csv`), which now runs S001–S331, except S020 and S021, which are withdrawn and are not cited. Those two rows are kept in the log and are not renumbered. A `notes` field records the withdrawal and other log housekeeping. S244–S258 are the master IDs assigned from P03-01 to P03-15; S259 and S260 were added in CR-017; S264–S331 were added in CR-011, including the master IDs for the provisional P02 and P09 sources of Sections 3.3 and 8.7–8.9. No provisional IDs remain in the published text.
+The published sources for this edition are recorded in the master source log (`sources/source-log.csv`), which now runs S001–S331, except S020 and S021, which are withdrawn and are not cited. Those two rows are kept in the log and are not renumbered. A `notes` field records the withdrawal and other log housekeeping. S244–S258 are the master IDs assigned from P03-01 to P03-15; S259 and S260 were added in CR-017; S264–S331 were added in CR-011, replacing the working P02 and P09 IDs used in Sections 3.3 and 8.7–8.9. No working IDs remain in the published text.
 
 Titles used in the published edition omit any edition history of this study. Titles of other works that use an edition number of their own are unchanged: for example *Structured Analytic Techniques for Intelligence Analysis*, 3rd ed. [S241], and the ABS ASGS Edition 3 boundary files [S242] and Commonwealth Electoral Divisions [S174]. S016 is a media report replaced by [S015].
 
@@ -4546,6 +4546,7 @@ Plain-language meanings of the frameworks, abbreviations and grades used in this
 | **ASIC** | Australian Securities and Investments Commission, the companies and financial-services regulator |
 | **APRA AMCOS** | The music rights bodies that license the public performance and copying of music, relevant to music series and events. Not the prudential regulator APRA |
 | **Co-operative** | A member-owned body under the Co-operatives Act 2009 (WA) |
+| **Amendment A2** | The extension of this study, approved on 21 November 2026, that added the sector opportunity scan, the cultural ventures scan and the grants and funding map to Sections 8.7 and 8.8. "A2" in Sections 8.2, 8.7 and 8.9 refers to it, not to the source grade A2 (Appendix E) |
 
 ## K.5 Source grading and confidence
 

@@ -69,6 +69,7 @@ Plain-language meanings of the frameworks, abbreviations and grades used in this
 | **ASIC** | Australian Securities and Investments Commission, the companies and financial-services regulator |
 | **APRA AMCOS** | The music rights bodies that license the public performance and copying of music, relevant to music series and events. Not the prudential regulator APRA |
 | **Co-operative** | A member-owned body under the Co-operatives Act 2009 (WA) |
+| **Amendment A2** | The extension of this study, approved on 21 November 2026, that added the sector opportunity scan, the cultural ventures scan and the grants and funding map to Sections 8.7 and 8.8. "A2" in Sections 8.2, 8.7 and 8.9 refers to it, not to the source grade A2 (Appendix E) |
 
 ## K.5 Source grading and confidence
 

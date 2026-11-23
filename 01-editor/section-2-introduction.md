@@ -63,7 +63,7 @@ Methods definitions adopted during fact-check (including the 6.10 donor rules) a
 
 **Scope (fact).** Greater Perth, in this study, means the 29 local governments in WALGA's metropolitan zones, as listed in the Local Government Directory 2026 [S001]. Each LGA sits whole in exactly one of six sub-regions. No LGA is split, and suburbs are not treated as local governments. Serpentine-Jarrahdale and the Peel region (Mandurah, Murray, Waroona, Boddington) are **out of scope**, as are the outer shires of Chittering, Gingin, Northam, Toodyay and York. Seats that cross the boundary are kept only where they overlap an in-scope LGA, and that is stated each time. Confidence: High. KQ1, KQ2.
 
-The six sub-regions were approved by the coordinator on 15 November 2026 (AWST). They are a study grouping for organisers, not WALGA zones.
+The six sub-regions were approved on 15 November 2026 (AWST). They are a study grouping for organisers, not WALGA zones.
 
 Table 2.1. Approved sub-regions and estimated resident population, 30 June 2025 [S002]
 
