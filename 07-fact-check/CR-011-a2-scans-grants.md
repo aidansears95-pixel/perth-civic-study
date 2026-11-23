@@ -460,3 +460,7 @@ New IDs **S264–S331**, in the requested order. Two are new CR-011 sources: **S
 - **CR-017 on main:** F02, F03, F04, F05, F07 and F08 have landed. F01 has landed in the source file, but draft-02 needs reassembly. S260 is lifted to A1, verified by a direct fetch of the WAEC results feed (20:49 AWST).
 - **Source log:** S264–S331 added. S225, S244 and S260 updated. Next free ID: **S332**.
 - **Appendix I:** not edited.
+
+### 4d. PR #66 (PERTH-04, F26) re-check (23 Nov 2026, 8:57 pm AWST)
+
+PR #66 head `702373a` has a one-line diff in `04-right-network/v1.2-draft-04-2026-11-15.md` line 10. The internal path is replaced by the exact F26 wording, and nothing else changed. **#66 CLEARED.** It has no dependency on #61.
