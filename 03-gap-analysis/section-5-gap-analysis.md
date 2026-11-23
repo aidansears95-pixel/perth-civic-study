@@ -42,7 +42,7 @@ WA Police districts do not match these sub-regions; any mapping in G18 is approx
 
 **Figure status.** Figures in Sections 3 and 4, as at 15 November 2026, take precedence. Figures not re-accessed on 15 November 2026 are labelled as such. Claims that could not be traced to an original public source are not used.
 
-**Limits.** No fieldwork or interviews. Coverage scores rest on desk search, so "no body found" means "none found in public sources", not "none exists". Police districts do not align with sub-regions. ACNC register extracts were not processed this pass (deferred open item). Section 6 v1.2 uses a slightly different function vocabulary in §6.9 than the gap-role set used in §5.6; the comparison is made on the shared dimensions and is flagged there.
+**Limits.** No fieldwork or interviews. Coverage scores rest on desk search, so "no body found" means "none found in public sources", not "none exists". Police districts do not align with sub-regions. ACNC register extracts were not processed this pass (deferred open item). Section 6 uses a slightly different function vocabulary in §6.9 than the gap-role set used in §5.6; the comparison is made on the shared dimensions and is flagged there.
 
 ### What this means for organisers
 Treat every score as a judgement that can be revised when figures not yet available for the 29 councils (charity boards, 65+ and mortgage shares) are derived. Use the "Where" line to choose a starting place. Read the competing explanations before picking a remedy.
@@ -282,7 +282,7 @@ If you can do only one thing before Christmas 2026 (AWST), prepare a non-partisa
 ## 5.6 Function coverage view
 **Tags: KQ3, KQ5, KQ9**
 
-● = main function built by the role; ○ = little or none (assessment). The six headings below are the study's gap-role set (People, Resources, Coordination, Communication, Local presence, Events). Section 6.9 v1.2 uses a slightly different vocabulary for the *right-side network* (Local presence, Resources, Convening, Communication, Volunteers / service, Parliamentary voice). Shared dimensions — Resources, Communication, Local presence — can be compared directly. "People" in this table is closest to 6.9's "Volunteers / service"; "Coordination" is closest to "Convening"; "Events" has no direct 6.9 equivalent (6.9 uses "Parliamentary voice" instead).
+● = main function built by the role; ○ = little or none (assessment). The six headings below are the study's gap-role set (People, Resources, Coordination, Communication, Local presence, Events). Section 6.9 uses a slightly different vocabulary for the *right-side network* (Local presence, Resources, Convening, Communication, Volunteers / service, Parliamentary voice). Shared dimensions — Resources, Communication, Local presence — can be compared directly. "People" in this table is closest to 6.9's "Volunteers / service"; "Coordination" is closest to "Convening"; "Events" has no direct 6.9 equivalent (6.9 uses "Parliamentary voice" instead).
 
 | ID | Gap | People | Resources | Coordination | Communication | Local presence | Events |
 |---|---|---|---|---|---|---|---|
@@ -309,7 +309,7 @@ If you can do only one thing before Christmas 2026 (AWST), prepare a non-partisa
 
 **Reading (assessment).** Resources are systematically missing: only 3 of 19 roles (brigades, service clubs, charity boards) build money, equipment or grant capacity. Communication is relatively well covered because G17–G19 are voice functions. Local presence and people remain the strongest. Implication: outsiders need their own resource base — an incorporated association able to hold funds and apply for grants — alongside any gap role; and G11 (treasurer roles) is still the main route into resource skills, even though its *count* is unmeasured for the 29 councils.
 
-Compared with the right side's profile in Section 6.9 v1.2 (strong resources and communication, thin local presence in the growth corridors — Wanneroo, Swan, Armadale, Gosnells, Cockburn, Kwinana, and most of Joondalup and the inner southern coast), the gap roles are complementary, not duplicative. Filling G5, G6, G12, G18 and G19 in those corridors is how an independent organiser acquires the local presence that 6.8 and 6.9 mark as Thin. Secret Harbour is recorded in Section 6 as a One Nation foothold, not as a reason to treat Sub-region 6 as already covered.
+Compared with the right side's profile in Section 6.9 (strong resources and communication, thin local presence in the growth corridors — Wanneroo, Swan, Armadale, Gosnells, Cockburn, Kwinana, and most of Joondalup and the inner southern coast), the gap roles are complementary, not duplicative. Filling G5, G6, G12, G18 and G19 in those corridors is how an independent organiser acquires the local presence that 6.8 and 6.9 mark as Thin. Secret Harbour is recorded in Section 6 as a One Nation foothold, not as a reason to treat Sub-region 6 as already covered.
 
 ### What this means for organisers
 Do not look to party or peak-body infrastructure to supply local presence in the growth corridors; it is thin there by Section 6's own account. A residents' association, a safety or housing forum, a shed or a brigade support role will do more to put down roots than another metro briefing. Build or join an incorporated association if you will need to hold funds, because almost no gap role comes with a resource base attached.
@@ -363,7 +363,7 @@ Service first, politics elsewhere. If a role would require you to hide a party i
 7. Map existing Neighbourhood Watch groups and council safety committees by sub-region (G18). KQ3.
 8. FY2025–26 versus 2024–25 crime trend not computed; re-download [S179][S180] before publication (G18). KQ1.
 9. Map tenant-advocacy bodies' local presence by sub-region (G19). Make Renting Fair WA is documented statewide [S037][S121]. KQ3.
-10. Should v1.2 adopt police-district crime rates as a standing indicator in Appendix C? Police districts do not match the six sub-regions. KQ9.
+10. Should the study adopt police-district crime rates as a standing indicator in Appendix C? Police districts do not match the six sub-regions. KQ9.
 11. Confirm whether the 12 November 2026 Matilda Bay Parliament House rally proceeded, and on what terms (G17). KQ1.
 
 ---
