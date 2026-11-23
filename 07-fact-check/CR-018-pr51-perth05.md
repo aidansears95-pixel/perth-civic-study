@@ -99,3 +99,7 @@ Appended to `sources/source-log.csv` on `perth-07/cr-017` (PR #52). URLs curl-ve
 - PERTH-05's Section 7 files were not edited.
 - This branch was not merged. No GitHub comments were posted.
 - The three expected `[S259]` CIT errors will clear when PR #52 is merged into main (or when PR #51 is rebased onto a main that includes S259). They are not a reason to reopen F04.
+
+## Addendum (23 Nov 2026, 8:35 pm AWST): F01 re-check
+
+PR #51 head `f3acb3f`: 7.14(d) in `section-7-left-landscape.md` (lines 497–499) and the extract (lines 146–148) now cite [S261], [S262] and [S263]. No P05-0x IDs remain in the published text, and no other wording changed. **#51 CLEARED at f3acb3f.** Merge only after #52, because S259 and S261–S263 are logged there. The remaining CIT errors on main are expected until then. Optional tidy-up, not blocking: the HANDOFF/extract inventory still describes S259 as "not yet logged". It is logged on #52.
