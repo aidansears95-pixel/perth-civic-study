@@ -2,6 +2,7 @@
 
 **Checker:** PERTH-07 Fact-Checker and Source Librarian · **Date:** Monday 23 November 2026, AWST (UTC+8)
 **Base:** `origin/main` at `e8afca8` (Merge #59). This is a **post-merge** check: #49, #50, #51, #52, #53, #54, #55, #56, #57, #58 and #59 were all merged on 23 Nov 2026 between 19:52 and 20:37 AWST, before CR-011 was complete.
+**Addendum (20:50 AWST):** Section 4a checks PERTH-01's draft PR #60 (032b5af, not merged). Section 4b records owner fix re-checks. New fixes are F20–F25, all PERTH-01.
 **Scope:** 8.7 and 8.8 A2 parts (`09-economic-cultural/v1.2-draft-09-2026-11-22.md`, from #42, #49 and #56); Tables 3.3b and 3.3c and OQ-13 (#50); Figure 8.7 as redrawn in #59; 8.2.1 and 8.9.5 (#58); the top-five fix (#54); confirmation of CR-017 F01–F08 on main; S-IDs for every remaining provisional P02-nn and P09-nn.
 **Not edited:** Appendix I. Nothing posted on GitHub. Nothing merged.
 
@@ -16,6 +17,8 @@
 | #59 (merged, e252d12) | Coordinator / PERTH-08 figure | Figure 8.7 redraw | **PASS.** Figure values match Table 8.7b. |
 | #58 (merged, 81fbc2e) | PERTH-06 | 8.2.1 A2 intake and 8.9.5 A2 companions | **PASS WITH FIXES** (F17, F18). Stronger Communities date verified. |
 | #54 (merged, 184ce95) | PERTH-01 | CR-017 F02 top five; F08 OQ wording | **PASS.** One follow-up at reassembly (F19). |
+| #60 (draft, 032b5af, not merged) | PERTH-01 | v1.0 assembly: Section 1, Appendix A and related wording (Section 4a) | **PASS WITH FIXES** (F20–F25) |
+| #62 (279196f) | PERTH-02 | Owner fixes F13–F16 (Section 4b) | **CLEARED** |
 | Issue #2 work (#51, merged 069c907) | PERTH-05 | Section 7 guardrails, 7.11, 7.14 | **PASS** (cleared in CR-018 at f3acb3f; the merge commit adds no Section 7 change). No new fixes. |
 
 **Overall:** A2 is fit to publish once the S-ID swaps (F02, F16, F17) and the two Major wording fixes (F01 WAEC, F03 CSRFF) are applied and draft-02 is reassembled (F19). No people-rule, Section 7, A1, A3 or scope breach was found in the A2 material.
@@ -110,9 +113,67 @@ All 16 pass: each is lawful, public, open to all, aimed at no group, carries no 
 | F08 OQ-01 / OQ-13 wording | PERTH-01 | **Yes** | §1.3 lines 74–75 |
 
 **S260: no longer provisional.** The WAEC results app's data for the by-election were checked: status "Results Declared"; data version dated 9 Sep 2026; results2CP HERDEGEN - PHON 15,851 (57.19%) v TREE - ALP 11,864 (42.81%). The full distribution of preferences ends on the same 15,851 of 27,715 formal votes, with 54 exhausted. 15,851 / 27,715 = 57.193%, which matches [S005].
-- **Limit:** the JSON was read from the copy fetched to the shared box at 20:24 AWST on 23 Nov 2026. The endpoint could not be re-located from the static landing page on this pass.
+- **Direct fetch (addendum, 20:49 AWST):** the first pass read the JSON from a copy saved on the shared box at 20:24 AWST. The endpoint has since been located: the landing page's app reads `/api/elections-config`, which points to `https://eis.waec.wa.gov.au/api`. I fetched `https://eis.waec.wa.gov.au/api/ByElections/2026-Secret-Harbour-By-Election/overview` directly at 20:49 AWST on 23 Nov 2026 and got HTTP 200. Its `results2CP` (15,851 v 11,864) and `resultsFullDistribution` are identical to the saved copy, so the counts now rest on a direct fetch.
 - **Grade:** S260 is now A1 and the log row is updated.
 - **Information only:** turnout from the same data is 28,752 / 36,407 = 78.97%, while [S005] prints 78.98%. No change is required while the study quotes [S005].
+
+## 4a. PR #60 Section 1 and Appendix A
+
+**Checked:** draft PR #60 (`perth-01/v1.0-assembly`, head `032b5af`, base `main` at `e8afca8`, not merged). In scope: the diffs to `01-editor/section-1-executive-summary.md`, `appendix-A.md`, `appendix-F.md`, `appendix-H.md`, `appendix-K-glossary.md`, `section-2-introduction.md`, `07-fact-check/appendix-E-methods.md`, and the assembled `final/perth-civic-study-v1.2-draft-02-2026-11-22.md`. The comparison base is 8.7, 8.8 and 8.9 on main after the #56 re-score.
+
+**Verdict: PASS WITH FIXES (F20–F25).** Every figure and rank in the new Section 1 and Appendix A text matches the evidence sections. The one substantive gap is the Stronger Communities deadline. It still reads "read as closing 30 November 2026" with no time. Section 1 also says "before 30 November 2026", which a reader could take as 29 November. The deadline is 30 Nov 2026, 5:00pm AEDT (2:00pm AWST) [S298], re-read on business.gov.au on 23 Nov 2026.
+
+| Claim in #60 | Where | Checked against | Result |
+|---|---|---|---|
+| A2 headline: strongest scored sectors (types only) are housing trades, food-led hospitality and catering, and defence-adjacent local services | §1 KQ8 | Table 8.7b after #56: 19.5, 19, 18.5 (ranks 1–3) | **Matches** |
+| Professional services cluster in Inner Perth / CBD and the Western suburbs | §1 KQ8 | Table 8.7b "Best sub-region(s)" column; professional services are rank 5 (18; Demand 2.5 after the #56 drop, tie-broken behind care) | **Matches.** Section 1 gives no rank and does not call the sector "strongest". Consistent with the re-score. |
+| Grants and funding map, Tables 8.7c–8.7e: federal, State, council and philanthropic | §1 KQ8; App. A Levers; App. F; App. H | 8.7 A2 grants part | **Matches** |
+| Grant money stays with the incorporated body and is not used for party or candidate work | §1 KQ8 | 8.7 "Keeping party work off the books"; 8.7 grants "Political activity"; [S226], [S169] | **Matches** (stated as a rule, not a source claim) |
+| Cultural ventures: volunteer-run types first, an outdoor walking club and a local newsletter | §1 KQ8 | Table 8.8b ranks 1–2 (21.5, 21); 8.8 "What this means": "a walking club and a local newsletter" | **Matches** |
+| Confidence "Medium for the pathway, sector, venture and grants-map assessments" | §1 KQ8 | Tables 8.7b and 8.8b are mostly "a" criteria; grants map is Medium | **Matches** |
+| SH-01 High confidence [S244] | §1.2 item 1 | Table 8.9b row 1: "High (11.6% … against 15.2% … ) [S244]" | **Matches** |
+| Top five SH-01, SH-02, SH-03, SH-04, SH-06 (30, 30, 29, 29, 29); SH-05 sixth (29); weighting sensitivity | §1.2; App. A Start here | Table 8.9b; 8.9 "Top five" paragraph; Figure 8.1 | **Matches** |
+| Stronger Communities Round 10 is a time-critical companion, not in the top five; for groups already incorporated with an ABN | §1.2; §1 closing paragraph; App. A Key dates and Start here | 8.9.5; 8.9 "Top five"; Table 8.7c F1 [S298] | **Framing matches. The date lacks the time (F20–F22)** |
+| Scans "no longer a later release" | §1 Limits; §2; App. F; App. H; K.4 heading | Main has 8.7/8.8 A2 parts and Figures 8.7/8.8 | **Matches.** No "later release" or "this release" wording remains in draft-02. |
+
+**Note 1.18 framing.** It holds. The new Section 1 and Appendix A text assesses sectors and venture types only. It names no private business or individual and no member skill set. It aims nothing at any group. It keeps grants with the incorporated body and party work off its books. The Stronger Communities step is an enquiry to the local MP's office "of whichever party" (8.9.5), which is an open public process. Section 1 does not repeat "of whichever party", but it does not narrow it either.
+
+**Withdrawn content, bot names and earlier-edition wording in draft-02 (#60):**
+- **Withdrawn sources:** S020 and S021 appear only in the Appendix E housekeeping sentence that records their withdrawal. Neither is cited.
+- **Bot names:** no PERTH-nn codes, role-bot names or "bot/agent" wording. The one "Grok" hit (line 1866) is the name of Curtin's student magazine in Section 7's media table, not a bot reference. It needs no change.
+- **Earlier-edition wording:** three "v1.2" labels survive in published text (F25):
+  - draft-02 line 1190, from `03-gap-analysis/section-5-gap-analysis.md:312`: "Section 6.9 v1.2";
+  - draft-02 line 3207, from `06-engagement/8.10-protecting-the-network.md:47`: "not re-read for v1.2";
+  - Appendix I OQ-22 and OQ-23 (4242–4243).
+  
+  `check_study.py` does not flag "v1.2", which is why PR #60's checker summary missed them.
+
+**E.7 count (254) and the 9 UNVERIFIED warnings.**
+- **254 is consistent.** I re-ran the `build_source_list.py` rule on #60's draft-02. It cites 254 distinct S-IDs outside E.7, and E.7 lists exactly those 254. My simple single-bracket count found 252; the other two are S052 and S060, which the tool picks up inside multi-ID brackets.
+- **After reassembly:** once the P02/P09 → S swaps (F02, F16, F17) are applied, the same rule gives **320 sources** (254 plus S264–S329). It gives **322** if the F01 and F03 wording adds [S330] and [S331].
+- **The 9 UNVERIFIED warnings are consistent** (`check_study.py` on #60's draft-02: 0 errors, 10 warnings = 9 UNVERIFIED + 1 S157 URL):
+  - Four are wording hits, not open claims. Line 1787 is Section 7's "Dormant or unverified" row label. Line 1996 is the rubric "minimal or unverified Perth presence". Lines 3704 and 3775 are Appendix E method text.
+  - Five are Appendix I register rows: OQ-01 (4221), OQ-34, OQ-36, OQ-40 and OQ-47.
+  - Of these, **OQ-01 is now stale.** The counts are verified against the WAEC feed by a direct fetch [S260] (Section 4). The row should be closed (F24).
+
+**Provisional IDs in #60's draft-02:**
+- **Live citations:** exactly **P02-01 to P02-04** (4) and **P09-01 to P09-65** (65, no gaps). All 69 are covered by the Section 6 mapping, so no other P-ID is cited.
+- **Other P-IDs, all historical text, not citations:**
+  - P03-01 and P03-15: Appendix E sentence, line 3781;
+  - P01-01 to P01-05: Appendix I OQ-60, OQ-64 and the closing summary;
+  - P06-01 to P06-04: Appendix I OQ-65 and the closing summary.
+  
+  The Appendix E sentence is stale: it says Section 5 "still use[s] the provisional P03 IDs", but draft-02 in #60 has none, and the log now runs to S331 (F23).
+
+**Checks run:** `check_study.py` on #60's draft-02 (0 errors). Single-ID and tool-rule S-ID counts. P-ID inventory. A text-match of every changed line against 8.7, 8.8 and 8.9 on `e8afca8`. The Stronger Communities page was re-read on 23 Nov 2026 [S298].
+
+## 4b. Owner fix re-checks
+
+| PR | Owner | Fixes | Result |
+|---|---|---|---|
+| #62 (279196f) | PERTH-02 | F13–F16 | **CLEARED.** F13: "tenth" (5.2%). F14: not-comparable wording; organisers line cut. F15: Table 3.3c total note (204,996 v 204,989). F16: no P02 IDs left in `02-area-profile/`; 12 cites of S244 / S264–S266. Merges after #61. |
+
+Verified by the coordinator, not re-run by PERTH-07, as instructed.
 
 ## 5. Fixes
 
@@ -174,7 +235,22 @@ Severity: Major = must fix before publication; Minor = fix at next edit. Replace
   - the stale Appendix E sentence "SH-01 to SH-05 are retained as the published top five" (already corrected in the source file);
   - provisional IDs from the A2 text.
   
-  After reassembly, check that E.7 lists S264–S331 where cited.
+  After reassembly, check that E.7 lists S264–S331 where cited. Expect 320 sources, or 322 with F01/F03 (Section 4a).
+
+- **F20 (Major).** `01-editor/section-1-executive-summary.md`, §1.2 "Time-critical grant companion" paragraph. Replace "MP nominations were read as closing on 30 November 2026. Re-read the official page before acting (Section 8.7; Section 8.9)." with: "MP nominations close on 30 November 2026 at 5:00pm AEDT (2:00pm AWST) [S298]; invited applications close 19 January 2027. Re-read the official page before acting (Section 8.7; Section 8.9)."
+- **F21 (Major).** `01-editor/section-1-executive-summary.md`, closing paragraph. Replace "treat a Stronger Communities Round 10 nomination enquiry as time-critical before 30 November 2026, after re-reading the official page" with: "treat a Stronger Communities Round 10 nomination enquiry as time-critical: MP nominations close at 2:00pm AWST on 30 November 2026 [S298]; re-read the official page first".
+- **F22 (Major).** `01-editor/appendix-A.md`.
+  - Key dates row: replace "Stronger Communities Round 10 MP nominations read as closing 30 Nov 2026 (re-read the official page; §8.7, §8.9)" with "Stronger Communities Round 10 MP nominations close 30 Nov 2026, 2:00pm AWST (5:00pm AEDT) [S298] (re-read the official page; §8.7, §8.9)".
+  - Start here row: replace "(30 Nov 2026; re-read the official page; §8.9.5)" with "(MP nominations close 30 Nov 2026, 2:00pm AWST [S298]; re-read the official page; §8.9.5)".
+- **F23 (Minor).** `07-fact-check/appendix-E-methods.md` line 122 (as in #60). Replace "which now runs S001–S263, except S020 and S021" with "which now runs S001–S331, except S020 and S021". Replace "S259 and S260 were added in CR-017. Citations in published Section 5 still use the provisional P03 IDs until that swap is applied." with "S259 and S260 were added in CR-017; S264–S331 were added in CR-011, including the master IDs for the provisional P02 and P09 sources of Sections 3.3 and 8.7–8.9. No provisional IDs remain in the published text." Apply this together with F19, because the last clause is true only after the swaps.
+- **F24 (Minor; Appendix I, PERTH-01's edit, not made here).** OQ-01. Set Status to **Closed**. In the progress column add: "Counts verified against the WAEC results feed (results2CP HERDEGEN - PHON 15,851 v TREE - ALP 11,864; full distribution ends 15,851 of 27,715; fetched directly 23 Nov 2026) [S260] (CR-017 F07; CR-011)." Also drop OQ-01 from the "Still open … High items" sentence (`appendix-I-open-questions.md:117`).
+- **F25 (Minor; route to the file owners).** Remove earlier-edition labels from the published text:
+  - `03-gap-analysis/section-5-gap-analysis.md:312`: "Section 6.9 v1.2" → "Section 6.9" (PERTH-03);
+  - `06-engagement/8.10-protecting-the-network.md:47`: "were not re-read for v1.2" → "were not re-read for this edition" (PERTH-06);
+  - Appendix I OQ-22: "not logged in the v1.2 source log" → "not logged in the source log for this edition";
+  - Appendix I OQ-23: "not re-read for v1.2" → "not re-read for this edition".
+  
+  Optional: add `\bv1\.\d\b` to `check_study.py`'s earlier-edition pattern.
 
 ### PERTH-05, PERTH-08
 
@@ -279,19 +355,25 @@ New IDs **S264–S331**, in the requested order. Two are new CR-011 sources: **S
 ## 7. Blockers and open items
 
 - **No blockers.** Every PR in scope is already merged. The fixes above are post-merge edits for their owners.
-- **The S260 JSON endpoint was not re-located** (see Section 4). The counts are confirmed from the app data and reproduce [S005] exactly.
+- **S260 was fetched directly** (addendum): `eis.waec.wa.gov.au/api/ByElections/2026-Secret-Harbour-By-Election/overview` at 20:49 AWST. It is identical to the earlier saved copy. A1, with no caveat.
+- **PR #60** stays draft. F20–F22 must land before it is marked ready.
 - **Gosnells Level 2 "next 1–30 April 2027"** follows the published April and September cycle, but the live page could not be fetched. It stays Medium.
 
 ## HANDOFF
 
 - **From:** PERTH-07 Fact-Checker · **To:** PERTH-01 Editor-in-Chief; cc PERTH-02, PERTH-06, PERTH-09 (fixes) and PERTH-08 (no action)
-- **Status:** CR-011 complete. Verdicts: #42, #49, #50, #56 and #58 PASS WITH FIXES; #54, #59 and the #51 / Issue #2 work PASS.
+- **Status:** CR-011 complete, with the addendum (Sections 4a and 4b). **#60 (draft): PASS WITH FIXES** (F20–F25). **#62 (PERTH-02 fixes F13–F16): CLEARED**; it merges after #61. Verdicts: #42, #49, #50, #56 and #58 PASS WITH FIXES; #54, #59 and the #51 / Issue #2 work PASS.
 - **Majors:**
   - F01 (WAEC wording, PERTH-09);
   - F02, F16 and F17 (S-ID swaps; PERTH-09, PERTH-02, PERTH-06);
   - F03 (CSRFF under review, PERTH-09);
-  - F19 (reassemble draft-02 and re-run E.7, PERTH-01).
-- **Minors:** F04–F15 and F18.
-- **CR-017 on main:** F02, F03, F04, F05, F07 and F08 have landed. F01 has landed in the source file, but draft-02 needs reassembly. S260 is lifted to A1.
+  - F19 (reassemble draft-02 and re-run E.7, PERTH-01);
+  - F20–F22 (Stronger Communities deadline with the AWST time and [S298] in §1.2, the §1 closing paragraph and Appendix A, PERTH-01).
+- **Minors:** F04–F12 and F18 are open; F13–F15 are cleared in #62. F23 (Appendix E source-log sentence), F24 (close OQ-01 in Appendix I) and F25 ("v1.2" labels) go to PERTH-01 for routing.
+- **For #60:**
+  - Its provisional IDs are exactly P02-01 to P02-04 and P09-01 to P09-65, all mapped.
+  - E.7 at 254 is consistent now; expect 320 (or 322) after F19.
+  - The 9 UNVERIFIED warnings are 4 wording hits and 5 Appendix I rows; OQ-01 can be closed.
+- **CR-017 on main:** F02, F03, F04, F05, F07 and F08 have landed. F01 has landed in the source file, but draft-02 needs reassembly. S260 is lifted to A1, verified by a direct fetch of the WAEC results feed (20:49 AWST).
 - **Source log:** S264–S331 added. S225, S244 and S260 updated. Next free ID: **S332**.
 - **Appendix I:** not edited.
