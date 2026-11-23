@@ -59,7 +59,7 @@ Plain-language meanings of the frameworks, abbreviations and grades used in this
 | **Incorporated association** | A not-for-profit body incorporated under the Associations Incorporation Act 2015 (WA), usually with the model rules [S221][S222] |
 | **Special electors' meeting** | A council meeting electors can require under the Local Government Act 1995 (WA) ss 5.27–5.28 [S184] |
 
-## K.4 Terms for the sector and venture scans (later release)
+## K.4 Terms for the sector and venture scans
 
 | Term | Meaning |
 |---|---|

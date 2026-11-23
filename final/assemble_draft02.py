@@ -146,16 +146,56 @@ def h2_8(rel):
     t = clean(rel)
     return re.sub(r"^## Section (8\.\d+):\s+", r"## \1 ", t, count=1, flags=re.M).strip()
 
+def heading_block(t, heading):
+    """A ### heading and its body, up to the next ## or ### heading."""
+    m = re.search(r"^" + heading + r"[^\n]*$", t, re.M)
+    if not m: raise SystemExit(f"not found: {heading}")
+    nxt = re.search(r"^#{2,3} ", t[m.end():], re.M)
+    end = m.end() + nxt.start() if nxt else len(t)
+    return t[m.start():end].rstrip() + "\n"
+
+def after_sub(t, heading, block):
+    """Insert block immediately after the subsection that starts at heading."""
+    m = re.search(r"^" + heading + r"[^\n]*$", t, re.M)
+    if not m: raise SystemExit(f"anchor not found: {heading}")
+    nxt = re.search(r"^#{2,3} ", t[m.end():], re.M)
+    pos = m.end() + nxt.start() if nxt else len(t)
+    return t[:pos] + "\n" + block.strip() + "\n\n" + t[pos:]
+
 def section8():
     parts = [h2_8(f"06-engagement/8.{i}-{n}.md") for i, n in
              [(1, "intent-and-objectives"), (2, "lines-of-effort"), (3, "options-comparison"), (4, "priority-actions-raci"), (5, "measures"), (6, "pre-mortem-red-team")]]
+    # Base 8.7/8.8 (already on main). A2 parts live in a separate file and are
+    # slotted in at the placements given at the top of that file, so the base
+    # text is not duplicated.
     t78 = clean("09-economic-cultural/v1.2-draft-09-2026-11-15.md")
     t78 = re.sub(r"^## Sections 8\.7 and 8\.8 — [^\n]*\n", "", t78, count=1, flags=re.M)
+    a2 = read("09-economic-cultural/v1.2-draft-09-2026-11-22.md")
+    a2_87 = "\n".join(heading_block(a2, h) for h in (
+        r"### Sector opportunity scan",
+        r"### Member enterprise and investment pathways",
+        r"### Grants and funding map: government, NGO and organisation programs"))
+    a2_88 = "\n".join(heading_block(a2, h) for h in (
+        r"### Cultural ventures scan",
+        r"### Arts, heritage and events funding for the cultural ventures"))
+    t78 = after_sub(t78, r"### Social enterprise", a2_87)
+    t78 = after_sub(t78, r"### Patronage and philanthropy, distinct from political donations", a2_88)
     parts.append(t78.strip())
     parts += [h2_8("06-engagement/8.9-ranked-start-here.md"), h2_8("06-engagement/8.10-protecting-the-network.md")]
     t = "## Section 8: Engagement plan\n\n" + "\n\n".join(parts) + "\n"
     t = put(t, r"## 8\.9 ", fig("8.1", "Timeline of the top-five start-here actions in Table 8.9b (SH-01 to SH-04 and SH-06). SH-06 is time-critical: send by 18 December 2026.",
                                "Section 8.9.3 Table 8.9b; Appendix J (J.1, J.2) [S167][S003][S236][S009][S221][S222][S237][S010][S175]. KQ9, KQ3, KQ4, KQ7.", "fig-8-1-start-here-timeline"))
+    # Figures 8.7 and 8.8 sit with their A2 subsections (captions follow the figure scripts).
+    t = put(t, r"### Sector opportunity scan", fig("8.7",
+        "Sector opportunity scan, re-scored 23 November 2026 (AWST) against the 29-council industry and business-count tables: sector types only, scored on the published rubric. Conditions of the market, not investment, legal or tax advice. KQ8, KQ3, KQ9.",
+        "Section 8.7, Table 8.7b (Jobs and Skills Australia 2026 shortage list; WA Workforce Strategy 2026–2030; Henderson Defence Precinct; Small Business Development Corporation; Census 2021 industry of employment and ABS business counts, Tables 3.3b and 3.3c; sources as cited in the table).",
+        "fig-8-7-sector-matrix"),
+            before=r"\*\*What this means for organisers\.\*\*")
+    t = put(t, r"### Cultural ventures scan", fig("8.8",
+        "Cultural ventures scan and sequence, as at 22 November 2026 (AWST). Venture types only; every venture is lawful public cultural activity and none is aimed at any group. KQ8, KQ3, KQ9.",
+        "Section 8.8, Table 8.8b and the venture sequence (sources as cited in the table).",
+        "fig-8-8-venture-sequence"),
+            before=r"\*\*What this means for organisers\.\*\*")
     return tidy(cites(reader_term(t)))
 
 def app_b():
