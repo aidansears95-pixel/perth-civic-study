@@ -27,9 +27,9 @@ Source: ABS ERP by LGA, summed to sub-regions [S002]. Growth = (sub-region ERP 2
 ## 3.1 Political: where decision-makers respond most
 Seats and margins are shown because a member holding a seat by a few hundred votes has strong reasons to listen to an organised local group, whatever their party. They are not campaign targets.
 
-**State (fact).** Labor won the March 2025 election with 46 of 59 Assembly seats, Liberal 7, Nationals 6 [S004]. Kalamunda, decided by 82 votes, was the closest district in WA [S004]. On 29 Aug 2026 Luke Herdegen (One Nation) won the Secret Harbour by-election, 57.19% to Labor's Georgia Tree 42.81% after preferences, on 78.98% turnout; the result was declared 9 Sep 2026 [S005]. He is One Nation's first member of the Legislative Assembly (secondary) [S006]. Confidence: High (percentages, turnout and declaration date hold on [S005]). KQ2.
+**State (fact).** Labor won the March 2025 election with 46 of 59 Assembly seats, Liberal 7, Nationals 6 [S004]. Kalamunda, decided by 82 votes, was the closest district in WA [S004]. On 29 Aug 2026 Luke Herdegen (One Nation) won the Secret Harbour by-election, 57.19% to Labor's Georgia Tree 42.81% after preferences, on 78.98% turnout; the result was declared 9 Sep 2026 [S005]. The two-candidate-preferred counts were 15,851 to 11,864 (margin 3,987) [S260]. He is One Nation's first member of the Legislative Assembly (secondary) [S006]. Confidence: High. KQ2.
 
-Table 3.1 Closest in-scope state districts, 2025, plus the 2026 by-election (WAEC two-candidate-preferred) [S004][S005]
+Table 3.1 Closest in-scope state districts, 2025, plus the 2026 by-election (WAEC two-candidate-preferred) [S004][S005][S260]
 
 | District | In-scope LGAs it overlaps | Sub-region | Member (public role) | Party | 2CP % | Vote gap | Turnout |
 |---|---|---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Table 3.1 Closest in-scope state districts, 2025, plus the 2026 by-election (WAE
 | Kingsley | Joondalup (part), Stirling (Hamersley), Wanneroo (small part of Woodvale) | 3 | Jessica Stojkovski | ALP | 53.46 | 1,914 | 90.99% |
 | Forrestfield (added) | Kalamunda (part: Forrestfield, High Wycombe, Maida Vale, Gooseberry Hill, Wattle Grove), Mundaring (Helena Valley), Swan (Bushmead, part of Hazelmere) | 4 | Stephen Price | ALP | 54.10 | 2,228 | 86.54% |
 | Riverton (added) | Canning (part), Melville (part: Bull Creek, part of Brentwood) | 5, 6 | Jags Krishnan | ALP | 54.23 | 2,350 | 91.80% |
-| Secret Harbour (by-election 29 Aug 2026) | Rockingham (Karnup, Port Kennedy, Secret Harbour, Golden Bay, Singleton); **partly outside scope**: the district also includes Madora Bay and Lakelands in the City of Mandurah | 6 | Luke Herdegen | ON | 57.19 | — | 78.98% |
+| Secret Harbour (by-election 29 Aug 2026) | Rockingham (Karnup, Port Kennedy, Secret Harbour, Golden Bay, Singleton); **partly outside scope**: the district also includes Madora Bay and Lakelands in the City of Mandurah | 6 | Luke Herdegen | ON | 57.19 | 3,987 | 78.98% |
 
 **Forrestfield and Riverton replace Dawesville and Murray-Wellington, which overlap no in-scope LGA. After Kingsley, they are the next-closest metropolitan districts by 2CP (both Labor-held), and Riverton gives Sub-region 5 a seat on the list; both sit outside the 3.5-point band.**
 
@@ -367,7 +367,7 @@ The quietest sub-region electorally, but also the one where uncontested council 
 |---|---|---|---|---|---|---|---|
 | 518,768 | 2.8% (Kwinana 4.6%) | 620.7 | 32.6% | 42.3% | 4.0% (Rockingham 6.5%) | 22 (1) | 28.0–39.8% |
 
-- **Voting:** Fremantle ALP v IND 50.85% (424 votes); Bateman ALP 53.30%; Secret Harbour ON 57.19% (its Rockingham suburbs are in scope; Madora Bay and Lakelands in the City of Mandurah are out); federal Fremantle ALP v IND 50.69%; Canning LIB 56.55% (only Secret Harbour, Golden Bay, Singleton and Karnup in scope) [S004][S005][S008][S019]. KQ2.
+- **Voting:** Fremantle ALP v IND 50.85% (424 votes); Bateman ALP 53.30%; Secret Harbour ON 57.19% (15,851 to 11,864; its Rockingham suburbs are in scope; Madora Bay and Lakelands in the City of Mandurah are out); federal Fremantle ALP v IND 50.69%; Canning LIB 56.55% (only Secret Harbour, Golden Bay, Singleton and Karnup in scope) [S004][S005][S008][S019][S260]. KQ2.
 - **Character:** fastest-growing sub-region; the defence community around HMAS Stirling; Fremantle had the highest council turnout in the study area (39.8%) [S002][S003][S009]. KQ1, KQ8.
 - **Top gaps:** RSL and service-club renewal (G7, G8); volunteers aged 25–34 (G12); youth and family services in growth estates (assessment). KQ3.
 - **Right-side nodes (descriptive):** One Nation (MLA Luke Herdegen, Secret Harbour [S005]); Liberal Party (federal MP Andrew Hastie, Canning [S008]). KQ5.
@@ -399,7 +399,7 @@ This sub-region has two three-way or new-party contests (Fremantle, Secret Harbo
 - **Key Questions covered:** KQ1, KQ2, KQ3, KQ4, KQ5 (descriptive only), KQ6 (context only), KQ7, KQ8, KQ9.
 - **Sources used:** S001–S019, S021 (finding aid; every S021-only item is now marked "Unverified (Ed4 only)", Low confidence). S020 is no longer cited for any fact. **New: S172**, WA Government / WA Police "Charges – Electoral Office Threats" (21 Oct 2026), which replaces the Ed4-only security claim. Master numbers assigned by PERTH-07: S173 (Landgate SLIP boundaries), S174 (ABS ASGS 2025 CED), S175 (WALGA release, 15 Oct 2026).
 - **Confidence:** High for population, Census arithmetic, election results, council contest counts (now [S009] primary) and Table 3.1 overlaps (area-based). Low for the remaining Ed4-only items, which are flagged inline.
-- **Open questions:** 8, listed above. The Secret Harbour vote counts remain unverified: the one WAEC fetch failed.
+- **Open questions:** 6, listed above. Secret Harbour two-candidate-preferred counts are now cited to [S260].
 - **Legitimate-use test:** Passed. Public roles only; the accused in the S172 incident is not named. Non-partisan bodies are separated from right-side nodes (F23). No action targets any group.
 
 ## HANDOFF (CR-010 / Amendment A3)
@@ -425,3 +425,9 @@ This sub-region has two three-way or new-party contests (Fremantle, Secret Harbo
   - **P02-04.** ABS, *Counts of Australian Businesses, including Entries and Exits*, July 2022 – June 2026, Data cube 1 (released 18 Aug 2026). Used only for Western Australia and Australia entries, exits and stocks to 30 June 2026; not for 29-council figures. https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/jul2022-jun2026/8165DC01.xlsx (release page: https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/jul2022-jun2026) Accessed 23 Nov 2026.
 - **OQ-13:** Re-derived. 11.6% of people aged 25–34 in the 29 councils volunteered in 2021 (33,374 of 288,103), against 15.2% of people aged 15+ (244,067 of 1,602,380). Lowest rate of any age band under 85. Sub-region 25–34 rates: South-eastern 10.5%; Northern 10.7%; Eastern & Hills 11.1%; Fremantle and southern coast 11.1%; Inner Perth / CBD 15.3%; Western suburbs 18.1%. This matches the Section 5 / G12 figures already cited as P03-01 (same DataPack, table G23).
 - **Open items remaining in Section 3:** age 65+, mortgaged, denomination and ancestry shares; ACNC counts; Table 3.1 elector-weighted overlaps; METRONET status; 2027 electors'-meeting dates; WAEC "Name changed" outcome; refresh of Table 3.3c when the 18 Dec 2026 LGA cubes appear (entries and exits by industry for the 29 councils are not in the cubes now published).
+
+## HANDOFF (CR-017 F07)
+- **From:** PERTH-02 Area Profile Analyst
+- **To:** PERTH-07 Fact-Checker (re-check changed lines); copy PERTH-01 Editor-in-Chief
+- **Branch:** perth-02/cr017-f07-secret-harbour
+- **Status:** CR-017 F07 applied. Secret Harbour two-candidate-preferred counts 15,851 and 11,864, and the 3,987 vote gap, are restored in §3.1, Table 3.1, the §3.10 southern card, and are cited to [S260]. Percentages 57.19% / 42.81%, turnout 78.98% and the 9 Sep 2026 declaration remain on [S005]. Confidence: High. This pull request depends on the [S260] source-log row in PR #52. Do not merge until cleared.

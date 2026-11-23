@@ -7,7 +7,7 @@
 - **Partly in scope (in-scope parts only):** Secret Harbour, and the federal divisions of Canning and Bullwinkel.
 
 **Data.**
-- State 2CP votes, percentages and turnout: verified on 15 Nov from the WAEC 2025 Results and Statistics report on disk [S004]. Secret Harbour by-election: 2CP percentages, turnout and the 9 Sep 2026 declaration from the WAEC media release [S005]. Raw two-candidate-preferred vote counts are not printed; they are not on [S005].
+- State 2CP votes, percentages and turnout: verified on 15 Nov from the WAEC 2025 Results and Statistics report on disk [S004]. Secret Harbour by-election: 2CP percentages, turnout and the 9 Sep 2026 declaration from the WAEC media release [S005]; two-candidate-preferred counts 15,851 to 11,864 (margin 3,987) from the official WAEC results page [S260].
 - Federal 2CP: verified from the AEC 2025 TCP file on disk [S008].
 - Swing, previous margin and federal turnout: ABC electorate guides, secondary, marked "(ABC)" [S019]. ABC guides for Forrestfield and Riverton are not cached, so those cells show "—".
 - First-preference shares are not reported here.
@@ -30,7 +30,7 @@ Table B.0 Seat list
 | B.7 | Kingsley | State | 3 | ALP 53.46 | 1,914 | In |
 | B.8 | Forrestfield | State | 4 | ALP 54.10 | 2,228 | In (replaces Dawesville) |
 | B.9 | Riverton | State | 5, 6 | ALP 54.23 | 2,350 | In (replaces Murray-Wellington) |
-| B.10 | Secret Harbour (by-election 2026) | State | 6 | ON 57.19 | — | Partly in (Rockingham suburbs) |
+| B.10 | Secret Harbour (by-election 2026) | State | 6 | ON 57.19 | 3,987 | Partly in (Rockingham suburbs) |
 | B.11 | Bullwinkel | Federal | 4 (5) | ALP 50.51 | 1,066 | Partly in (Avon Valley out) |
 | B.12 | Fremantle | Federal | 6 | ALP 50.69 v IND | 1,400 | In |
 | B.13 | Moore | Federal | 3 | ALP 52.89 | 6,167 | In |
@@ -154,7 +154,7 @@ A high-turnout (91.8%), multicultural, owner-occupier seat. Community and faith 
 **In-scope part only:** City of Rockingham suburbs (Port Kennedy, Secret Harbour, Golden Bay, Karnup, Singleton). The Mandurah suburbs of Madora Bay and Lakelands are **outside scope** [S019].
 | Member | 2CP | Gap | Change | 2025 result | Turnout |
 |---|---|---|---|---|---|
-| Luke Herdegen (ON) | Herdegen 57.19% v Georgia Tree ALP 42.81% [S005] | — | ALP 2CP down 18.73 points on 2025 (derived: 61.54 → 42.81) | Paul Papalia ALP 17,011 (61.54%) v Mark Jones LIB 10,630 (38.46%) [S004] | 78.98% (2025: 83.84%) [S005][S004] |
+| Luke Herdegen (ON) | Herdegen 15,851 (57.19%) v Georgia Tree ALP 11,864 (42.81%) [S005][S260] | 3,987 | ALP 2CP down 18.73 points on 2025 (derived: 61.54 → 42.81) | Paul Papalia ALP 17,011 (61.54%) v Mark Jones LIB 10,630 (38.46%) [S004] | 78.98% (2025: 83.84%) [S005][S004] |
 
 **What the numbers say:** One Nation's first Legislative Assembly seat [S006]. By-election turnout fell about five points on 2025 [S004][S005]. KQ2, KQ5.
 **Leverage note:** every party is watching. Local groups with practical proposals (commuting, family services, youth) will get attention from the member and from Labor and Liberal challengers alike.
@@ -239,8 +239,8 @@ Relevant here only through southern Rockingham, where it overlaps Secret Harbour
 - **Delivered:** `02-area-profile/appendix-B-seat-profiles.md` (B.0 seat table plus B.1–B.15 profiles).
 - **Key Questions covered:** KQ2 (primary), KQ1, KQ4, KQ5, KQ6, KQ9.
 - **Sources used:** S001, S004, S005, S006, S008, S019. **No new S-numbers** were needed: every figure comes from sources already logged.
-- **Confidence:** High for state and federal 2CP figures (re-checked against WAEC/AEC files on disk). Medium for the Secret Harbour by-election (single release, not on disk), for geography (ABC guides and polling-place assessment) and for ABC swings and turnout (secondary).
-- **Open questions:** five, listed above. Priorities: Secret Harbour re-check and Forrestfield/Riverton previous margins.
+- **Confidence:** High for state and federal 2CP figures (re-checked against WAEC/AEC files on disk) and for the Secret Harbour by-election counts, percentages, turnout and declaration date ([S260] and [S005]). Medium for geography (ABC guides and polling-place assessment) and for ABC swings and turnout (secondary).
+- **Open questions:** four, listed above. Priority: Forrestfield/Riverton previous margins.
 - **Legitimate-use test:** Passed. People named only in public roles; seats framed as responsiveness, not targets; leverage notes call for briefing every party's candidates equally; no action targets any group.
 
 ---
@@ -264,3 +264,9 @@ Relevant here only through southern Rockingham, where it overlaps Secret Harbour
 - **From:** PERTH-02 Area Profile Analyst
 - **To:** PERTH-07 Fact-Checker; copy PERTH-01 Editor-in-Chief
 - **Status:** CR-009 F05 applied. Raw Secret Harbour 2CP counts (15,851 / 11,864) and the derived 3,987 vote gap are no longer printed, because [S005] does not contain them. Percentages 57.19% / 42.81%, turnout 78.98% and the 9 Sep 2026 declaration remain on [S005], Confidence: High. The previous "re-check the counts" open item is closed by removal.
+
+## HANDOFF (CR-017 F07)
+- **From:** PERTH-02 Area Profile Analyst
+- **To:** PERTH-07 Fact-Checker (re-check changed lines); copy PERTH-01 Editor-in-Chief
+- **Branch:** perth-02/cr017-f07-secret-harbour
+- **Status:** CR-017 F07 applied. Secret Harbour two-candidate-preferred counts 15,851 and 11,864, and the 3,987 vote gap, are restored in Table B.0 and B.10 and are cited to [S260]. Percentages 57.19% / 42.81%, turnout 78.98% and the 9 Sep 2026 declaration remain on [S005]. Confidence: High. This pull request depends on the [S260] source-log row in PR #52. Do not merge until cleared.
