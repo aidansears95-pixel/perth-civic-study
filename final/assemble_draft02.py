@@ -201,7 +201,7 @@ def section8():
 def app_b():
     t = clean("02-area-profile/appendix-B-seat-profiles.md")
     t = put(t, r"## Appendix B", fig("B.0", "The 15 Appendix B seats (ten state districts, five federal divisions) by two-candidate-preferred margin. Listed because members have reason to respond, not as targets. Margins come from rounded 2CP percentages.",
-                                    "WAEC 2025 State Election results [S004]; WAEC Secret Harbour by-election [S005]; AEC 2025 federal results [S008]; Table B.0. KQ2.", "fig-b-0-seats-2cp-margin"), before=r"## B\.1 ")
+                                    "WAEC 2025 State Election results [S004]; WAEC Secret Harbour by-election [S005][S260]; AEC 2025 federal results [S008]; Table B.0. KQ2.", "fig-b-0-seats-2cp-margin"), before=r"## B\.1 ")
     return tidy(cites(t))
 
 def heading(block, new): return re.sub(r"^#+\s+[^\n]*\n", new + "\n", block, count=1)

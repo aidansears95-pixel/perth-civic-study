@@ -77,7 +77,7 @@ Plain-language meanings of the frameworks, abbreviations and grades used in this
 |---|---|
 | **A–F (reliability of a source)** | A completely reliable; B usually reliable; C fairly reliable; D not usually reliable; E unreliable; F reliability cannot be judged |
 | **1–6 (credibility of a claim)** | 1 confirmed by other sources; 2 probably true; 3 possibly true; 4 doubtful; 5 improbable; 6 truth cannot be judged |
-| **Combined grade** | A letter and a number, for example A1 or B3, recorded in the master source log `sources/source-log.csv` |
+| **Combined grade** | A letter and a number, for example A1 or B3, recorded in the master source log |
 | **High / Medium / Low** | The reader's confidence label on a claim. High: independently confirmed or re-derived from a primary official source. Medium: consistent with the sources but not fully re-derived, resting on a secondary report, or a labelled assessment. Low: thin, self-reported or otherwise flagged. Full rules in Appendix E |
 
 ---

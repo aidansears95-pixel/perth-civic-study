@@ -39,7 +39,7 @@ A link count measures documented public ties, not size, influence or intent. The
 
 **Maps.** Figure 2.1 is drawn from ABS ASGS Edition 3 Local Government Areas 2024 boundaries in MGA2020 Zone 50, generalised to about 60 m, with scale bars, a north arrow, and hatching so regions can be read without colour [S242]. Serpentine-Jarrahdale and Peel appear only as unlabelled context. The base map and the Classic Formal style module are in `08-visuals/`.
 
-**Source numbering.** One master sequence (S001, S002, …) is used for the whole study and is kept in `sources/source-log.csv`, with each source's reliability grade (A–F) and claim credibility (1–6). Every figure is cited to an original public source. Where a figure could not be traced to an original public source for the 29 councils, it is removed or stated as not available; it is not carried forward on an unpublished compilation.
+**Source numbering.** One master sequence (S001, S002, …) is used for the whole study and is kept in the master source log, with each source's reliability grade (A–F) and claim credibility (1–6). Every figure is cited to an original public source. Where a figure could not be traced to an original public source for the 29 councils, it is removed or stated as not available; it is not carried forward on an unpublished compilation.
 
 **Climate 200 itemisation (open).** Whether Climate 200 gifts are itemised in the public 2025 federal candidate return of Nathan Barton (Independent candidate, Moore, in scope) was not checked. This remains an open item (Appendix I, OQ-29); no amount is quoted here.
 

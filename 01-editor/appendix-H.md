@@ -2,7 +2,7 @@
 ## Appendix H: Compiler methodology and notes
 **Version 1.2-draft-PERTH-01-2026-11-22** · as at Sunday 22 November 2026 (AWST, UTC+8) · Classic Formal
 
-This appendix says how this edition was compiled: its scope and reader, the order in which it was drafted, fact-checked and assembled, the method notes that apply across sections, and how the appendices are lettered. Method definitions adopted during fact-check (including E-D1 and E-D2) are in Appendix E. Data-handling notes are in Appendix F. The master source log is `sources/source-log.csv`. Appendix I is the open questions register.
+This appendix says how this edition was compiled: its scope and reader, the order in which it was drafted, fact-checked and assembled, the method notes that apply across sections, and how the appendices are lettered. Method definitions adopted during fact-check (including E-D1 and E-D2) are in Appendix E. Data-handling notes are in Appendix F. Appendix I is the open questions register.
 
 ---
 
@@ -54,7 +54,7 @@ This appendix says how this edition was compiled: its scope and reader, the orde
 
 ## H.3 Appendices and lettering
 
-The appendices of this edition are lettered as follows. Appendix I is the open questions register. The master source log (`sources/source-log.csv`) is a data file and does not carry an appendix letter.
+The appendices of this edition are lettered as follows. Appendix I is the open questions register. The master source log is a data file and does not carry an appendix letter.
 
 | Appendix | Title |
 |---|---|

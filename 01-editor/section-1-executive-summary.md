@@ -2,7 +2,7 @@
 ## Section 1: Executive summary
 **Version 1.2-draft-PERTH-01-2026-11-22** · as at Sunday 22 November 2026 (AWST, UTC+8) · Classic Formal
 
-**Conventions.** This summary answers Key Questions KQ1–KQ9 from the fact-checked sections. It introduces no new facts or sources. Citations are to the master log `sources/source-log.csv` ([S001]…). Reader confidence: High / Medium / Low. People are named only in their public roles. Section 7 is described, not used as a target list. No recommended action targets left-side groups.
+**Conventions.** This summary answers Key Questions KQ1–KQ9 from the fact-checked sections. It introduces no new facts or sources. Citations are to the master source log ([S001]…). Reader confidence: High / Medium / Low. People are named only in their public roles. Section 7 is described, not used as a target list. No recommended action targets left-side groups.
 
 ---
 
@@ -61,7 +61,7 @@ Option A puts service roles and incorporated associations in the growth corridor
 
 **SH-05 note (sixth).** A safety walk and sourced note to council and the local police district office, with the police caveat that precinct rates are not neighbourhood rates, also scores 29, and ranks sixth. Confidence: Low–Medium. **Weighting sensitivity (Section 8.9):** under equal weights SH-06 would rank first, and under an Impact ×2 weighting it would tie for first with SH-01 and SH-02. The published top five depends on the Impact ×3 weight, which is retained because KQ9 asks where starting will most increase capacity. Confidence: Medium for the ranking method.
 
-**Time-critical grant companion (Section 8.9.5), not in the top five.** If a group is already incorporated and has an ABN, a Stronger Communities Programme Round 10 nomination enquiry to the local federal MP's office is time-critical: MP nominations close on 30 November 2026 at 5:00pm AEDT (2:00pm AWST) [S298]; invited applications close 19 January 2027. Re-read the official page before acting (Section 8.7; Section 8.9).
+**Grant companion (Section 8.9.5), not in the top five.** MP nominations for Stronger Communities Programme Round 10 closed on 30 November 2026 at 5:00pm AEDT (2:00pm AWST) [S298]. If a group is already incorporated and has an ABN, invited applications close 19 January 2027. Re-read the official page before acting (Section 8.7; Section 8.9).
 
 Three lines of effort carry the option: fix directly; build the base and institutions; and lawful pressure through civic levers, all under a protective line (privacy, safety, authorisation, independence and succession) set out in Section 8.10 (Section 8.2). The main risks, tested in the pre-mortem, are party capture, lobbying before building, ignoring the government of the day, misuse of service roles, burnout, and a privacy or authorisation breach (Section 8.6).
 
@@ -69,7 +69,7 @@ Three lines of effort carry the option: fix directly; build the base and institu
 
 ## 1.3 Open items
 
-Open, monitoring and resolved questions are listed in Appendix I, issued on 16 November 2026 (AWST). Source grades remain in the master source log (`sources/source-log.csv`).
+Open, monitoring and resolved questions are listed in Appendix I, issued on 16 November 2026 (AWST) and updated on 23 November 2026, when OQ-01 was closed [S260]. Source grades remain in the master source log.
 
 The High-impact open items in that register are:
 
@@ -80,4 +80,4 @@ The High-impact open items in that register are:
 ---
 
 ### What this means for organisers
-Choose Option A. In the next few weeks, take up a service role or a "bring a mate" session (SH-01 or SH-02), and do the reform-bill briefing in December 2026 (SH-06) because the bill will not wait. If the group is already incorporated, treat a Stronger Communities Round 10 nomination enquiry as time-critical: MP nominations close at 2:00pm AWST on 30 November 2026 [S298]; re-read the official page first (Section 8.7; Section 8.9). Book a room for a "How to stand" session and identify the six people for a first association before the end of January 2027. Brief every party on the same evidence. Keep party work off the premises of any brigade, RSL, shed, club, P&C, church or charity. Do not treat Section 7 as a target list, and do not organise as if Serpentine-Jarrahdale or Peel were in this study. The detailed plan, measures and calendar are in Section 8 and Appendix J; the one-page reminder is Appendix A.
+Choose Option A. In the next few weeks, take up a service role or a "bring a mate" session (SH-01 or SH-02), and do the reform-bill briefing in December 2026 (SH-06) because the bill will not wait. If the group is already incorporated, note that Stronger Communities Round 10 MP nominations closed at 2:00pm AWST on 30 November 2026 [S298]; re-read the official page first (Section 8.7; Section 8.9). Book a room for a "How to stand" session and identify the six people for a first association before the end of January 2027. Brief every party on the same evidence. Keep party work off the premises of any brigade, RSL, shed, club, P&C, church or charity. Do not treat Section 7 as a target list, and do not organise as if Serpentine-Jarrahdale or Peel were in this study. The detailed plan, measures and calendar are in Section 8 and Appendix J; the one-page reminder is Appendix A.
