@@ -1,5 +1,5 @@
-"""Figure 3.2 - sub-region at a glance. Data: final draft Section 3.10 sub-region cards (3.10.1-3.10.6) fact rows:
-ERP 2025 and growth [S002]; born overseas, Christian, ever ADF (Census 2021, population-weighted by PERTH-02) [S003];
+"""Figure 3.2 - sub-region at a glance. Data: cleared text, Section 3.10 sub-region cards (3.10.1-3.10.6) fact rows:
+ERP 2025 and growth [S002]; born overseas, Christian, ever ADF (Census 2021, population-weighted in Section 3) [S003];
 2025 council contests (uncontested) and turnout range [S009]. Area km2 omitted (its source is not named in the 3.10
 fact-row note). Values printed exactly as in the cards. No new data.
 Round 3 (21 Nov 2026): two rows added from the cleared text - non-pitch venues per 10,000 residents (Table 4.1, parsed
@@ -17,7 +17,7 @@ D = {1: (190181, 1.7, "1.7%", 38.3, 36.7, 2.2, "2.2%", 15, 2, "15 (2)", 26.7, 32
      5: (366506, 2.1, "2.1% (Armadale 3.1%)", 43.6, 38.5, 2.1, "2.1%", 13, 3, "13 (3)", 28.9, 31.7),
      6: (518768, 2.8, "2.8% (Kwinana 4.6%)", 32.6, 42.3, 4.0, "4.0% (Rockingham 6.5%)", 22, 1, "22 (1)", 28.0, 39.8)}
 assert sum(v[0] for v in D.values()) == 2284706  # Table 2.1 study-area total
-# Table 4.1, last column: total excluding pitches per 10k residents (parsed from the cleared draft)
+# Table 4.1, last column: total excluding pitches per 10k residents (parsed from the cleared text)
 T = open("../final/perth-civic-study-v1.2-draft-01-2026-11-16.md", encoding="utf-8").read().splitlines()
 t0 = next(i for i, l in enumerate(T) if l.startswith("Table 4.1 OSM-mapped community venues"))
 VEN = {}
@@ -72,18 +72,17 @@ for r, (lab, val, txt, kind, xmax) in enumerate(ROWS):
             for j in range(3):
                 ax.add_patch(plt.Rectangle((x + j * 0.13, yb - 0.09), 0.11, 0.18, fc=CAPTION if j < val(k) else BG, alpha=0.75 if j < val(k) else 1,
                                            ec=TEXT, lw=0.4))
-fig.text(0.02, 0.985, wrap_to("Northern suburbs is the largest sub-region but has the fewest non-pitch venues per resident; "
-         "the Western suburbs are the only sub-region where documented Liberal presence is strong", 8.8, W - 0.3), fontsize=8.8, va="top")
+# CR-019 F11: no in-chart headline; caption and source are recorded for the assembler, not drawn.
 fig.text(0.02, 0.215, wrap_to("Bars are scaled within each row. Contests: grey = contests, black = uncontested. Turnout: black line spans the "
          "range in the card, on a 0–45% scale. Liberal presence: one to three boxes for Thin, Partial or Strong (Section 6.8 coverage "
          "assessment of documented seats, branches and activity, not a headcount; Nationals WA thin to absent in all six). Venues: "
          "OpenStreetMap features excluding AFL and cricket pitches, a lower bound, not an inventory. Swatches match Figure 2.1. "
          "Brackets: the LGA value the card itself highlights.", 6.2, W - 0.3), fontsize=6.2, color=CAPTION, va="top")
-fig.text(0.02, 0.125, wrap_to("Figure 3.2.  The six sub-regions at a glance: population and growth, Census 2021 shares, venues, 2025 council "
-         "contests and turnout, and documented Liberal presence, exactly as in the sub-region cards (3.10.1–3.10.6), Table 4.1 and "
-         "Section 6.8. Census 2021 figures stand until the June 2027 release. Study area 2,284,706 residents (Table 2.1). "
-         "Descriptive only. KQ1, KQ2, KQ5, KQ8.", 7.4, W - 0.3), fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.01, wrap_to("Source: Section 3.10 cards: ABS ERP 2024–25 [S002]; ABS Census 2021 by LGA, population-weighted [S003]; "
-         "WAEC 2025 local government report, Appendices 2 and 9 [S009]; Table 4.1 OpenStreetMap extract 15 Nov 2026 [S167]; "
-         "Section 6.8 [S073][S186][S198][S026][S196].", 6.3, W - 0.3), fontsize=6.3, color=CAPTION, va="bottom")
+caption(fig, "Figure 3.2.", "The six sub-regions at a glance: population and growth, Census 2021 shares, venues, 2025 council "
+        "contests and turnout, and documented Liberal presence, exactly as in the sub-region cards (3.10.1–3.10.6), Table 4.1 and "
+        "Section 6.8. Census 2021 figures stand until the June 2027 release. Study area 2,284,706 residents (Table 2.1). "
+        "Descriptive only. KQ1, KQ2, KQ5, KQ8.",
+        "Section 3.10 cards: ABS ERP 2024–25 [S002]; ABS Census 2021 by LGA, population-weighted [S003]; "
+        "WAEC 2025 local government report, Appendices 2 and 9 [S009]; Table 4.1 OpenStreetMap extract 15 Nov 2026 [S167]; "
+        "Section 6.8 [S073][S186][S198][S026][S196].")
 save_all(fig, "fig-3-2-subregion-glance")

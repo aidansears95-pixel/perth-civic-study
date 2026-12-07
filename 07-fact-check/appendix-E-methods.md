@@ -1,6 +1,6 @@
 # Greater Perth Civic Area Study and Engagement Plan
 ## Appendix E: Methods, Grading and Verification
-**Version 1.2** · issued Monday 16 November 2026 (AWST, UTC+8)
+*Issued with the first edition; last revised 23 November 2026 (AWST, UTC+8).*
 
 This appendix records the methods, source grading and verification practice used in this edition. It expands the earlier working file (E-D1 and E-D2 only). Those decision IDs are retained, because Appendices F and H refer to them. No new research was undertaken for this edition; the text restates practice already recorded in the study's check reports (CR-001 onward) and the master source log.
 
@@ -50,11 +50,11 @@ A section may carry mixed confidence. For example, Secret Harbour percentages, t
 
 **S-number rules.** S-numbers are assigned centrally in one master source log. The log for this edition runs S001–S331.
 
-Duplicates are flagged rather than deleted: S220 is marked "DUPLICATE of S169 — do not cite; use [S169]"; S168 is the same ACNC dataset as S063 and either may be cited. Provisional IDs (for example P01-nn, P04-nn, P06-nn) are replaced by master S-IDs before publication. Citations in the study use only logged `[Snnn]` IDs; S220 is not cited as a source.
+Duplicates are flagged rather than deleted: S220 is marked "DUPLICATE of S169 — do not cite; use [S169]"; S168 is the same ACNC dataset as S063 and either may be cited. Working IDs used before a source is logged (for example P01-nn, P04-nn, P06-nn) are replaced by master S-IDs before publication. Citations in the study use only logged `[Snnn]` IDs; S220 is not cited as a source.
 
 ## E.3 Verification workflow
 
-Each section is checked after drafting, and the findings are graded Critical, Major or Minor. Required fixes are applied, the changed lines are re-checked, and only then is the section cleared for assembly. Assembly consistency is checked after reassembly. A final consistency pass was run on the reassembled text (CR-008).
+Each section is checked after drafting, and the findings are graded Critical, Major or Minor. Required fixes are applied, the changed lines are re-checked, and only then is the section cleared for assembly. Assembly consistency is checked after reassembly. A final consistency pass was run on the reassembled text (CR-008). Later checks (CR-009 to CR-019) covered the amendments, the owners' fixes and the final assembly of this edition.
 
 Each check report records a verdict, priority or standing-standard tests, findings with required fixes, and remaining open questions. Later light checks (CR-005, CR-006, CR-007 and CR-008) tested consistency with already-cleared figures and did not re-derive every earlier number from primary returns.
 

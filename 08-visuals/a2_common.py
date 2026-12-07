@@ -1,7 +1,7 @@
-"""Parse PERTH-09's Amendment A2 tables (8.7b sectors, 8.8b ventures) and the venture sequence at run time.
+"""Parse the economic and cultural scan tables (8.7b sectors, 8.8b ventures) and the venture sequence at run time.
 Scores with a trailing 'a' are assessments (no direct public source; Low confidence for that criterion)."""
 import re, glob
-SRC = sorted(glob.glob("../09-economic-cultural/v1.2-draft-09-*.md"))[-1]   # newest PERTH-09 draft with the A2 parts
+SRC = sorted(glob.glob("../09-economic-cultural/v1.2-draft-09-*.md"))[-1]   # newest Section 8 scan file (economic and cultural parts)
 L = open(SRC, encoding="utf-8").read().splitlines()
 
 def table(first):

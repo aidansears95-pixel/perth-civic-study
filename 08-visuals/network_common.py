@@ -13,6 +13,9 @@ Round 3 (21 Nov 2026):
 - The sidebar splits each count by tie type, so a reader can see what a count is made of.
 - Labels are placed by one greedy rule (try nearby positions, keep the one that covers the fewest other labels,
   markers and lines)."""
+import os, sys
+if os.environ.get("PYTHONHASHSEED") != "0":  # string-hash order reaches the layout (Figure 7.1), so fix it for a
+    os.execve(sys.executable, [sys.executable] + sys.argv, {**os.environ, "PYTHONHASHSEED": "0"})  # reproducible export
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt, networkx as nx, numpy as np
 from collections import Counter
@@ -251,20 +254,19 @@ def legend(fig, used, y, has_events):
 
 def network_figure(D, G, stem, *, parties, title, side_title, side_note, used, footnote, cap_label, cap_text, cap_source,
                    net_h=4.6, dmin=0.5, k=2.2):
-    """One page-width figure: title, network, two-column sidebar, legend, notes, caption. Same for 6.1 and 7.1."""
+    """One page-width figure: network, two-column sidebar, legend, notes. Same for 6.1 and 7.1.
+    CR-019 F11: no in-chart headline (title kept in the call for reference only) and no caption or source block;
+    caption() records them for the assembler, which sets them as text under the image (Appendix G)."""
     counts = dict(G.degree()); rows = -(-G.number_of_nodes() // 2); RH = 0.112
     has_events = any(D.nodes[n].get("kind") == "event" for n in D)
     tw = W - 0.25
     snote = wrap_to(side_note, FS["note"], tw); foot = wrap_to(footnote, FS["note"], tw)
-    cap = wrap_to(f"{cap_label}  {cap_text}", FS["cap"], tw); src = wrap_to(f"Source: {cap_source}", FS["note"], tw)
     lh = lambda t, fs: (t.count("\n") + 1) * fs * 1.22 / 72 + 0.08
-    blocks = [("top", 0.10), ("title", 0.36), ("net", net_h), ("gap", 0.06), ("side", 0.34 + rows * RH),
-              ("snote", lh(snote, FS["note"])), ("legend", 0.80), ("foot", lh(foot, FS["note"])),
-              ("cap", lh(cap, FS["cap"])), ("src", lh(src, FS["note"]))]
+    blocks = [("top", 0.10), ("net", net_h), ("gap", 0.06), ("side", 0.34 + rows * RH),
+              ("snote", lh(snote, FS["note"])), ("legend", 0.80), ("foot", lh(foot, FS["note"]))]
     H = sum(h for _, h in blocks); fig = plt.figure(figsize=(W, H)); y = H; at = {}
     for name, h in blocks: y -= h; at[name] = (y / H, h / H)
     top = lambda b: at[b][0] + at[b][1] - 0.03 / H
-    fig.text(0.02, at["title"][0] + at["title"][1] * 0.5, title, fontsize=FS["title"], va="center")
     ax = fig.add_axes([0.01, at["net"][0], 0.98, at["net"][1]])
     pos = layout(D, dmin=dmin, k=k)
     draw_network(fig, ax, D, pos, counts)
@@ -273,7 +275,6 @@ def network_figure(D, G, stem, *, parties, title, side_title, side_note, used, f
     fig.text(0.02, top("snote"), snote, fontsize=FS["note"], color=CAPTION, va="top")
     legend(fig, used, top("legend"), has_events)
     fig.text(0.02, top("foot"), foot, fontsize=FS["note"], color=CAPTION, va="top")
-    fig.text(0.02, top("cap"), cap, fontsize=FS["cap"], style="italic", color=CAPTION, va="top")
-    fig.text(0.02, top("src"), src, fontsize=FS["note"], color=CAPTION, va="top")
+    caption(fig, cap_label, cap_text, cap_source)
     save_all(fig, stem)
     return fig, pos

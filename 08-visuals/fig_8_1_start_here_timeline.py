@@ -19,7 +19,7 @@ SPANS = {
  "SH-04": ("Incorporate a local association", [(START, D(2027,2,14), "six voting members"), (D(2027,2,15), D(2027,3,31), "lodge; first association")],
      [(D(2027,6,30), "three associations")]),
  "SH-05": ("Safety walk and sourced note", [(START, D(2026,12,11), "request council safety plans")], []),
- "SH-06": ("LG reform bill briefing", [(START, D(2026,12,4), "draft"), (D(2026,12,5), D(2026,12,18), "send letters")], []),
+ "SH-06": ("LG reform bill briefing", [(START, D(2026,12,4), "prepare"), (D(2026,12,5), D(2026,12,18), "send letters")], []),
 }
 T = open("../06-engagement/8.9-ranked-start-here.md", encoding="utf-8").read().splitlines()
 h = next(i for i, l in enumerate(T) if l.startswith("| Rank | ID | Start-here action"))
@@ -80,19 +80,16 @@ for t in ax.get_yticklabels():
 ax.xaxis.set_major_locator(mdates.MonthLocator()); ax.xaxis.set_major_formatter(mdates.DateFormatter("%b\n%Y"))
 ax.tick_params(axis="x", labelsize=6.4); ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0)
 plt.tight_layout(rect=(0, 0.22, 1, 0.95))
-fig.text(0.02, 0.985, "Most top-five first steps fall before the 90-day review; SH-06, ranked fifth, must be sent by 18 Dec 2026",
-         fontsize=8.4, va="top")
+# CR-019 F11: no in-chart headline; caption and source are recorded for the assembler (caption()), not drawn.
 ly = 0.205
 fig.text(0.02, ly, "◆", fontsize=6.8, **SYM); fig.text(0.04, ly, "deadline or milestone (Table 8.9b; Appendix J)", fontsize=6.4)
 fig.text(0.37, ly, MARKS["priority"], color=PRIORITY, fontsize=6.8, **SYM)
 fig.text(0.39, ly, "SH-06, time-critical (burgundy)", fontsize=6.4)
 fig.text(0.02, ly - 0.035, "Bars run from plan start, 16 Nov 2026, to the stated deadline. Row label: rank, ID (score /35).",
          fontsize=6.2, color=CAPTION)
-cap = wrap_to("Figure 8.1.  Timeline of the top-five start-here actions in Table 8.9b (SH-01 to SH-04 and SH-06), as at "
-              "22 November 2026 (AWST). Windows and milestones from Appendix J; ranks and scores from Table 8.9b. "
-              f"{SIXTH[1]} ranks {SIXTH[0]}th (score {SIXTH[2]}) and is not shown. † service-only host (Section 5.8). "
-              "Every action is lawful public civic activity; none targets any group.", 7.4, W - 0.3)
-fig.text(0.02, 0.13, cap, fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.012, wrap_to("Source: Section 8.9.3 Table 8.9b; Appendix J (J.1, J.2) [S167][S003][S236][S009][S221][S222]"
-         "[S237][S010][S175]. KQ9, KQ3, KQ4, KQ7.", 6.4, W - 0.3), fontsize=6.4, color=CAPTION, va="bottom")
+caption(fig, "Figure 8.1.", "Timeline of the top-five start-here actions in Table 8.9b (SH-01 to SH-04 and SH-06), as at "
+        "22 November 2026 (AWST). Windows and milestones from Appendix J; ranks and scores from Table 8.9b. "
+        f"{SIXTH[1]} ranks {SIXTH[0]}th (score {SIXTH[2]}) and is not shown. † service-only host (Section 5.8). "
+        "Every action is lawful public civic activity; none targets any group.",
+        "Section 8.9.3 Table 8.9b; Appendix J (J.1, J.2) [S167][S003][S236][S009][S221][S222][S237][S010][S175]. KQ9, KQ3, KQ4, KQ7.")
 save_all(fig, "fig-8-1-start-here-timeline")

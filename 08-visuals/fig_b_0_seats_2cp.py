@@ -1,5 +1,5 @@
 """Figure B.0 - the 15 Appendix B seats ranked by 2CP margin (winner's 2CP % minus 50).
-Data: final draft Appendix B, Table B.0 (2CP winner %, vote gap, sub-regions, scope) and profiles B.1-B.15
+Data: cleared text, Appendix B, Table B.0 (2CP winner %, vote gap, sub-regions, scope) and profiles B.1-B.15
 [S004] state 2025, [S005] Secret Harbour by-election 2026, [S008] federal 2025. No new data."""
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -17,7 +17,7 @@ SEATS = [
  ("Kingsley", "State", "ALP", 53.46, "1,914", "3", ""),
  ("Forrestfield", "State", "ALP", 54.10, "2,228", "4", ""),
  ("Riverton", "State", "ALP", 54.23, "2,350", "5, 6", ""),
- ("Secret Harbour", "State", "ON", 57.19, "3,987 (unverified)", "6", "by-election 2026; part in scope"),
+ ("Secret Harbour", "State", "ON", 57.19, "3,987", "6", "by-election 2026; part in scope"),
  ("Bullwinkel", "Federal", "ALP", 50.51, "1,066", "4 (5)", "part in scope"),
  ("Fremantle", "Federal", "ALP v IND", 50.69, "1,400", "6", ""),
  ("Moore", "Federal", "ALP", 52.89, "6,167", "3", ""),
@@ -47,8 +47,7 @@ ax.text(BAND, len(rows) - 0.25, "3.5-point band", fontsize=6.8, color=CAPTION, v
 ax.set_xlim(0, 12.5); ax.set_ylim(-0.6, len(rows) + 0.3)
 ax.set_xlabel("2CP margin, percentage points (winner's two-candidate-preferred % minus 50)", fontsize=7.4)
 ax.xaxis.grid(True, color=RULE, lw=0.5); ax.set_axisbelow(True)
-ax.set_title("Eleven of the 15 Appendix B seats sit within 3.5 points; Kalamunda (82 votes) is closest",
-             loc="left", fontsize=8.8)
+# CR-019 F11: no in-chart headline; caption and source are recorded for the assembler (caption()), not drawn.
 from matplotlib.patches import Rectangle
 LEG = [(INSIDE, "", "Within the 3.5-point band (darker)"), (OUTSIDE, "", "Outside the band (lighter)"),
        (BG, "", "State district (S), 2025; Secret Harbour by-election 2026"), (BG, "////", "Federal division (F), 2025")]
@@ -57,12 +56,11 @@ for n, (fc, h, lab) in enumerate(LEG):
     ax.add_patch(Rectangle((0.64, y), 0.032, 0.035, transform=ax.transAxes, fc=fc, hatch=h, ec=TEXT, lw=0.5))
     ax.text(0.685, y + 0.017, lab, transform=ax.transAxes, va="center", fontsize=6.8)
 plt.tight_layout(rect=(0, 0.13, 1, 1))
-cap = wrap_to("Figure B.0.  The 15 Appendix B seats (ten state districts, five federal divisions) ranked by two-candidate-preferred "
-              "margin. Seat names (S) state, (F) federal. Secret Harbour, Bullwinkel and Canning are only partly in scope; vote counts "
-              "for Secret Harbour are unverified (percentages verified). Listed because members have reason to respond, not as targets. "
+cap = ("The 15 Appendix B seats (ten state districts, five federal divisions) ranked by two-candidate-preferred "
+              "margin. Seat names (S) state, (F) federal. Secret Harbour, Bullwinkel and Canning are only partly in scope. Secret Harbour "
+              "vote gap from the WAEC by-election results page [S260]. Listed because members have reason to respond, not as targets. "
               "Shading shows only whether a margin is inside the band. Margins computed from rounded 2CP %, so may differ by 0.01 from "
-              "WAEC (e.g. Fremantle 0.85 v 0.84).", 7.4, PRINT_WIDTH_IN - 0.3)
-fig.text(0.02, 0.125, cap, fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.012, wrap_to("Source: WAEC 2025 State Election results [S004]; WAEC Secret Harbour by-election [S005]; AEC 2025 federal "
-         "results [S008]; Appendix B Table B.0. KQ2.", 6.6, PRINT_WIDTH_IN - 0.3), fontsize=6.6, color=CAPTION, va="bottom")
+              "WAEC (e.g. Fremantle 0.85 v 0.84).")
+caption(fig, "Figure B.0.", cap, "WAEC 2025 State Election results [S004]; WAEC Secret Harbour by-election [S005][S260]; AEC 2025 federal "
+        "results [S008]; Appendix B Table B.0. KQ2.")
 save_all(fig, "fig-b-0-seats-2cp-margin")
