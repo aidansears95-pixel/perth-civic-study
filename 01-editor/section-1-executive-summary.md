@@ -69,11 +69,10 @@ Three lines of effort carry the option: fix directly; build the base and institu
 
 ## 1.3 Open items
 
-Open, monitoring and resolved questions are listed in Appendix I, issued on 16 November 2026 (AWST) and updated on 23 November 2026, when OQ-01 was closed [S260]. Source grades remain in the master source log.
+Open, monitoring and resolved questions are listed in Appendix I, issued on 16 November 2026 (AWST) and updated on 23 November 2026, when OQ-01 [S260] and OQ-13 [S244] were closed. Source grades remain in the master source log.
 
 The High-impact open items in that register are:
 
-- **OQ-13.** The volunteering rate for ages 25–34 behind G12 is reported in Section 5 (Section 8.9).
 - **OQ-16.** ACNC charity, P&C, shed and thin-board counts for the 29 councils and six sub-regions remain deferred (Sections 4 and 5).
 - **OQ-28.** Section 7.12 statutory funding totals were not re-derived this pass; the rows are labelled as recorded on the October extracts (Section 7.12).
 

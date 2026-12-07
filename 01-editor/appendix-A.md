@@ -19,6 +19,6 @@
 | **Measures (§8.5)** | Roles held; associations incorporated; questions and submissions; decisions won per quarter; volunteers retained; contested council seats in 2027; briefings across at least three parties |
 | **Main risks (§8.6)** | Party capture; lobbying before building; ignoring the government of the day; misuse of service roles; burnout; privacy or authorisation breach |
 | **Hard rules** | No action targets, counters or monitors any group, person or party; Section 7 used only for clash avoidance and issue-by-issue overlap; service only in non-partisan bodies; public roles only; authorise all electoral material |
-| **Open items** | Listed in Appendix I. High-impact open items: OQ-13 G12 25–34 rate (Section 5); OQ-16 ACNC 29-council counts deferred; OQ-28 Section 7.12 October extracts. Secret Harbour two-candidate-preferred counts (15,851 to 11,864) are cited to [S260] (Section 3.1) |
+| **Open items** | Listed in Appendix I. High-impact open items: OQ-16 ACNC 29-council counts deferred; OQ-28 Section 7.12 October extracts. Secret Harbour two-candidate-preferred counts (15,851 to 11,864) are cited to [S260] (Section 3.1) |
 | **Terms** | Abbreviations and frameworks are defined in Appendix K |
 | **Confidence** | High for election, population and housing facts; Medium for gap scores, the ranked list and the plan; Low where 29-council charity figures are not yet re-derived |

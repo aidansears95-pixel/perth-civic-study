@@ -111,7 +111,7 @@ The decision on those three entities is as stated in E-D2: give only the entity 
 
 Open, monitoring and resolved questions are recorded in Appendix I. This appendix does not restate that register.
 
-The High-impact items listed in Appendix I are OQ-13, OQ-16 and OQ-28, and the High-impact monitoring item is OQ-20 (later stages of Bill No. 79, [S237]). OQ-01 was closed on 23 November 2026: the Secret Harbour vote counts are cited to the official results page [S260] in Section 3 and Appendix B. The G12 25–34 volunteering rate has been re-derived for the 29 councils from Census 2021 G23 (11.6% against 15.2%) [S244] and is reported in Section 5; the register still lists OQ-13 as open. OQ-16 (deferred 29-council ACNC counts) and OQ-28 (Section 7.12 October extracts) are unchanged.
+The High-impact items listed in Appendix I are OQ-16 and OQ-28, and the High-impact monitoring item is OQ-20 (later stages of Bill No. 79, [S237]). OQ-01 was closed on 23 November 2026: the Secret Harbour vote counts are cited to the official results page [S260] in Section 3 and Appendix B. The G12 25–34 volunteering rate has been re-derived for the 29 councils from Census 2021 G23 (11.6% against 15.2%) [S244] and is reported in Section 5; OQ-13 was closed on 23 November 2026. OQ-16 (deferred 29-council ACNC counts) and OQ-28 (Section 7.12 October extracts) are unchanged.
 
 Remaining method limitations include items still flagged Low or unverified in the cleared sections, area-based (not elector-weighted) district-to-LGA overlaps (OQ-03), and source-log housekeeping still open in Appendix I (including OQ-31 and the S041 dated-page recites, OQ-32).
 
