@@ -47,20 +47,18 @@ def panel(ax, rows, xmax, title, xlabel, keys, unit=1e6, key_loc=(0.62, 0.05)):
 
 def funding_figure(stem, title, panels, cap, src):
     """panels: list of dicts for panel(); stacked top to bottom, heights in proportion to their rows."""
-    tw = PRINT_WIDTH_IN - 0.25
-    cap = wrap_to(cap, FS["cap"], tw); src = wrap_to(src, FS["note"], tw); title = wrap_to(title, FS["title"], tw)
-    lh = lambda t, fs: (t.count("\n") + 1) * fs * 1.22 / 72
+    # CR-019 F11: no in-chart headline (title is kept in the call for reference only) and no caption or source block;
+    # caption() records them for the assembler. Panel titles (a), (b), (c) and each panel's key stay in-chart.
     hs = [len(p["rows"]) * ROW_IN + 0.15 for p in panels]
-    top_h = lh(title, FS["title"]) + 0.2; gap = 0.62; bot = lh(cap, FS["cap"]) + lh(src, FS["note"]) + 0.22
+    top_h = 0.1; gap = 0.62; bot = 0.1
     H = top_h + sum(hs) + gap * len(panels) + bot
     fig = plt.figure(figsize=(PRINT_WIDTH_IN, H))
-    fig.text(0.02, 1 - 0.08 / H, title, fontsize=FS["title"], va="top")
     y = H - top_h; axes = []
     for p, h in zip(panels, hs):
         y -= h + 0.08
         ax = fig.add_axes([0.30, y / H, 0.66, h / H]); axes.append(ax)
         panel(ax, **p); y -= gap - 0.08
-    fig.text(0.02, (bot - 0.08) / H, cap, fontsize=FS["cap"], style="italic", color=CAPTION, va="top")
-    fig.text(0.02, 0.06 / H, src, fontsize=FS["note"], color=CAPTION, va="bottom")
+    label, text = cap.split("  ", 1)
+    caption(fig, label, text, src.removeprefix("Source: "))
     save_all(fig, stem)
     return fig, axes

@@ -1,5 +1,5 @@
-"""Figure 8.7 - sector opportunity matrix (Amendment A2): Demand against Ease of entry, circle area = Network value,
-label = total /25. Data: Table 8.7b in PERTH-09's newest draft, parsed at run time (a2_common.py); totals asserted.
+"""Figure 8.7 - sector opportunity matrix (economic and cultural scan): Demand against Ease of entry, circle area = Network value,
+label = total /25. Data: Table 8.7b in the newest Section 8 economic and cultural scan file, parsed at run time (a2_common.py); totals asserted.
 Sectors only; no business or person named. Conditions of the market, not investment advice. Drawn at the A4 text width."""
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt, numpy as np
@@ -43,17 +43,15 @@ _place(fig, ax, items, blocks, [])
 for t, (xx, yy, ha) in {"higher demand, easier entry": (5.42, 5.42, "right"), "higher demand, harder entry": (0.58, 5.42, "left"),
                         "lower demand, easier entry": (5.42, 0.58, "right"), "lower demand, harder entry": (0.58, 0.58, "left")}.items():
     ax.text(xx, yy, t, fontsize=6.3, color=CAPTION, style="italic", ha=ha, va="top" if yy > 3 else "bottom")
-fig.text(0.02, 0.975, wrap_to("Housing trades, food-led hospitality and defence-adjacent services combine strong demand with "
-         "moderate entry costs; the direct defence supply chain and clean-energy installation have strong demand but harder entry", 8.6, W - 0.3), fontsize=8.6, va="top")
+# CR-019 F11: no in-chart headline; caption and source are recorded for the assembler (caption()), not drawn.
 fig.text(0.02, 0.205, wrap_to("Circle area = Network value (contact with households, councils and other businesses). Label = total of the five "
          "Table 8.7b criteria (Demand, Ease, Network, Durability, Policy resilience), out of 25. Dashed circle = Demand or Ease is an "
          "assessment (no direct public source; Low confidence for that score). Points with identical scores are offset slightly. "
          "Best sub-region for each sector is in Table 8.7b, read from Tables 3.3b and 3.3c (industry divisions are proxies for the sectors).", 6.3, W - 0.3), fontsize=6.3, color=CAPTION, va="top")
-fig.text(0.02, 0.115, wrap_to("Figure 8.7.  Sector opportunity scan (Amendment A2), re-scored 23 November 2026 (AWST) against the 29-council industry and "
-         "business-count tables: sector types only, scored on the published rubric. Conditions of the market, not investment, legal or "
-         "tax advice. KQ8, KQ3, KQ9.", 7.4, W - 0.3), fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.012, wrap_to("Source: Section 8.7, Table 8.7b (Jobs and Skills Australia 2026 shortage list; WA Workforce Strategy 2026–2030; "
-         "Henderson Defence Precinct; Small Business Development Corporation; Census 2021 industry of employment and ABS business counts, "
-         "Tables 3.3b and 3.3c; sources as cited in the table).", 6.3, W - 0.3),
-         fontsize=6.3, color=CAPTION, va="bottom")
+caption(fig, "Figure 8.7.", "Sector opportunity scan, scored 23 November 2026 (AWST) against the 29-council industry and "
+        "business-count tables: sector types only, scored on the published rubric. Conditions of the market, not investment, legal or "
+        "tax advice. KQ8, KQ3, KQ9.",
+        "Section 8.7, Table 8.7b (Jobs and Skills Australia 2026 shortage list; WA Workforce Strategy 2026–2030; "
+        "Henderson Defence Precinct; Small Business Development Corporation; Census 2021 industry of employment and ABS business counts, "
+        "Tables 3.3b and 3.3c; sources as cited in the table).")
 save_all(fig, "fig-8-7-sector-matrix")

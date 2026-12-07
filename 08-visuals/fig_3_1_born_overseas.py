@@ -1,5 +1,5 @@
-"""Figure 3.1 - born-overseas share by sub-region (Census 2021, population-weighted by PERTH-02).
-Data: final draft Section 3.4 (study-area 36.6%) and the 3.10.1-3.10.6 sub-region cards [S003]. No new data."""
+"""Figure 3.1 - born-overseas share by sub-region (Census 2021, population-weighted in Section 3).
+Data: cleared text, Section 3.4 (study-area 36.6%) and the 3.10.1-3.10.6 sub-region cards [S003]. No new data."""
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from classic_formal import *
@@ -20,8 +20,7 @@ ax.text(STUDY + 0.3, 5.55, f"29-council study area {STUDY}%", fontsize=8.5, colo
 ax.set_xlim(0, 50); ax.set_ylim(-0.6, 6.1)
 ax.set_xlabel("Residents born overseas, Census 2021 (% of residents)")
 ax.xaxis.grid(True, color=RULE, lw=0.6); ax.set_axisbelow(True)
-ax.set_title("Born-overseas share ranges from 30.7% (Western suburbs) to 43.6% (South-eastern suburbs)", loc="left", fontsize=11)
-plt.tight_layout(rect=(0, 0.13, 1, 1))
+plt.tight_layout()  # CR-019 F11: no in-chart headline and no band reserved for a caption
 caption(fig, "Figure 3.1.", "Residents born overseas by sub-region, Census 2021, population-weighted from ABS LGA data.\nDashed line: 29-council study area (36.6%). Bar fills and hatching match Figure 2.1. Census 2021 figures stand until the June 2027 release.",
         "ABS Census 2021 by LGA [S003]; Section 3.4 and sub-region cards 3.10.1–3.10.6. KQ1, KQ6, KQ8.", y=0.015)
 save_all(fig, "fig-3-1-born-overseas")

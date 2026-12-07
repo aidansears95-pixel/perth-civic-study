@@ -1,5 +1,5 @@
 """Figure 5.1 - gap matrix: the 19 gaps placed by Depth against Breadth (Section 5.4 scores, assessment).
-Data: final draft Section 5.4 scoring table (Depth, Breadth, Total /25, rank); ranks 1-5 = top five (5.5, 5.7),
+Data: cleared text, Section 5.4 scoring table (Depth, Breadth, Total /25, rank); ranks 1-5 = top five (5.5, 5.7),
 ranks 6-10 = rest of the ranked top 10 (5.5). No new data."""
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -39,7 +39,7 @@ ax.set_xlabel("Depth (how deeply felt)"); ax.set_ylabel("Breadth (how widely fel
 for sp in ("left", "bottom"): ax.spines[sp].set_visible(False)
 ax.tick_params(length=0)
 ax.text(5.48, 5.52, "deep and wide", ha="right", va="bottom", fontsize=8.8, color=CAPTION, style="italic")
-ax.set_title("Four of the top five gaps score 4 or more on both Depth and Breadth; G16 is study-wide but less deep", loc="left")
+# CR-019 F11: no in-chart headline; the caption is set as text under the image.
 lx = 0.5
 for mk, col, lab in [(MARKS["priority"], PRIORITY, "Top five (ranks 1–5; start-here actions in 5.7)"),
                      (MARKS["medium"], MEDIUM, "Ranks 6–10 (ranked top 10, 5.5)"), ("", CAPTION, "Ranks 11–19 (grey text)")]:

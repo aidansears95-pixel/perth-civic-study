@@ -27,14 +27,12 @@ ax.xaxis.tick_top(); ax.set_yticks(np.arange(6) + 0.5, [f"{NAMES[s]} ({n})" for 
 for sp in ax.spines.values(): sp.set_visible(False)
 ax.tick_params(length=0)
 plt.tight_layout(rect=(0, 0.25, 1, 0.93))
-fig.text(0.02, 0.985, "Audit: each Key Question is tagged in five of the six evidence sections; only Section 8 tags all nine",
-         fontsize=8.6, va="top")
+# CR-019 F11: no in-chart headline; caption and source are recorded for the assembler (caption()), not drawn.
 fig.text(0.02, 0.235, wrap_to("Cell: subsections tagged with the KQ / numbered subsections in the section (in brackets). Darker = larger "
          "share. A tag means the subsection is marked as answering the question; it is not a measure of depth.", 6.4, W - 0.3),
          fontsize=6.4, color=CAPTION, va="top")
-fig.text(0.02, 0.15, wrap_to("Figure H.1.  Key Question coverage audit by evidence section, Sections 3–8, as at 16 November 2026. "
-         "Counted from the KQ tags in the text. Key Questions as "
-         "approved 15 November 2026 (Section 2.1). For the reader's version see Figure 2.2. KQ1–KQ9.", 7.4, W - 0.3),
-         fontsize=7.4, style="italic", color=CAPTION, va="top")
-fig.text(0.02, 0.012, wrap_to("Source: this study's KQ tags in Sections 3–8. No external source.", 6.4, W - 0.3), fontsize=6.4, color=CAPTION, va="bottom")
+caption(fig, "Figure H.1.", "Key Question coverage by evidence section, Sections 3–8, as at 16 November 2026. "
+        "Counted from the KQ tags in the text. Key Questions as "
+        "approved 15 November 2026 (Section 2.1). For the reader's version see Figure 2.2. KQ1–KQ9.",
+        "this study's KQ tags in Sections 3–8. No external source.")
 save_all(fig, "fig-h-1-kq-coverage-audit")

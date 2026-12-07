@@ -1,6 +1,6 @@
 """Shared count for Figures 2.2 and H.1: which numbered subsections (N.M) in Sections 3-8 carry each KQ tag at least once
 (tag lines and inline [KQn] tags; ranges such as 'KQ1-KQ9' expanded).
-Data: final draft final/perth-civic-study-v1.2-draft-01-2026-11-16.md for Sections 3-6 and 8; Section 7 from
+Data: cleared text, final/perth-civic-study-v1.2-draft-01-2026-11-16.md for Sections 3-6 and 8; Section 7 from
 05-left-landscape/section-7-left-landscape.md (as updated by merged PR #8). Counted at run time. No new data."""
 import re, numpy as np
 

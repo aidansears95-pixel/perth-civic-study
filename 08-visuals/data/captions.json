@@ -1,0 +1,77 @@
+{
+ "fig-2-1-subregions-base": {
+  "caption": "The six approved sub-regions of Greater Perth: 29 local government areas (LGAs), each whole in one sub-region. Numbers in circles are the sub-region numbers used throughout the study. Small inner, western and adjoining LGAs are labelled in the detail panel. Map projection MGA2020 Zone 50; boundaries generalised to about 60 m. KQ1, KQ2.",
+  "label": "Figure 2.1.",
+  "source": "Australian Bureau of Statistics, Australian Statistical Geography Standard (ASGS), Local Government Areas 2024 [S242]; sub-region groupings as approved 15 Nov 2026."
+ },
+ "fig-2-2-kq-guide": {
+  "caption": "Where to find the answer to each Key Question, Sections 3–8, as at 16 November 2026. Questions shortened from Section 2.1 (approved 15 November 2026). Counted from the KQ tags in the text. KQ1–KQ9.",
+  "label": "Figure 2.2.",
+  "source": "this study's KQ tags in Sections 3–8. No external source."
+ },
+ "fig-3-1-born-overseas": {
+  "caption": "Residents born overseas by sub-region, Census 2021, population-weighted from ABS LGA data. Dashed line: 29-council study area (36.6%). Bar fills and hatching match Figure 2.1. Census 2021 figures stand until the June 2027 release.",
+  "label": "Figure 3.1.",
+  "source": "ABS Census 2021 by LGA [S003]; Section 3.4 and sub-region cards 3.10.1–3.10.6. KQ1, KQ6, KQ8."
+ },
+ "fig-3-2-subregion-glance": {
+  "caption": "The six sub-regions at a glance: population and growth, Census 2021 shares, venues, 2025 council contests and turnout, and documented Liberal presence, exactly as in the sub-region cards (3.10.1–3.10.6), Table 4.1 and Section 6.8. Census 2021 figures stand until the June 2027 release. Study area 2,284,706 residents (Table 2.1). Descriptive only. KQ1, KQ2, KQ5, KQ8.",
+  "label": "Figure 3.2.",
+  "source": "Section 3.10 cards: ABS ERP 2024–25 [S002]; ABS Census 2021 by LGA, population-weighted [S003]; WAEC 2025 local government report, Appendices 2 and 9 [S009]; Table 4.1 OpenStreetMap extract 15 Nov 2026 [S167]; Section 6.8 [S073][S186][S198][S026][S196]."
+ },
+ "fig-5-1-gap-matrix": {
+  "caption": "Gap matrix: the 19 gaps by Depth against Breadth (each scored 1–5). Total /25 adds Feasibility, Values fit and inverted Coverage. All scores are the study's assessments; ties ordered by Depth, then confidence, then Values fit. Shaded: both 4 or more. No gap scores 1 on either axis, so 1 is not shown.",
+  "label": "Figure 5.1.",
+  "source": "Section 5.4 scoring table; evidence for ranked gaps [S009][S010][S237][S175][S012][S013][S180][S236][S014][S015][S184]. KQ1, KQ3, KQ9."
+ },
+ "fig-6-1-right-network": {
+  "caption": "Right-side connection network, organisation level, as at 15 November 2026 (AWST): documented formal, disclosed-money and rivalry links from Section 6.6, with FY2024–25 amounts from Section 6.10. Section 6 did not record co-hosted events, so link counts are not comparable between Figures 6.1 and 7.1. Descriptive only; a link is drawn only where a public source records it. Same method, styling and sidebar scale as Figure 7.1. KQ5.",
+  "label": "Figure 6.1.",
+  "source": "Section 6.6 link table; Section 6.10 (AEC FY2024–25 party, associated-entity and donor returns) [S073][S188][S196][S026][S185]."
+ },
+ "fig-6-2-right-presence-by-subregion": {
+  "caption": "Right-side party presence by sub-region: Liberal Party (WA), Nationals WA and One Nation WA. Bands are the Section 6.8 Coverage assessment (documented seats, branches and activity), not a headcount, and are descriptive only. Business, common-interest and service bodies are not shown (statewide or not their role, 6.8–6.9). Nedlands is not counted as Liberal.",
+  "label": "Figure 6.2.",
+  "source": "Section 6.8 node evaluation and 6.9 network functions (assessment) [S073][S186][S198][S026][S196]. KQ5, KQ3."
+ },
+ "fig-6-3-right-funding": {
+  "caption": "Right-side funding, FY2024–25 (AEC returns): (a) total receipts by party or associated entity (AE); (b) Liberal (WA) receipts by itemised category. Each panel has its own scale. For comparison only, ALP (WA Branch) receipts were $15,476,384. Figure 6.3 uses AEC annual returns and Figure 7.2(a) uses WAEC state disclosure returns: different disclosure schemes with different thresholds and categories, so the two figures are not directly comparable. Individuals are aggregated and not named. Receipts include public funding and transfers, so they are not all donations. Descriptive only. KQ5.",
+  "label": "Figure 6.3.",
+  "source": "Section 6.10 tables (AEC annual-return CSVs downloaded 7 November 2026) [S073]."
+ },
+ "fig-7-1-left-network": {
+  "caption": "Left-side connection network, organisation level, as at 15 November 2026 (AWST): co-hosted public events (Table 7.10a, E1–E11 and E6b, Jul–Nov 2026) and structural ties listed in Section 7.10; link counts as in Table 7.10b. Section 6 did not record co-hosted events, so link counts are not comparable between Figures 6.1 and 7.1. Descriptive only, from public sources. Same method, styling and sidebar scale as Figure 6.1. KQ6.",
+  "label": "Figure 7.1.",
+  "source": "Section 7.10, Tables 7.10a and 7.10b [S035][S081][S049][S109][S042][S075][S034][S116][S033][S099][S032][S043][S113]; structural ties [S089][S149][S044][S088][S030][S156][S123][S127][S087][S073]."
+ },
+ "fig-7-2-left-funding": {
+  "caption": "Left-side funding, disclosed only, as recorded on the October extracts: (a) WAEC 2024–25 totals; (b) and (c) ACNC AIS FY24 revenue, grouped by the Section 7.11 categories. Each panel has its own scale. Panel (a) uses WAEC state disclosure returns and Figure 6.3 uses AEC annual returns: different disclosure schemes with different thresholds and categories, so the two figures are not directly comparable. National totals (e.g. EDO, HRLC, CFMEU) are not WA figures and are omitted. Street-level coalitions, socialist groups (other than the two parties), the Boorloo Activist Centre and movement media: Unknown (no statutory returns), which does not mean no funding. Individual donors are never named. Descriptive only. KQ6.",
+  "label": "Figure 7.2.",
+  "source": "Section 7.12 (WAEC and AEC 2024–25 returns; ACNC AIS FY24) and Section 7.11 categories [S087][S073][S027]."
+ },
+ "fig-8-1-start-here-timeline": {
+  "caption": "Timeline of the top-five start-here actions in Table 8.9b (SH-01 to SH-04 and SH-06), as at 22 November 2026 (AWST). Windows and milestones from Appendix J; ranks and scores from Table 8.9b. SH-05 ranks 6th (score 29) and is not shown. † service-only host (Section 5.8). Every action is lawful public civic activity; none targets any group.",
+  "label": "Figure 8.1.",
+  "source": "Section 8.9.3 Table 8.9b; Appendix J (J.1, J.2) [S167][S003][S236][S009][S221][S222][S237][S010][S175]. KQ9, KQ3, KQ4, KQ7."
+ },
+ "fig-8-7-sector-matrix": {
+  "caption": "Sector opportunity scan, scored 23 November 2026 (AWST) against the 29-council industry and business-count tables: sector types only, scored on the published rubric. Conditions of the market, not investment, legal or tax advice. KQ8, KQ3, KQ9.",
+  "label": "Figure 8.7.",
+  "source": "Section 8.7, Table 8.7b (Jobs and Skills Australia 2026 shortage list; WA Workforce Strategy 2026–2030; Henderson Defence Precinct; Small Business Development Corporation; Census 2021 industry of employment and ABS business counts, Tables 3.3b and 3.3c; sources as cited in the table)."
+ },
+ "fig-8-8-venture-sequence": {
+  "caption": "Cultural ventures scan and sequence, as at 22 November 2026 (AWST). Venture types only; every venture is lawful public cultural activity and none is aimed at any group. KQ8, KQ3, KQ9.",
+  "label": "Figure 8.8.",
+  "source": "Section 8.8, Table 8.8b and the venture sequence (sources as cited in the table)."
+ },
+ "fig-b-0-seats-2cp-margin": {
+  "caption": "The 15 Appendix B seats (ten state districts, five federal divisions) ranked by two-candidate-preferred margin. Seat names (S) state, (F) federal. Secret Harbour, Bullwinkel and Canning are only partly in scope. Secret Harbour vote gap from the WAEC by-election results page [S260]. Listed because members have reason to respond, not as targets. Shading shows only whether a margin is inside the band. Margins computed from rounded 2CP %, so may differ by 0.01 from WAEC (e.g. Fremantle 0.85 v 0.84).",
+  "label": "Figure B.0.",
+  "source": "WAEC 2025 State Election results [S004]; WAEC Secret Harbour by-election [S005][S260]; AEC 2025 federal results [S008]; Appendix B Table B.0. KQ2."
+ },
+ "fig-h-1-kq-coverage-audit": {
+  "caption": "Key Question coverage by evidence section, Sections 3–8, as at 16 November 2026. Counted from the KQ tags in the text. Key Questions as approved 15 November 2026 (Section 2.1). For the reader's version see Figure 2.2. KQ1–KQ9.",
+  "label": "Figure H.1.",
+  "source": "this study's KQ tags in Sections 3–8. No external source."
+ }
+}
