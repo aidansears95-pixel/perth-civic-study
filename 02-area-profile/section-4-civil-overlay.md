@@ -2,7 +2,7 @@
 ## Section 4: Civil considerations overlay
 **Version 1.2-draft-PERTH-02-2026-11-15** · as at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
-**Conventions.** Citations are to the master log `sources/source-log.csv`. Facts and assessments are labelled. Reader confidence: High / Medium / Low. Key Question tags (KQ1–KQ9) appear on every finding. Scope: the 29 WALGA metropolitan local governments [S001] in the six approved sub-regions (see Section 3). No LGA is split; Serpentine-Jarrahdale, Peel and the outer shires are out of scope. Working files: `02-area-profile/data/section4-osm-venues-by-lga.csv`, `overpass-query.ql` and `overpass-counts-raw.txt`.
+**Conventions.** Citations are to the master source log. Facts and assessments are labelled. Reader confidence: High / Medium / Low. Key Question tags (KQ1–KQ9) appear on every finding. Scope: the 29 WALGA metropolitan local governments [S001] in the six approved sub-regions (see Section 3). No LGA is split; Serpentine-Jarrahdale, Peel and the outer shires are out of scope.
 
 ---
 
