@@ -59,7 +59,7 @@ Plain-language meanings of the frameworks, abbreviations and grades used in this
 | **Incorporated association** | A not-for-profit body incorporated under the Associations Incorporation Act 2015 (WA), usually with the model rules [S221][S222] |
 | **Special electors' meeting** | A council meeting electors can require under the Local Government Act 1995 (WA) ss 5.27–5.28 [S184] |
 
-## K.4 Terms for the sector and venture scans (later release)
+## K.4 Terms for the sector and venture scans
 
 | Term | Meaning |
 |---|---|
@@ -69,6 +69,7 @@ Plain-language meanings of the frameworks, abbreviations and grades used in this
 | **ASIC** | Australian Securities and Investments Commission, the companies and financial-services regulator |
 | **APRA AMCOS** | The music rights bodies that license the public performance and copying of music, relevant to music series and events. Not the prudential regulator APRA |
 | **Co-operative** | A member-owned body under the Co-operatives Act 2009 (WA) |
+| **Amendment A2** | The extension of this study, approved on 21 November 2026, that added the sector opportunity scan, the cultural ventures scan and the grants and funding map to Sections 8.7 and 8.8. "A2" in Sections 8.2, 8.7 and 8.9 refers to it, not to the source grade A2 (Appendix E) |
 
 ## K.5 Source grading and confidence
 
@@ -76,7 +77,7 @@ Plain-language meanings of the frameworks, abbreviations and grades used in this
 |---|---|
 | **A–F (reliability of a source)** | A completely reliable; B usually reliable; C fairly reliable; D not usually reliable; E unreliable; F reliability cannot be judged |
 | **1–6 (credibility of a claim)** | 1 confirmed by other sources; 2 probably true; 3 possibly true; 4 doubtful; 5 improbable; 6 truth cannot be judged |
-| **Combined grade** | A letter and a number, for example A1 or B3, recorded in the master source log `sources/source-log.csv` |
+| **Combined grade** | A letter and a number, for example A1 or B3, recorded in the master source log |
 | **High / Medium / Low** | The reader's confidence label on a claim. High: independently confirmed or re-derived from a primary official source. Medium: consistent with the sources but not fully re-derived, resting on a secondary report, or a labelled assessment. Low: thin, self-reported or otherwise flagged. Full rules in Appendix E |
 
 ---

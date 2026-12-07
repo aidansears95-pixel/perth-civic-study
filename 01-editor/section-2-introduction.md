@@ -2,7 +2,7 @@
 ## Section 2: Introduction and purpose
 **Version 1.2-draft-PERTH-01-2026-11-22** · as at Sunday 22 November 2026 (AWST, UTC+8) · Classic Formal
 
-**Conventions.** Citations are to the master log `sources/source-log.csv` ([S001]…). Facts and assessments are labelled. Reader confidence: High / Medium / Low. Every finding carries the Key Question(s) it answers (KQ1–KQ9). Subsection numbering follows the Master Brief (Notes for Compilers, 24 October 2026), with Key Questions placed first in 2.1 as approved on 15 November 2026.
+**Conventions.** Citations are to the master source log ([S001]…). Facts and assessments are labelled. Reader confidence: High / Medium / Low. Every finding carries the Key Question(s) it answers (KQ1–KQ9). Subsection numbering follows the Master Brief (Notes for Compilers, 24 October 2026), with Key Questions placed first in 2.1 as approved on 15 November 2026.
 
 ---
 
@@ -63,7 +63,7 @@ Methods definitions adopted during fact-check (including the 6.10 donor rules) a
 
 **Scope (fact).** Greater Perth, in this study, means the 29 local governments in WALGA's metropolitan zones, as listed in the Local Government Directory 2026 [S001]. Each LGA sits whole in exactly one of six sub-regions. No LGA is split, and suburbs are not treated as local governments. Serpentine-Jarrahdale and the Peel region (Mandurah, Murray, Waroona, Boddington) are **out of scope**, as are the outer shires of Chittering, Gingin, Northam, Toodyay and York. Seats that cross the boundary are kept only where they overlap an in-scope LGA, and that is stated each time. Confidence: High. KQ1, KQ2.
 
-The six sub-regions were approved by the coordinator on 15 November 2026 (AWST). They are a study grouping for organisers, not WALGA zones.
+The six sub-regions were approved on 15 November 2026 (AWST). They are a study grouping for organisers, not WALGA zones.
 
 Table 2.1. Approved sub-regions and estimated resident population, 30 June 2025 [S002]
 
@@ -100,13 +100,13 @@ Work by the six sub-regions in Table 2.1, not by WALGA zones and not by any wide
 ## 2.4 Methodology, limits and update cadence
 **Tags: KQ4, KQ7, KQ9**
 
-- **Public sources only.** Statutory registers (ABS, AEC, WAEC, ACNC, ASX, Landgate), official party and organisation pages, mainstream media, and partisan outlets where nothing better exists. No private data, no infiltration, and no use of non-public material. Every citation uses a master source ID ([S001]…). Reliability is graded A–F and claim credibility 1–6 in the master source log (`sources/source-log.csv`).
+- **Public sources only.** Statutory registers (ABS, AEC, WAEC, ACNC, ASX, Landgate), official party and organisation pages, mainstream media, and partisan outlets where nothing better exists. No private data, no infiltration, and no use of non-public material. Every citation uses a master source ID ([S001]…). Reliability is graded A–F and claim credibility 1–6 in the master source log.
 - **Assessment versus fact.** Text marked *assessment* (or *inference*) is the compiler's judgement from the cited material. Facts are labelled as such, or are plainly empirical claims with a source.
 - **Confidence.** Key judgements carry a reader label: High (statutory or multiple independent sources), Medium (single good source or derived), or Low (self-reported, partisan, not re-checked, or a thin evidence base). Source-by-source Admiralty grades sit in the source log, not in the body text.
 - **People rule.** People are named only in public roles (MPs, office-bearers, official spokespeople). No private individuals, home addresses, family details or personal contacts. Individual donors are aggregated and not named; family trusts are treated as individuals (Appendix E, E-D1). Private investment companies that appear as disclosed donors on a public AEC return may be named by entity, amount and source only, with no link to the people behind them (Appendix E, E-D2).
 - **Section 7.** The left civic landscape is descriptive only. It may record where stated public positions overlap enough for lawful, issue-by-issue cooperation (KQ6). It carries no recommendations, tactics, inferred motives, or targeting. No action in Section 8 may target left-side groups. Organisation-level link counts and a "most connected" ranking, from public sources only, are given for both sides (Sections 6.6 and 7.10) under the conditions in Appendix F: no person-level centrality for private individuals, no group-watching indicators on lawful groups, and no group framed as a node to disrupt, isolate or counter. Every recommended action must pass the legitimate-use test: lawful public civic activity only.
 - **Key Question tags.** Every finding is tagged to one or more of KQ1–KQ9.
-- **Limits.** Census figures are from 2021 and stay that way until the first Census 2026 release (June 2027) [S003]. Disclosure records show only money above statutory thresholds; many national returns have no WA split (Section 6.10). OpenStreetMap is volunteer-mapped and incomplete; venue counts are a sample, not an inventory (Section 4) [S167]. Social media was not systematically reviewed. Office-holders change. ACNC charity counts have not been derived for the 29 councils, so no study-area charity total is given (Section 4; Appendix I, OQ-16). Figures that could not be traced to an original public source for the 29 councils were removed or are stated as not available. The sector and venture scans for 8.7 and 8.8 follow in a later release (Appendix F).
+- **Limits.** Census figures are from 2021 and stay that way until the first Census 2026 release (June 2027) [S003]. Disclosure records show only money above statutory thresholds; many national returns have no WA split (Section 6.10). OpenStreetMap is volunteer-mapped and incomplete; venue counts are a sample, not an inventory (Section 4) [S167]. Social media was not systematically reviewed. Office-holders change. ACNC charity counts have not been derived for the 29 councils, so no study-area charity total is given (Section 4; Appendix I, OQ-16). Figures that could not be traced to an original public source for the 29 councils were removed or are stated as not available. The sector and venture scans, and the grants and funding map, are in Sections 8.7 and 8.8 (Appendix F).
 - **Cadence.** A full refresh follows the 2026 Census release (June 2027) and each election. The next ordinary local government elections are on 16 October 2027 [S009]. Short updates, where issued, carry current events and calendars; every calendar in this study is marked "as at" its date. Unless a table gives its own "as at" date, the evidence in this edition is current as at 16 November 2026 (AWST).
 
 Competing explanations are not collapsed into one story. In the gap analysis (Section 5), at least two plausible accounts of why a gap exists are set out with the evidence that would distinguish them.
@@ -120,7 +120,7 @@ Competing explanations are not collapsed into one story. In the gap analysis (Se
 
 **Callout boxes:** ◆ Key finding · ➜ So what for organisers ("What this means for organisers") · ⚠ Limitation · ✱ Red team.
 
-**Figures and tables** are numbered by section (for example Figure 2.1, Table 3.1) and give their source underneath. Citation IDs link to the master source log (`sources/source-log.csv`), which also carries each source's grade. Cross-references use section numbers (3.10, 6.10, Appendix B).
+**Figures and tables** are numbered by section (for example Figure 2.1, Table 3.1) and give their source underneath. Citation IDs link to the master source log, which also carries each source's grade. Cross-references use section numbers (3.10, 6.10, Appendix B).
 
 **Party colours** on charts, when used: Labor red, Liberal blue, Nationals green, One Nation orange, Greens light green, independents grey. Labels always name the party, so the chart remains readable in greyscale.
 
@@ -140,7 +140,7 @@ Competing explanations are not collapsed into one story. In the gap analysis (Se
 | Visual style | Appendix G |
 | How this edition was compiled | Appendix H |
 | Terms and abbreviations | Appendix K |
-| Source grades and open questions | Master source log (`sources/source-log.csv`); Appendix I (open-questions register) |
+| Source grades and open questions | Master source log; Appendix I (open-questions register) |
 
 ---
 

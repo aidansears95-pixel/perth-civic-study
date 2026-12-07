@@ -2,9 +2,9 @@
 ## Appendix E: Methods, Grading and Verification
 *Issued with the first edition; last revised 23 November 2026 (AWST, UTC+8).*
 
-This appendix records the methods, source grading and verification practice used in this edition. Decision IDs E-D1 and E-D2 are referred to in Appendices F and H. The text restates practice recorded in the study's check reports (CR-001 onward), their re-checks, the assembly re-check, and the master source log (`sources/source-log.csv`).
+This appendix records the methods, source grading and verification practice used in this edition. Decision IDs E-D1 and E-D2 are referred to in Appendices F and H. No new research was undertaken for this appendix; the text restates practice recorded in the study's check reports (CR-001 onward), their re-checks and the master source log.
 
-Related files in the study's fact-check folder are the check reports and re-checks, `CR-assembly-recheck-2026-11-16.md`, Appendix I, and the funding-reproduction script `CR-002-funding-check.py`. The source log itself lives at `sources/source-log.csv` and does not carry an appendix letter.
+The study's check reports and re-checks, and Appendix I, record the verification work. The master source log does not carry an appendix letter.
 
 ## E.1 Purpose and scope
 
@@ -44,11 +44,11 @@ A combined grade is written as a letter and a number (for example A1, B3). Offic
 
 **Claim confidence.** High, Medium and Low are applied to claims, not to sources. High is used where a figure has been independently confirmed or re-derived from a primary official source. Medium is used where a claim is consistent with the sources but has not been fully re-derived, rests on a secondary report, or is a labelled Assessment. Low is used for unverified or otherwise flagged items, including claims not yet confirmed on an original public source.
 
-A section may carry mixed confidence. For example, Secret Harbour percentages, turnout and the 9 September 2026 declaration are treated as holding on [S005] at High confidence. The raw two-candidate-preferred counts are not in that media release; they are cited instead to the Commission's official results page [S260] (15,851 to 11,864, a margin of 3,987), confirmed on 23 November 2026. OQ-01 is closed in Appendix I.
+A section may carry mixed confidence. For example, Secret Harbour percentages, turnout and the 9 September 2026 declaration are treated as holding on [S005] at High confidence. The raw two-candidate-preferred counts are not in that media release; they are cited instead to the Commission's official results page [S260] (15,851 to 11,864, a margin of 3,987), confirmed on 23 November 2026. OQ-01 is closed in Appendix I (23 November 2026) [S260].
 
-**Source-log fields.** Each row in `sources/source-log.csv` carries: `id`, `title`, `publisher`, `url`, `date_published`, `date_accessed`, `reliability`, `credibility`, `used_in`, `added_by` and `notes`.
+**Source-log fields.** Each row in the master source log carries: `id`, `title`, `publisher`, `url`, `date_published`, `date_accessed`, `reliability`, `credibility`, `used_in`, `added_by` and `notes`.
 
-**S-number rules.** S-numbers are assigned centrally in one master source log. The log for this edition runs S001–S263.
+**S-number rules.** S-numbers are assigned centrally in one master source log. The log for this edition runs S001–S331.
 
 Duplicates are flagged rather than deleted: S220 is marked "DUPLICATE of S169 — do not cite; use [S169]"; S168 is the same ACNC dataset as S063 and either may be cited. Working IDs used before a source is logged (for example P01-nn, P04-nn, P06-nn) are replaced by master S-IDs before publication. Citations in the study use only logged `[Snnn]` IDs; S220 is not cited as a source.
 
@@ -56,20 +56,20 @@ Duplicates are flagged rather than deleted: S220 is marked "DUPLICATE of S169 �
 
 Each section is checked after drafting, and the findings are graded Critical, Major or Minor. Required fixes are applied, the changed lines are re-checked, and only then is the section cleared for assembly. Assembly consistency is checked after reassembly. A final consistency pass was run on the reassembled text (CR-008). Later checks (CR-009 to CR-019) covered the amendments, the owners' fixes and the final assembly of this edition.
 
-Each check report records the commit checked, a verdict, priority or standing-standard tests, findings with required fixes, and remaining open questions. Later light checks (CR-005, CR-006, CR-007 and CR-008) tested consistency with already-cleared figures and did not re-derive every earlier number from primary returns. Reports and re-checks live in this folder.
+Each check report records a verdict, priority or standing-standard tests, findings with required fixes, and remaining open questions. Later light checks (CR-005, CR-006, CR-007 and CR-008) tested consistency with already-cleared figures and did not re-derive every earlier number from primary returns.
 
 | Check | Section covered | Original verdict | Outcome |
 |---|---|---|---|
-| CR-001 | Section 3 (Area profile) | Pass with fixes, 0 Critical / 5 Major / 21 Minor (`7a2268c`) | Re-check cleared (`f6c835e`). Non-blocking opens remained at that check (Secret Harbour counts, OQ-01, since closed [S260]; OQ-03, OQ-04). |
-| CR-002 | Section 6, Appendices C and D (right-side), and 6.14 | Pass with fixes, 0 Critical / 6 Major / 22 Minor (`7719ec4`, `3e5aa6a`) | First re-check outstanding (`ab47a16`) on the 6.14 WA Socialists footprint. Re-check 2 cleared (`0c7538d`). |
-| CR-003 | Section 7 (Left civic landscape; descriptive only) | Pass with fixes, 0 Critical / 4 Major / 12 Minor (`82b358a`; report `dd56fa6`) | Re-check cleared (`6ef503b`), subject to a mechanical [S231] citation swap, later applied (`073f1cc`). |
-| CR-004 | Section 4 (Civil overlay) and Appendix B (Seat profiles) | Pass with fixes, 0 Critical / 1 Major / 6 Minor (`a6dba2f`, `f86c385`; report `af1fded`) | Re-check cleared (`4e0470c`), subject to the [S230] ID swap. |
-| CR-005 | Section 5 (Gap analysis), light check | Pass with fixes, 0 Critical / 0 Major / 4 Minor (`a2eac68`) | Re-check cleared (`07df181`). |
-| CR-006 | Sections 8.7 and 8.8 (Economic opportunities; cultural and patronage infrastructure) | Pass with fixes, 0 Critical / 0 Major / 5 Minor (`807b7ab`; report `62eada7`) | Re-check cleared (`42fd139`). |
-| CR-007 | Sections 8.1–8.6, 8.9, 8.10 and Appendices A and J | Pass with fixes, 0 Critical / 0 Major / 8 Minor (`8f778d2`) | Re-check cleared (`6176ad2`). Includes the top-five challenge review. |
-| CR-008 | Final consistency pass on the reassembled text | Pass with fixes, 0 Critical / 0 Major / 6 Minor (`398bcec`) | F01–F05 cleared (`fab2f3d`). F06 (refresh the embedded Appendix I) completed at reassembly (`a6699c2`). |
+| CR-001 | Section 3 (Area profile) | PASS WITH FIXES, 0 Critical / 5 Major / 21 Minor | Re-check cleared. Non-blocking opens remained at that check (Secret Harbour counts, since closed as OQ-01 [S260]; OQ-03; OQ-04). |
+| CR-002 | Section 6, Appendices C and D (right-side), and 6.14 | PASS WITH FIXES, 0 Critical / 6 Major / 22 Minor | First re-check outstanding on the 6.14 WA Socialists footprint. Re-check 2 cleared. |
+| CR-003 | Section 7 (Left civic landscape; descriptive only) | PASS WITH FIXES, 0 Critical / 4 Major / 12 Minor | Re-check cleared, subject to a mechanical [S231] citation swap, later applied. |
+| CR-004 | Section 4 (Civil overlay) and Appendix B (Seat profiles) | PASS WITH FIXES, 0 Critical / 1 Major / 6 Minor | Re-check cleared, subject to the [S230] ID swap. |
+| CR-005 | Section 5 (Gap analysis), light check | PASS WITH FIXES, 0 Critical / 0 Major / 4 Minor | Re-check cleared. |
+| CR-006 | Sections 8.7 and 8.8 (Economic opportunities; cultural and patronage infrastructure) | PASS WITH FIXES, 0 Critical / 0 Major / 5 Minor | Re-check cleared. |
+| CR-007 | Sections 8.1–8.6, 8.9, 8.10 and Appendices A and J | PASS WITH FIXES, 0 Critical / 0 Major / 8 Minor | Re-check cleared. Includes the top-five challenge review. |
+| CR-008 | Final consistency pass on the reassembled text | PASS WITH FIXES, 0 Critical / 0 Major / 6 Minor | F01–F05 cleared. F06 (refresh the embedded Appendix I) completed at reassembly. |
 
-Assembly consistency re-checks of later bill-stage, geography and housing alignments (`1c08cd7`, `b0a7811`, `62f0cf5`) were cleared (`CR-assembly-recheck-2026-11-16.md`), with one date-label minor on the Section 6 office-holder tables, later restored (`2123550`).
+Later assembly consistency re-checks of bill-stage, geography and housing alignments were cleared, with one date-label minor on the Section 6 office-holder tables, later restored.
 
 ## E.4 Study standards checked
 
@@ -89,7 +89,7 @@ Each check report tests the standing standards of the study. Public sources only
 - **Status:** Adopted 15 Nov 2026 (AWST). Proposed in CR-002 (finding F02).
 - **Definition:** Itemised lines on the Liberal Party (W.A. Division) FY2024–25 AEC detailed-receipts return where the counterparty is a natural person or a trust. Trading names that are not clearly persons are excluded, and the excluded names are listed.
 - **Result under D1:** $591,985 (18 "Donation Received" lines, including one $20,000 family-trust line; $571,985 without the trust). It replaces an earlier working figure of $616,985, which had counted a company line recorded under the misspelt name "Austtralian Gypsum" ($25,000, spelling as in the AEC record) as an individual.
-- **Reproduction:** `07-fact-check/CR-002-funding-check.py`. The script prints totals only and no donor names.
+- **Reproduction:** a funding-reproduction script held with the study's working files prints totals only and no donor names.
 - **Presentation rule:** individual donors are never named (people rule). Section 6.10 states D1 in a footnote.
 
 ### E-D2. Naming corporate donors (Section 6.10)
@@ -101,17 +101,17 @@ The decision on those three entities is as stated in E-D2: give only the entity 
 
 ### Other method decisions recorded in the check reports
 
-- **s 5.28 threshold (CR-007; applied `6176ad2`).** Official consolidation 07-at0-01 of the *Local Government Act 1995* (WA), currency start 26 June 2026 [S184]. Exact wording of s 5.28(1): a special meeting of the electors of a district is to be held on the request of not less than (a) 300 electors or 5% of the number of electors — whichever is the lesser number; or (b) one-third of the number of council members. The meeting is to be held not more than 35 days after the request is received. The Local Government Amendment and Repeal Bill 2026 (Bill No. 79), as introduced, does not amend s 5.28.
+- **s 5.28 threshold (CR-007).** Official consolidation 07-at0-01 of the *Local Government Act 1995* (WA), currency start 26 June 2026 [S184]. Exact wording of s 5.28(1): a special meeting of the electors of a district is to be held on the request of not less than (a) 300 electors or 5% of the number of electors — whichever is the lesser number; or (b) one-third of the number of council members. The meeting is to be held not more than 35 days after the request is received. The Local Government Amendment and Repeal Bill 2026 (Bill No. 79), as introduced, does not amend s 5.28.
 - **Bill stage (CR-007, CR-008).** The official status of Bill No. 79 is taken from the Parliament of Western Australia Progress of Bills page [S237]. As at 16 November 2026 the bill was introduced, and had its first and second readings, on 14 October 2026; its status is Legislative Assembly Second Reading, not agreed. [S011] and "29 Oct" are not used for the bill stage. Later stages are monitored as OQ-20 in Appendix I.
 - **Top-five scoring (CR-007 challenge review; ranks revised and confirmed in CR-017).** The published top five in Table 8.9b and Figure 8.1 are SH-01, SH-02, SH-03, SH-04 and SH-06. SH-05 ranks sixth. SH-06 remains a December 2026 time-critical action, to be done regardless of rank. The published formula weights Impact ×3 (Score = 3×I + F + T + C + R). That weighting is sensitive: with equal weights, SH-06 ranks first; with Impact ×2, it ties for first. Impact ×3 is retained, and the sensitivity is disclosed in Section 8.9. Section 1 and Appendix A list the same top five.
 - **G12 volunteering rate (CR-005, CR-007, CR-017).** The G12 rate for ages 25–34 is a 29-council re-derivation from Census 2021 G23 [S244], confirmed in CR-017 on 23 November 2026: 11.6% of people aged 25–34 volunteered against 15.2% of all people aged 15+ (shares of all persons in each age band, including “not stated”). This is the lowest share of any age band under 85. G6 and G14 are confirmed on [S236]. The withdrawn 39-LGA ACNC counts are not restored as study-area figures (OQ-16).
-- **Office-holder "as at" dates (assembly re-check; `2123550`).** Section 6 office-holder tables and 6.11 state "as at 15 Nov 2026 (verified, CR-002)". The officers were not re-verified on 16 November 2026, so a later 16 November label was not adopted.
+- **Office-holder "as at" dates.** Section 6 office-holder tables and 6.11 state "as at 15 Nov 2026 (verified, CR-002)". The officers were not re-verified on 16 November 2026, so a later 16 November label was not adopted.
 
 ## E.6 Limitations and open questions
 
-Open, monitoring and resolved questions are recorded in Appendix I (`07-fact-check/appendix-I-open-questions.md`). This appendix does not restate that register.
+Open, monitoring and resolved questions are recorded in Appendix I. This appendix does not restate that register.
 
-The High-impact open items in Appendix I are OQ-13, OQ-16 and OQ-28, and the High-impact monitoring item is OQ-20 (later stages of Bill No. 79, [S237]). OQ-01 (Secret Harbour vote counts) was closed on 23 November 2026: the counts are cited to the official results page [S260] in Section 3 and Appendix B. One register row is stale relative to the checked sections: the G12 25–34 volunteering rate (OQ-13) has been re-derived for the 29 councils from Census 2021 G23 (11.6% against 15.2%) [S244]. OQ-16 (deferred 29-council ACNC counts) and OQ-28 (Section 7.12 October extracts) are unchanged.
+The High-impact items listed in Appendix I are OQ-16 and OQ-28, and the High-impact monitoring item is OQ-20 (later stages of Bill No. 79, [S237]). OQ-01 was closed on 23 November 2026: the Secret Harbour vote counts are cited to the official results page [S260] in Section 3 and Appendix B. The G12 25–34 volunteering rate has been re-derived for the 29 councils from Census 2021 G23 (11.6% against 15.2%) [S244] and is reported in Section 5; OQ-13 was closed on 23 November 2026. OQ-16 (deferred 29-council ACNC counts) and OQ-28 (Section 7.12 October extracts) are unchanged.
 
 Remaining method limitations include items still flagged Low or unverified in the cleared sections, area-based (not elector-weighted) district-to-LGA overlaps (OQ-03), and source-log housekeeping still open in Appendix I (including OQ-31 and the S041 dated-page recites, OQ-32).
 
@@ -119,7 +119,7 @@ Appendix E resolves OQ-61 in that register. OQ-19 (further figures) is unchanged
 
 ## E.7 Source list
 
-The published sources for this edition are recorded in the master source log (`sources/source-log.csv`), which runs S001–S331, except S020 and S021, which are withdrawn and are not cited. Those two rows are kept in the log and are not renumbered. A `notes` field records the withdrawal and other log housekeeping. S244–S258 are the master IDs assigned from P03-01 to P03-15; S259 and S260 were added in CR-017. Section 5 cites the master IDs.
+The published sources for this edition are recorded in the master source log, which now runs S001–S331, except S020 and S021, which are withdrawn and are not cited. Those two rows are kept in the log and are not renumbered. A notes field records the withdrawal and other log housekeeping. S244–S258 are the master IDs assigned from P03-01 to P03-15; S259 and S260 were added in CR-017; S264–S331 were added in CR-011, replacing the working P02 and P09 IDs used in Sections 3.3 and 8.7–8.9. No working IDs remain in the published text.
 
 Titles used in the published edition omit any edition history of this study. Titles of other works that use an edition number of their own are unchanged: for example *Structured Analytic Techniques for Intelligence Analysis*, 3rd ed. [S241], and the ABS ASGS Edition 3 boundary files [S242] and Commonwealth Electoral Divisions [S174]. S016 is a media report replaced by [S015].
 
@@ -127,7 +127,7 @@ Internal compilations and files without a public web address cannot, on their ow
 
 <!-- E7-LIST START (generated by tools/build_source_list.py) -->
 
-**Table E.7.** Sources cited in this edition, in ID order (235 sources). Grade = reliability (A–F) and credibility (1–6), as in E.2.
+**Table E.7.** Sources cited in this edition, in ID order (322 sources). Grade = reliability (A–F) and credibility (1–6), as in E.2.
 
 | ID | Title | Publisher | Web address | Published | Accessed | Grade |
 |---|---|---|---|---|---|---|
@@ -272,7 +272,6 @@ Internal compilations and files without a public web address cannot, on their ow
 | S143 | Raise the Age WA campaign | Social Reinvestment WA | <https://www.socialreinvestmentwa.org.au/raise-the-age> | n.d. | 2026-10-23 | B2 |
 | S144 | Media page (2022–2026 releases) | Social Reinvestment WA | <https://www.socialreinvestmentwa.org.au/media> | n.d. | 2026-10-23 | B2 |
 | S145 | In Limbo: a conversation on seeking asylum in WA (event) | CARAD | <https://www.carad.org.au/events-feed/2026/3/26/in-limbo-a-conversation-on-seeking-asylum-in-wa> | 2026-04-22 | 2026-10-23 | B2 |
-| S146 | First Nations Deaths in Custody Watch Committee | Wikipedia | <https://en.wikipedia.org/wiki/First_Nations_Deaths_In_Custody_Watch_Committee> | n.d. | 2026-10-23 | C2 |
 | S147 | Lawyers Letter (Australian lawyers' open letters on Gaza) | Lawyers Letter (Australian lawyers' open letters on Gaza) | <https://lawyersletter.au/> | 2023–24 | 2026-10-23 | B2 |
 | S148 | website | Lawyers for Climate Justice | <https://www.lawyersforclimatejustice.org/> | n.d. | 2026-10-23 | B2 |
 | S149 | Activist and resistance centres | Resistance Books | <https://www.resistancebooks.com/activist-and-resistance-centres/> | n.d. | 2026-11-11 | B2 |
@@ -366,6 +365,94 @@ Internal compilations and files without a public web address cannot, on their ow
 | S241 | Structured Analytic Techniques for Intelligence Analysis, 3rd ed. | CQ Press, an imprint of SAGE Publications | <https://us2.sagepub.com/en-us/nam/structured-analytic-techniques-for-intelligence-analysis/book255432> | 2020 (3rd ed.; SAGE catalogue lists December 2019) | 2026-11-16 | B2 |
 | S242 | ASGS Edition 3 Local Government Areas 2024 digital boundary files | Australian Bureau of Statistics | <https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files> | 2024 (ASGS Edition 3, July 2021-June 2026) | 2026-11-16 | A1 |
 | S243 | Working with Children Check (official pages; who needs a WWC Check under the Working with Children (Screening) Act 2004) | Department of Communities (Government of Western Australia) | <https://www.wa.gov.au/organisation/department-of-communities/working-children-check> | current page (last updated 22 September 2026) | 2026-11-22 | A1 |
+| S244 | Census 2021 General Community Profile DataPack, Local Government Areas for WA, tables G23 (Voluntary work for an organisation or group) and G54 (Industry of employment) | Australian Bureau of Statistics | <https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_LGA_for_WA_short-header.zip> | 2022 | 2026-11-23 | A1 |
+| S245 | Fishing Futures WA: Demersal fishing rules and reforms | Department of Primary Industries and Regional Development | <https://www.dpird.wa.gov.au/environment-and-sustainability/sustainable-fisheries/demersal-scalefish-resources/> | current page | 2026-11-23 | A1 |
+| S246 | Volunteer numbers decline in specialist groups Rotary, Lions (29 Jan 2026) | ABC News | <https://www.abc.net.au/news/2026-01-29/volunteer-numbers-decline-specialist-groups-rotary-lions/106267256> | 2026-01-29 | 2026-11-23 | B2 |
+| S247 | Sub-Branch Signal, October 2026 | RSL WA | <https://www.rslwa.org.au/article/sub-branch-signal-october-2026> | 2026-10 | 2026-11-23 | B2 |
+| S248 | Sub-Branch Signal, September 2025 | RSL WA | <https://www.rslwa.org.au/article/sub-branch-signal-september-2025> | 2025-09 | 2026-11-23 | B2 |
+| S249 | 2026 March local government extraordinary elections | Western Australian Electoral Commission | <https://www.elections.wa.gov.au/2026-march-local-government-extraordinary-elections> | 2026 | 2026-11-23 | A1 |
+| S250 | 2026 extraordinary election notice, 18 Feb 2026 | City of Nedlands | <https://www.nedlands.wa.gov.au/publicnotices/2026-extraordinary-election-notice/333> | 2026-02-18 | 2026-11-23 | A1 |
+| S251 | Results of election, 26 March 2026 extraordinary elections | Shire of Peppermint Grove | <https://www.peppermintgrove.wa.gov.au/Profiles/sopg/Assets/ClientData/26_March_2026_Extraordinary_Elections_-_Results_of_Election_-_Shire_of_Peppermint_Grove.pdf> | 2026-03-26 | 2026-11-23 | A1 |
+| S252 | Help shape the future of arts and culture in Perth (Culture and Arts Advisory Group EOI, 11 May 2026) | City of Perth | <https://www.perth.wa.gov.au/news-and-updates/all-news/help-shape-the-future-of-arts-and-culture-in-perth> | 2026-05-11 | 2026-11-23 | A1 |
+| S253 | Applecross residents / Melville electors' meeting (13 Feb 2026) | PerthNow | <https://www.perthnow.com.au/wa/perth/south/melville/applecross-residents-claim-high-density-development-will-turn-canning-highway-into-carpark-c-21525385> | 2026-02-13 | 2026-11-23 | B3 |
+| S254 | Seven West Media to retire Community Newspaper Group brand (25 Jun 2021) | PerthNow | <https://www.perthnow.com.au/wa/perth/seven-west-media-to-retire-community-newspaper-group-brand-relaunching-as-free-perthnow-newspapers-ng-b881912202z> | 2021-06-25 | 2026-11-23 | B3 |
+| S255 | About | POST Newspapers | <https://postnewspapers.com.au/about/> | current page | 2026-11-23 | B2 |
+| S256 | FAQ | Echo News | <https://echonewspaper.com.au/faq/> | current page | 2026-11-23 | B2 |
+| S257 | Home page | The Herald (Fremantle) | <https://www.fremantleherald.com/> | current page | 2026-11-23 | B2 |
+| S258 | About | Yanchep News Online | <https://www.yanchepnewsonline.com.au/about/> | current page | 2026-11-23 | B2 |
+| S259 | First Nations Deaths in Custody Watch Committee (organisation site) | First Nations Deaths in Custody Watch Committee | <https://www.deathsincustody.org.au/> | current page | 2026-11-23 | B2 |
+| S260 | 2026 Secret Harbour By-election Results | Western Australian Electoral Commission | <https://www.elections.wa.gov.au/2026-secret-harbour-election-results> | 2026-09 | 2026-11-23 | A1 |
+| S261 | Trade union membership, August 2024 | Australian Bureau of Statistics | <https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/trade-union-membership/latest-release> | 2024-12-09 | 2026-11-23 | A1 |
+| S262 | Why Join? Why Stay? Instrumentality, Beliefs, Satisfaction and Individual Decisions on Union Membership, The Economic and Labour Relations Review 9(1) | The Economic and Labour Relations Review (Cambridge University Press) | <https://doi.org/10.1177/103530469800900106> | 1998 | 2026-11-23 | B2 |
+| S263 | General Social Survey: Summary Results, Australia, 2025 | Australian Bureau of Statistics | <https://www.abs.gov.au/statistics/people/people-and-communities/general-social-survey-summary-results-australia/latest-release> | 2026-05-06 | 2026-11-23 | A1 |
+| S264 | Counts of Australian Businesses, including Entries and Exits, July 2021 – June 2025, Data cube 10 (businesses by LGA by industry division by employment size, June 2023–2025) | Australian Bureau of Statistics | <https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/jul2021-jun2025/8165DC10.xlsx> | 2025-12-16 | 2026-11-23 | A1 |
+| S265 | 2026 Occupation Shortage List: Key Findings Report (October 2026) and 2026 Unit Group Shortage List (4-digit ANZSCO) | Jobs and Skills Australia | <https://www.jobsandskills.gov.au/sites/default/files/2026-10/2026_osl_key_findings_report.pdf> | 2026-10 | 2026-11-23 | A1 |
+| S266 | Counts of Australian Businesses, including Entries and Exits, July 2022 – June 2026, Data cube 1 (Australia, states and territories) | Australian Bureau of Statistics | <https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/jul2022-jun2026/8165DC01.xlsx> | 2026-08-18 | 2026-11-23 | A1 |
+| S267 | WA Workforce Strategy 2026–2030 | Department of Training and Workforce Development (WA) | <https://www.wa.gov.au/system/files/2026-11/dtwd-wa-workforce-strategy-2026-2030.pdf> | 2026-11 | 2026-11-23 | A1 |
+| S268 | WA Workforce Strategy 2026–2030: overview | Department of Training and Workforce Development (WA) | <https://www.wa.gov.au/system/files/2026-11/dtwd-wa-workforce-strategy-2026-2030-overview.pdf> | 2026-11 | 2026-11-23 | A2 |
+| S269 | Albanese and Cook Governments select site of the Henderson Defence Precinct (media release, 24 Aug 2026) | Minister for Defence Industry (Australian Government) | <https://www.minister.defence.gov.au/media-releases/2026-08-24/albanese-cook-governments-select-site-henderson-defence-precinct> | 2026-08-24 | 2026-11-23 | A1 |
+| S270 | Henderson Defence Precinct | Department of Defence | <https://www.defence.gov.au/business-industry/industry-capability-programs/continuous-naval-shipbuilding-sustainment-enterprise/henderson-defence-precinct> | current page | 2026-11-23 | A1 |
+| S271 | Defence industry and AUKUS opportunities (guide) | Small Business Development Corporation (WA) | <https://www.smallbusiness.wa.gov.au/templates-tools-guides/guides/defence-industry-AUKUS-opportunities> | current page | 2026-11-23 | A1 |
+| S272 | AUKUS and Kwinana | City of Kwinana | <https://www.kwinana.wa.gov.au/business-and-development/economic-data/aukus-and-kwinana> | undated | 2026-11-23 | A2 |
+| S273 | The Heart of WA's Defence Industry | City of Cockburn | <https://www.cockburn.wa.gov.au/Business-and-Investment/Blue-Economy-and-Defence/The-Heart-of-WA-s-Defence-Industry> | undated | 2026-11-23 | A2 |
+| S274 | Counts of Australian Businesses, including Entries and Exits (series landing page) | Australian Bureau of Statistics | <https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits> | current page | 2026-11-23 | A1 |
+| S275 | Insurance costs blamed for closure of Perth bar Badlands | Insurance Business (trade media) | <https://www.insurancebusinessmag.com/au/news/breaking-news/insurance-costs-blamed-for-closure-of-perth-bar-badlands-453275.aspx> | 2023-07-20 | 2026-11-23 | C3 |
+| S276 | WAM welcomes live music commitments in the Night-Time Economy Strategy (9 Oct 2026) | West Australian Music (peak body) | <https://wam.org.au/2026/10/09/west-australian-music-wam-welcomes-live-music-commitments-in-the-night-time-economy-strategy/> | 2026-10-09 | 2026-11-23 | B3 |
+| S277 | Youth music spaces under threat as Y-HQ Leederville, HyperFest face obstacles | ABC News | <https://www.abc.net.au/news/2026-11-13/hyperfest-youth-hq-perth-young-live-music-audience-festivals/107349954> | 2026-11-13 | 2026-11-23 | B2 |
+| S278 | Occasional liquor licence lodgement guide | Racing, Gaming and Liquor (WA) | <https://www.wa.gov.au/organisation/racing-gaming-and-liquor/occasional-liquor-licence-lodgement-guide> | 2026-06-26 | 2026-11-23 | A1 |
+| S279 | Associated entities (guide; updated 24 Jun 2026) | Australian Electoral Commission | <https://www.aec.gov.au/Parties_and_Representatives/financial_disclosure/guides/associated-entities/> | 2026-06-24 | 2026-11-23 | A1 |
+| S280 | Submitting a Return | Western Australian Electoral Commission | <https://www.elections.wa.gov.au/candidates-and-parties/returns-and-reports/submitting-return> | current page | 2026-11-23 | A1 |
+| S281 | Political conviction discrimination information | Equal Opportunity Commission (WA) | <https://www.wa.gov.au/government/publications/political-conviction-discrimination-information> | 2025-12-15 | 2026-11-23 | A1 |
+| S282 | Protection from discrimination at work | Fair Work Ombudsman | <https://www.fairwork.gov.au/employment-conditions/protections-at-work/protection-from-discrimination-at-work> | current page | 2026-11-23 | A1 |
+| S283 | Electronic gaming machines policy | Gaming and Wagering Commission (WA) | <https://www.wa.gov.au/government/publications/electronic-gaming-machines-policy> | 2026-06-18 | 2026-11-23 | A1 |
+| S284 | Register a managed investment scheme | Australian Securities and Investments Commission | <https://www.asic.gov.au/for-finance-professionals/fund-operators/register-a-managed-investment-scheme> | current page | 2026-11-23 | A1 |
+| S285 | Crowd-sourced funding | Australian Securities and Investments Commission | <https://www.asic.gov.au/regulatory-resources/financial-services/crowd-sourced-funding> | current page | 2026-11-23 | A1 |
+| S286 | Check if you need an AFS licence | Australian Securities and Investments Commission | <https://www.asic.gov.au/for-finance-professionals/afs-licensees/check-if-you-need-an-afs-licence> | current page | 2026-11-23 | A1 |
+| S287 | Register a co-operative | Consumer Protection (WA) | <https://www.consumerprotection.wa.gov.au/register-co-operative> | current page | 2026-11-23 | A1 |
+| S288 | Business structures | business.gov.au (Australian Government) | <https://business.gov.au/planning/business-structures-and-types/business-structures> | current page | 2026-11-23 | A1 |
+| S289 | Industry Capability Network WA (ICN Gateway) | Chamber of Commerce and Industry of WA | <https://cciwa.com/business-services/industry-capability-network-wa/> | current page | 2026-11-23 | B2 |
+| S290 | Tenders WA (portal) | Government of Western Australia | <https://www.tenders.wa.gov.au/watenders/index.do> | current page | 2026-11-23 | A1 |
+| S291 | Music licences | APRA AMCOS | <https://www.apraamcos.com.au/music-licences> | current page | 2026-11-23 | B2 |
+| S292 | Do I need to be a registered building contractor? | Building and Energy (WA) | <https://www.wa.gov.au/government/publications/do-i-need-be-registered-building-contractor> | 2026-11-17 | 2026-11-23 | A1 |
+| S293 | Security licence: application requirements | Western Australia Police Force | <https://www.wa.gov.au/organisation/western-australia-police-force/security-licence-application-requirements> | 2026-06-16 | 2026-11-23 | A1 |
+| S294 | Apply for an electrical contractor's licence | Government of Western Australia (Building and Energy) | <https://www.wa.gov.au/government/multi-step-guides/electrical-contractor-and-house-electrical-installing-work-licence/apply-electrical-contractors-licence> | current page | 2026-11-23 | A1 |
+| S295 | Australian Apprenticeships Incentive System – Employer Incentives | business.gov.au (Australian Government) | <https://business.gov.au/grants-and-programs/apprenticeship-wage-subsidies-and-hiring-incentives> | current page | 2026-11-23 | A1 |
+| S296 | Volunteer Grants | Department of Social Services | <https://www.dss.gov.au/volunteering-initiatives/volunteer-grants> | current page | 2026-11-23 | A1 |
+| S297 | 2025–26 Volunteer Grants Round | Community Grants Hub | <https://www.communitygrants.gov.au/news/2025-26-volunteer-grants-round> | 2026-07-30 | 2026-11-23 | A1 |
+| S298 | Stronger Communities Programme Round 10 | business.gov.au (Australian Government) | <https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10> | 2026-09-30 | 2026-11-23 | A1 |
+| S299 | Commemorative grants to honour Australian veterans (Saluting Their Service) | Department of Veterans' Affairs (Anzac Portal) | <https://anzacportal.dva.gov.au/commemoration/community-grants> | current page | 2026-11-23 | A1 |
+| S300 | Arts Projects for Organisations | Creative Australia | <https://creative.gov.au/investment-and-development/arts-projects-organisations> | 2026-09-01 | 2026-11-23 | A1 |
+| S301 | Community Heritage Grants | National Library of Australia | <https://www.library.gov.au/services/grants/community-heritage-grants> | 2026-03-03 | 2026-11-23 | A1 |
+| S302 | Funding (program list) | Department of Creative Industries, Tourism and Sport (WA) | <https://www.cits.wa.gov.au/funding> | current page | 2026-11-23 | A1 |
+| S303 | Creative Projects for Organisations | Department of Creative Industries, Tourism and Sport (WA) | <https://cits.wa.gov.au/funding/creative-industries-funding/creative-projects-organisations> | 2026-07-28 | 2026-11-23 | A1 |
+| S304 | Apply for up to $5,000 (Healthy Communities Program) | Healthway | <https://healthway.wa.gov.au/our-funding/healthy-communities-program/apply-for-up-to-5000> | current page | 2026-11-23 | A1 |
+| S305 | Community Grants Program | Office of Multicultural Interests (WA) | <https://www.omi.wa.gov.au/funding/community-grants-program> | 2025-07-18 | 2026-11-23 | A1 |
+| S306 | Applications now open for WA heritage conservation grants (15 Sep 2026) | Government of Western Australia | <https://www.wa.gov.au/government/announcements/applications-now-open-wa-heritage-conservation-grants> | 2026-09-15 | 2026-11-23 | A1 |
+| S307 | Community Initiatives Grant Program | Road Safety Commission (WA) | <https://www.wa.gov.au/organisation/road-safety-commission/community-initiatives-grant-program> | 2026-10-22 | 2026-11-23 | A1 |
+| S308 | Community Stewardship Grants (State NRM) | Department of Primary Industries and Regional Development (WA) | <https://www.dpird.wa.gov.au/CSG> | current page | 2026-11-23 | A1 |
+| S309 | Department of Communities grants programs directory | Department of Communities (WA) | <https://www.wa.gov.au/organisation/department-of-communities/community-grants-directory> | 2026-11-10 | 2026-11-23 | A1 |
+| S310 | Volunteer grants | Department of Communities (WA) | <https://www.wa.gov.au/organisation/department-of-communities/volunteer-grants> | 2026-09-24 | 2026-11-23 | A1 |
+| S311 | New round of community grants to drive waste reduction (media statement, 8 Jul 2026) | Government of Western Australia | <https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/New-round-of-community-grants-to-drive-waste-reduction--20260708> | 2026-07-08 | 2026-11-23 | A1 |
+| S312 | Coastwest grants | Government of Western Australia | <https://www.wa.gov.au/government/document-collections/coastwest-grants> | 2026-07-09 | 2026-11-23 | A1 |
+| S313 | Gaming Community Trust | Racing, Gaming and Liquor (WA) | <https://www.wa.gov.au/organisation/racing-gaming-and-liquor/gaming-community-trust> | 2026-06-19 | 2026-11-23 | A1 |
+| S314 | Apply (Lotterywest and Healthway) | Community Impact Hub | <https://communityimpacthub.wa.gov.au/apply/> | current page | 2026-11-23 | A1 |
+| S315 | Assessing your application | Lotterywest | <https://www.lotterywest.wa.gov.au/grants/assessing-your-application> | current page | 2026-11-23 | A1 |
+| S316 | Community Grants Category 1: Level 1 and Level 2 | City of Gosnells | <https://www.gosnells.wa.gov.au/Lifestyle/Get_involved/Community_Funding_Program/Community-Grants-Level-1-and-Level-2> | current page | 2026-11-23 | A2 |
+| S317 | Sponsorship and grants | City of Perth | <https://www.perth.wa.gov.au/community/sponsorship-and-grants> | current page | 2026-11-23 | A1 |
+| S318 | Community Funding | Town of Cambridge | <https://www.cambridge.wa.gov.au/Community/Get-Involved/Community-Funding> | undated | 2026-11-23 | A2 |
+| S319 | External funding opportunities | City of Kalamunda | <https://www.kalamunda.wa.gov.au/community/funding-grants/external-funding-opportunities> | current page | 2026-11-23 | A2 |
+| S320 | 2026 IMPACT Philanthropy Application Program guidelines | Perpetual | <https://www.perpetual.com.au/4a76cb/globalassets/_au-site-media/01-documents/03-wealth-management/impact/2026/2026-ipap-guidelines.pdf> | 2025 | 2026-11-23 | B1 |
+| S321 | Can we apply? | The Ian Potter Foundation | <https://www.ianpotter.org.au/can-we-apply> | current page | 2026-11-23 | B1 |
+| S322 | Grant funding | Telethon Trust | <https://www.telethon7.com/grant-funding> | current page | 2026-11-23 | B1 |
+| S323 | Clubs | Australian Sports Foundation | <https://asf.org.au/clubs> | current page | 2026-11-23 | B1 |
+| S324 | Australian Cultural Fund | Creative Australia | <https://creative.gov.au/partnerships-philanthropy/australian-cultural-fund> | current page | 2026-11-23 | A1 |
+| S325 | Community Grants program | Bunnings | <https://www.bunnings.com.au/campaign/community-grants-program> | current page | 2026-11-23 | B1 |
+| S326 | Community grants (Community Bank branch programs) | Bendigo Bank | <https://www.bendigobank.com.au/community/foundation/community-grants> | current page | 2026-11-23 | B1 |
+| S327 | Sponsorships 2026 (SmartyGrants portal) | Community Bank Forrestfield | <https://communitybankforrestfield.smartygrants.com.au/sponsorships2026> | 2026 | 2026-11-23 | B2 |
+| S328 | Record number of WA communities share in Synergy grants (media statement, 2 Oct 2026) | Government of Western Australia | <https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Record-number-of-WA-communities-share-in-Synergy-grants--20261002> | 2026-10-02 | 2026-11-23 | A1 |
+| S329 | Funding | Foundation for Rural and Regional Renewal | <https://frrr.org.au/funding/> | current page | 2026-11-23 | B1 |
+| S330 | Funding and Disclosure Update – Dollar Value Amount Updates 2026-27 (1 Jul 2026) | Western Australian Electoral Commission | <https://www.elections.wa.gov.au/about-us/media/whats-new/2598> | 2026-07-01 | 2026-11-23 | A1 |
+| S331 | Community Sporting and Recreation Facilities Fund | Department of Creative Industries, Tourism and Sport (WA) | <https://www.cits.wa.gov.au/funding/sport-and-recreation-funding/community-sporting-and-recreation-facilities-fund> | 2026-11-23 | 2026-11-23 | A1 |
 
 <!-- E7-LIST END -->
 
