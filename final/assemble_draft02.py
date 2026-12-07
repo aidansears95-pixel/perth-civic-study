@@ -273,7 +273,7 @@ The 29 councils had 2,284,706 residents at 30 June 2025, up 2.3% in a year [S002
 
 ## About this edition
 
-This is the first edition of the study. Every section was drafted from public sources, fact-checked, and assembled without adding facts; Appendix H says how. The master source log is `sources/source-log.csv`, and open questions are listed in Appendix I. Terms and abbreviations are defined in Appendix K.
+This is the first edition of the study. Every section was drafted from public sources, fact-checked, and assembled without adding facts; Appendix H says how. Sources are listed in Appendix E (E.7), and open questions are listed in Appendix I. Terms and abbreviations are defined in Appendix K.
 
 ## Contents
 

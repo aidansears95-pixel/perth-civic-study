@@ -19,7 +19,7 @@ The 29 councils had 2,284,706 residents at 30 June 2025, up 2.3% in a year [S002
 
 ## About this edition
 
-This is the first edition of the study. Every section was drafted from public sources, fact-checked, and assembled without adding facts; Appendix H says how. The master source log is `sources/source-log.csv`, and open questions are listed in Appendix I. Terms and abbreviations are defined in Appendix K.
+This is the first edition of the study. Every section was drafted from public sources, fact-checked, and assembled without adding facts; Appendix H says how. Sources are listed in Appendix E (E.7), and open questions are listed in Appendix I. Terms and abbreviations are defined in Appendix K.
 
 ## Contents
 
@@ -207,7 +207,7 @@ Option A puts service roles and incorporated associations in the growth corridor
 
 **SH-05 note (sixth).** A safety walk and sourced note to council and the local police district office, with the police caveat that precinct rates are not neighbourhood rates, also scores 29, and ranks sixth. Confidence: Low–Medium. **Weighting sensitivity (Section 8.9):** under equal weights SH-06 would rank first, and under an Impact ×2 weighting it would tie for first with SH-01 and SH-02. The published top five depends on the Impact ×3 weight, which is retained because KQ9 asks where starting will most increase capacity. Confidence: Medium for the ranking method.
 
-**Grant companion (Section 8.9.5), not in the top five.** MP nominations for Stronger Communities Programme Round 10 closed on 30 November 2026 at 5:00pm AEDT (2:00pm AWST) [S298]. If a group is already incorporated and has an ABN, invited applications close 19 January 2027. Re-read the official page before acting (Section 8.7; Section 8.9).
+**Grant companion (Section 8.9.5), not in the top five.** MP nominations for Stronger Communities Programme Round 10 closed on 30 November 2026 at 5:00pm AEDT (2:00pm AWST) [S298]. Only organisations nominated by their local federal MP are invited to apply; invited applications close on 19 January 2027 at 5:00pm AEDT (2:00pm AWST). Re-read the official page before acting (Section 8.7; Section 8.9).
 
 Three lines of effort carry the option: fix directly; build the base and institutions; and lawful pressure through civic levers, all under a protective line (privacy, safety, authorisation, independence and succession) set out in Section 8.10 (Section 8.2). The main risks, tested in the pre-mortem, are party capture, lobbying before building, ignoring the government of the day, misuse of service roles, burnout, and a privacy or authorisation breach (Section 8.6).
 
@@ -226,7 +226,7 @@ The High-impact open items in that register are:
 ---
 
 ### What this means for organisers
-Choose Option A. In the next few weeks, take up a service role or a "bring a mate" session (SH-01 or SH-02), and do the reform-bill briefing in December 2026 (SH-06) because the bill will not wait. If the group is already incorporated, note that Stronger Communities Round 10 MP nominations closed at 2:00pm AWST on 30 November 2026 [S298]; re-read the official page first (Section 8.7; Section 8.9). Book a room for a "How to stand" session and identify the six people for a first association before the end of January 2027. Brief every party on the same evidence. Keep party work off the premises of any brigade, RSL, shed, club, P&C, church or charity. Do not treat Section 7 as a target list, and do not organise as if Serpentine-Jarrahdale or Peel were in this study. The detailed plan, measures and calendar are in Section 8 and Appendix J; the one-page reminder is Appendix A.
+Choose Option A. In the next few weeks, take up a service role or a "bring a mate" session (SH-01 or SH-02), and do the reform-bill briefing in December 2026 (SH-06) because the bill will not wait. Stronger Communities Round 10 MP nominations closed at 2:00pm AWST on 30 November 2026; only a group its MP nominated can still apply, by 19 January 2027 [S298] (Section 8.7; Section 8.9). Book a room for a "How to stand" session and identify the six people for a first association before the end of January 2027. Brief every party on the same evidence. Keep party work off the premises of any brigade, RSL, shed, club, P&C, church or charity. Do not treat Section 7 as a target list, and do not organise as if Serpentine-Jarrahdale or Peel were in this study. The detailed plan, measures and calendar are in Section 8 and Appendix J; the one-page reminder is Appendix A.
 
 ---
 
@@ -3661,7 +3661,7 @@ Websites are as published by each organisation. Reachability is re-checked befor
 ## Appendix E: Methods, Grading and Verification
 *Issued with the first edition; last revised 23 November 2026 (AWST, UTC+8).*
 
-This appendix records the methods, source grading and verification practice used in this edition. It expands the earlier working file (E-D1 and E-D2 only). Those decision IDs are retained, because Appendices F and H refer to them. No new research was undertaken for this edition; the text restates practice already recorded in the study's check reports (CR-001 onward) and the master source log.
+This appendix records the methods, source grading and verification practice used in this edition. Decision IDs E-D1 and E-D2 are referred to in Appendices F and H. No new research was undertaken for this appendix; the text restates practice recorded in the study's check reports (CR-001 onward), their re-checks and the master source log.
 
 The study's check reports and re-checks, and Appendix I, record the verification work. The master source log does not carry an appendix letter.
 
@@ -3728,7 +3728,7 @@ Each check report records a verdict, priority or standing-standard tests, findin
 | CR-007 | Sections 8.1–8.6, 8.9, 8.10 and Appendices A and J | PASS WITH FIXES, 0 Critical / 0 Major / 8 Minor | Re-check cleared. Includes the top-five challenge review. |
 | CR-008 | Final consistency pass on the reassembled text | PASS WITH FIXES, 0 Critical / 0 Major / 6 Minor | F01–F05 cleared. F06 (refresh the embedded Appendix I) completed at reassembly. |
 
-Assembly consistency re-checks of later bill-stage, geography and housing alignments were cleared (the assembly consistency re-check), with one date-label minor on the Section 6 office-holder tables, later restored.
+Later assembly consistency re-checks of bill-stage, geography and housing alignments were cleared, with one date-label minor on the Section 6 office-holder tables, later restored.
 
 ## E.4 Study standards checked
 

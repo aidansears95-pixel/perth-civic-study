@@ -258,6 +258,8 @@ figure.study-figure p {{
 }}
 figure.study-figure img {{
   margin: 0 auto 0;
+  max-height: 200mm;
+  width: auto;
 }}
 figcaption, p.caption {{
   font-size: 9pt;
@@ -464,18 +466,16 @@ def toc_html(entries: list[tuple[str, str, bool]]) -> str:
     )
 
 
+FIG_CAPTION = r"<p><strong>Figure\s+[^<]+</strong>(?:(?!</p>).)*</p>"
+FIG_IMG = r"(?:<p>)?(<img\b[^>]*>)(?:</p>)?"
+
+
 def wrap_figures(html: str) -> str:
-    """Keep each assembler's Figure caption with its image."""
-    caption_then_img = re.compile(
-        r"(<p><strong>Figure\s+[^<]+</strong>.*?</p>)\s*(<p>)?(<img\b[^>]*>)(</p>)?",
-        re.S,
-    )
-    html = caption_then_img.sub(r'<figure class="study-figure">\1\3</figure>', html)
-    img_then_caption = re.compile(
-        r"(<p>)?(<img\b[^>]*>)(</p>)?\s*(<p><strong>Figure\s+[^<]+</strong>.*?</p>)",
-        re.S,
-    )
-    html = img_then_caption.sub(r'<figure class="study-figure">\2\4</figure>', html)
+    """Keep each Figure caption with its own adjacent image (one paragraph only)."""
+    img_then_caption = re.compile(FIG_IMG + r"\s*(" + FIG_CAPTION + r")", re.S)
+    html = img_then_caption.sub(r'<figure class="study-figure">\1\2</figure>', html)
+    caption_then_img = re.compile(r"(" + FIG_CAPTION + r")\s*" + FIG_IMG, re.S)
+    html = caption_then_img.sub(r'<figure class="study-figure">\1\2</figure>', html)
     return html
 
 

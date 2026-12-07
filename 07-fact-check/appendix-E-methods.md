@@ -2,7 +2,7 @@
 ## Appendix E: Methods, Grading and Verification
 *Issued with the first edition; last revised 23 November 2026 (AWST, UTC+8).*
 
-This appendix records the methods, source grading and verification practice used in this edition. It expands the earlier working file (E-D1 and E-D2 only). Those decision IDs are retained, because Appendices F and H refer to them. No new research was undertaken for this edition; the text restates practice already recorded in the study's check reports (CR-001 onward) and the master source log.
+This appendix records the methods, source grading and verification practice used in this edition. Decision IDs E-D1 and E-D2 are referred to in Appendices F and H. No new research was undertaken for this appendix; the text restates practice recorded in the study's check reports (CR-001 onward), their re-checks and the master source log.
 
 The study's check reports and re-checks, and Appendix I, record the verification work. The master source log does not carry an appendix letter.
 
@@ -69,7 +69,7 @@ Each check report records a verdict, priority or standing-standard tests, findin
 | CR-007 | Sections 8.1–8.6, 8.9, 8.10 and Appendices A and J | PASS WITH FIXES, 0 Critical / 0 Major / 8 Minor | Re-check cleared. Includes the top-five challenge review. |
 | CR-008 | Final consistency pass on the reassembled text | PASS WITH FIXES, 0 Critical / 0 Major / 6 Minor | F01–F05 cleared. F06 (refresh the embedded Appendix I) completed at reassembly. |
 
-Assembly consistency re-checks of later bill-stage, geography and housing alignments were cleared (the assembly consistency re-check), with one date-label minor on the Section 6 office-holder tables, later restored.
+Later assembly consistency re-checks of bill-stage, geography and housing alignments were cleared, with one date-label minor on the Section 6 office-holder tables, later restored.
 
 ## E.4 Study standards checked
 
