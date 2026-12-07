@@ -56,7 +56,7 @@ CSS_TEXT = f"""\
   }}
 }}
 @page :first {{
-  margin: 28mm 22mm 28mm 22mm;
+  margin: 0;
   background: {BG};
   @top-center {{ content: none; }}
   @bottom-center {{ content: none; }}
@@ -76,51 +76,94 @@ body {{
 
 /* ----- Cover ----- */
 .cover {{
-  height: 240mm;
+  box-sizing: border-box;
+  width: 210mm;
+  height: 297mm;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  background: {BG};
   break-after: page;
+  page-break-after: always;
 }}
-.cover .rule {{
-  border: 0;
-  border-top: 2.5pt solid {PRIORITY};
-  width: 48mm;
-  margin: 0 0 16pt;
+.cover-band {{
+  flex: 0 0 8mm;
+  height: 8mm;
+  background: {PRIORITY};
+}}
+.cover-band.bottom {{
+  flex: 0 0 5mm;
+  height: 5mm;
+}}
+.cover-inner {{
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 14mm 18mm 10mm 18mm;
+  min-height: 0;
+}}
+.cover-title {{
+  flex: 0 0 auto;
 }}
 .cover .kicker {{
-  font-size: 11pt;
-  letter-spacing: 0.14em;
+  font-size: 10pt;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: {PRIORITY};
-  margin: 0 0 10pt;
+  margin: 0 0 8pt;
 }}
 .cover h1 {{
-  font-size: 26pt;
-  line-height: 1.2;
+  font-size: 28pt;
+  line-height: 1.12;
   font-weight: 600;
   color: {TEXT};
-  margin: 0 0 14pt;
+  margin: 0 0 10pt;
   border: 0;
   padding: 0;
 }}
 .cover .edition {{
-  font-size: 16pt;
+  font-size: 13pt;
   font-style: italic;
+  font-weight: 400;
   color: {PRIORITY};
-  margin: 0 0 22pt;
+  margin: 0 0 12pt;
 }}
-.cover .meta {{
-  font-size: 11pt;
-  color: {CAPTION};
+.cover .rule {{
+  border: 0;
+  border-top: 2.5pt solid {PRIORITY};
+  width: 42mm;
   margin: 0;
-  line-height: 1.55;
+}}
+.cover-visual {{
+  flex: 1 1 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 0;
+  margin: 8mm 0 0;
+}}
+.cover-visual img {{
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 148mm;
+  object-fit: contain;
+}}
+
+.cover-foot {{
+  flex: 0 0 auto;
+  padding-top: 8mm;
 }}
 .cover .footer-rule {{
   border: 0;
   border-top: 0.8pt solid {RULE};
-  width: 48mm;
-  margin: 28pt 0 0;
+  width: 42mm;
+  margin: 0 0 8pt;
+}}
+.cover .meta {{
+  font-size: 10pt;
+  color: {CAPTION};
+  margin: 0;
+  line-height: 1.5;
 }}
 
 /* ----- Table of contents ----- */
@@ -441,13 +484,24 @@ def add_heading_ids(html: str) -> tuple[str, list[tuple[str, str, bool]]]:
 def cover_html() -> str:
     return f"""\
 <section class="cover">
-  <hr class="rule"/>
-  <p class="kicker">Greater Perth</p>
-  <h1>Civic Area Study and Engagement Plan</h1>
-  <p class="edition">First edition</p>
-  <p class="meta">Released 22 November 2026 (AWST)<br/>
-  Classic Formal · Public sources only</p>
-  <hr class="footer-rule"/>
+  <div class="cover-band"></div>
+  <div class="cover-inner">
+    <div class="cover-title">
+      <p class="kicker">Greater Perth</p>
+      <h1>Civic Area Study<br/>and Engagement Plan</h1>
+      <p class="edition">First edition</p>
+      <hr class="rule"/>
+    </div>
+    <div class="cover-visual">
+      <img src="figures/fig-2-1-subregions-base.png" alt="The six approved sub-regions of Greater Perth"/>
+    </div>
+    <div class="cover-foot">
+      <hr class="footer-rule"/>
+      <p class="meta">Released 22 November 2026 (AWST)<br/>
+      Classic Formal · Public sources only</p>
+    </div>
+  </div>
+  <div class="cover-band bottom"></div>
 </section>
 """
 
