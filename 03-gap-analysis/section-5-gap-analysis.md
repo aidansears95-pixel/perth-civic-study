@@ -2,7 +2,7 @@
 ## Section 5: Gap analysis — "crowns in the gutter"
 As at Monday 16 November 2026 (AWST, UTC+8) · Classic Formal
 
-**Conventions.** Citations are to the master log `sources/source-log.csv` ([S001]…). Facts and assessments are labelled. Reader confidence: High / Medium / Low. Every finding carries the Key Question(s) it answers. Named people appear only in public roles. Non-partisan bodies are marked † and must not be used for party work (see §5.8).
+**Conventions.** Citations are to the master source log ([S001]…). Facts and assessments are labelled. Reader confidence: High / Medium / Low. Every finding carries the Key Question(s) it answers. Named people appear only in public roles. Non-partisan bodies are marked † and must not be used for party work (see §5.8).
 
 Community problems felt deeply and widely, and the civic roles that are vacant, neglected or hard to fill. For each, the question remains: what can people outside formal power fix directly, and what needs pressure on decision-makers? **Main tags: KQ1, KQ3.** KQ4, KQ5, KQ7 and KQ9 appear where the finding clearly answers them.
 
